@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "1",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.1",
+    "learningObjective": "TA-1.1.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Why does a test analyst carry out the same activities in every increment of an incremental development model?",
+      "vi": "Vì sao Test Analyst thực hiện cùng các hoạt động ở mỗi phần tăng thêm của mô hình phát triển tăng dần?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Because development is also done in cycles consisting of the same activities in every increment",
+        "vi": "Vì việc phát triển cũng diễn ra theo chu kỳ, với cùng các hoạt động ở mỗi phần tăng thêm."
+      },
+      {
+        "id": "b",
+        "en": "Because the activities of the test analyst in each increment are limited to test analysis and test design",
+        "vi": "Vì công việc của TA trong mỗi phần tăng thêm chỉ giới hạn ở phân tích và thiết kế kiểm thử."
+      },
+      {
+        "id": "c",
+        "en": "Because in each increment, the test analyst is involved as soon as the development begins",
+        "vi": "Vì TA tham gia ngay khi bắt đầu phát triển từng phần tăng thêm."
+      },
+      {
+        "id": "d",
+        "en": "Because each increment develops a new part of the software, which needs to be tested",
+        "vi": "Vì mỗi lần tăng thêm đều tạo ra một phần mới của phần mềm cần được kiểm thử."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. In incremental development models, development is not necessarily cyclical.\n\nb) Is not correct. The test analyst usually needs to perform test analysis, design, implement, and execute tests for each increment.\n\nc) Is not correct. The test analyst’s work may be organized differently for each increment. Therefore, the initial time of involvement of the test analyst may vary for each increment.\n\nd) Is correct. Each increment is developed and tested independently. Therefore, the test analyst performs the same test activities for each increment (i.e., test analysis, test design, test implementation, and test execution).",
+      "vi": "Mỗi phần tăng thêm đều có chức năng mới cần được kiểm thử. Điều đó không buộc quy trình phải tuần hoàn hay TA phải tham gia cùng một thời điểm trong mọi lần phát triển.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Trong các mô hình phát triển tăng dần, phát triển không nhất thiết là chu kỳ.\n\nb) Không đúng. Chuyên viên phân tích kiểm thử thường cần thực hiện phân tích kiểm thử, thiết kế, triển khai và thực hiện các kiểm thử cho mỗi phần tăng thêm.\n\nc) Không đúng. Công việc của chuyên viên phân tích kiểm thử có thể được tổ chức khác nhau cho mỗi phần tăng thêm. Do đó, thời gian đầu tiên của sự tham gia của chuyên viên phân tích kiểm thử có thể khác nhau cho mỗi phần tăng thêm.\n\nd) Đúng. Mỗi sự gia tăng được phát triển và kiểm thử độc lập. Do đó, chuyên viên phân tích kiểm thử thực hiện các hoạt động kiểm thử tương tự cho mỗi lần tăng (ví dụ: phân tích kiểm thử, thiết kế kiểm thử, thực hiện kiểm thử và thực hiện kiểm thử)."
+    },
+    "questionPage": 9,
+    "answerPage": 10
+  },
+  {
+    "id": "2",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.2",
+    "learningObjective": "TA-1.2.2",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "During test analysis, the test analyst decides to use the 2-value boundary value analysis technique for a domain “age” representing a client’s age, which is used to determine the client’s discount. Which of the following tasks should the test analyst perform during test design?",
+      "vi": "Khi phân tích kiểm thử, TA chọn kỹ thuật phân tích giá trị biên hai giá trị cho miền “tuổi” của khách hàng để xác định mức giảm giá. TA nên làm việc nào sau đây trong giai đoạn **thiết kế kiểm thử**?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Define the test condition: “The system assigns a discount for a child less than 18 and a senior older than 64.”",
+        "vi": "Định nghĩa điều kiện kiểm thử: \" Hệ thống chỉ định giảm giá cho trẻ em dưới 18 tuổi và người cao tuổi trên 64 tuổi.\""
+      },
+      {
+        "id": "b",
+        "en": "Determine whether or not the test cases should document the specific amount of the expected discounts",
+        "vi": "Xác định liệu các ca kiểm thử có nên ghi lại số tiền cụ thể của các khoản giảm giá dự kiến hay không"
+      },
+      {
+        "id": "c",
+        "en": "Store the identified boundary values for clients’ ages in a test data repository to support automated test execution",
+        "vi": "Lưu trữ các giá trị giới hạn được xác định cho khách hàng độ tuổi trong kho dữ liệu kiểm thử để hỗ trợ thực hiện kiểm thử tự động"
+      },
+      {
+        "id": "d",
+        "en": "Write an automated test script using keyword-driven testing: “SetAge(18); VerifyDiscountIsNotAssigned().”",
+        "vi": "Viết một kịch bản kiểm thử tự động bằng cách sử dụng kiểm thử dựa trên từ khóa: \"SetAge(18); VerifyDiscountIsNotAssigned().\""
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. Test conditions are defined during test analysis.\n\nb) Is correct. During test design, the test analyst determines in which areas low-level test cases or high-level test cases are appropriate. Indicating specific amounts is low-level while indicating whether the discount is applied is high-level.\n\nc) Is not correct. Test data is created and prepared for test execution during test implementation.\n\nd) Is not correct. Test scripts are written during test implementation.",
+      "vi": "Quyết định có ghi rõ số tiền giảm dự kiến hay không thuộc thiết kế. Xác định điều kiện là phân tích; lưu dữ liệu và viết kịch bản tự động là triển khai.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Các điều kiện kiểm thử được xác định trong quá trình phân tích kiểm thử.\n\nb) Đúng. Trong quá trình thiết kế kiểm thử, chuyên viên phân tích kiểm thử xác định các khu vực nào là thích hợp với các ca kiểm thử cấp thấp hoặc ca kiểm thử cấp cao. Việc chỉ ra số tiền cụ thể là mức thấp trong khi chỉ ra liệu giảm giá có được áp dụng hay không là mức cao.\n\nc) Không đúng. Dữ liệu kiểm thử được tạo ra và chuẩn bị cho việc thực hiện kiểm thử trong quá trình thực hiện kiểm thử.\n\nd) Không đúng. Các kịch bản kiểm thử được viết trong quá trình thực hiện kiểm thử."
+    },
+    "questionPage": 9,
+    "answerPage": 10
+  },
+  {
+    "id": "3",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.2",
+    "learningObjective": "TA-1.2.3",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Based on the following (simplified) test case:\n\n**Input**: age below 18 **Expected output**: The system assigns a children’s discount\n\nA test analyst creates the following (simplified) test script using keyword-driven testing:\n\nEnterAge(17) VerifyChildrenDiscountApplied(yes) EnterAge(18) VerifyChildrenDiscountApplied(no)\n\nIn which test activity does this action take place?",
+      "vi": "Dựa trên ca kiểm thử (đơn giản) sau:\n\nTiền nhập: tuổi dưới 18 Tiền nhập dự kiến: Hệ thống chỉ định giảm giá cho trẻ em\n\nMột chuyên viên phân tích kiểm thử tạo ra kịch bản kiểm thử (đơn giản) sau đây bằng cách sử dụng kiểm thử dựa trên từ khóa:\n\nEnterAge(17) VerifyChildrenDiscount được áp dụng(có) EnterAge(18) VerifyChildrenDiscount được áp dụng(không)\n\n\nThao tác này thuộc hoạt động kiểm thử nào?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Test analysis",
+        "vi": "Phân tích kiểm thử"
+      },
+      {
+        "id": "b",
+        "en": "Test design",
+        "vi": "Thiết kế kiểm thử"
+      },
+      {
+        "id": "c",
+        "en": "Test implementation",
+        "vi": "Triển khai kiểm thử"
+      },
+      {
+        "id": "d",
+        "en": "Test execution",
+        "vi": "Thực thi kiểm thử"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. In test analysis, the TA defines test conditions, but no test scripts.\n\nb) Is not correct. In test design, the TA designs test cases. In this action, the test case is already given.\n\nc) Is correct. A test script implements a test case during test implementation.\n\nd) Is not correct. Test scripts are an input to test execution, not an outcome.",
+      "vi": "Đây là bước chuẩn bị để có thể chạy ca kiểm thử (test implementation), khác với việc chạy và đối chiếu kết quả (test execution).\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Trong phân tích kiểm thử, TA xác định các điều kiện kiểm thử, nhưng không có kịch bản kiểm thử.\n\nb) Không đúng. Trong thiết kế kiểm thử, TA thiết kế các ca kiểm thử. Trong hành động này, ca kiểm thử đã được đưa ra.\n\nc) Đúng. Một kịch bản kiểm thử thực hiện một ca kiểm thử trong quá trình thực hiện kiểm thử.\n\nd) Không đúng. Các kịch bản kiểm thử là một đầu vào để thực hiện kiểm thử, không phải là kết quả."
+    },
+    "questionPage": 10,
+    "answerPage": 11
+  },
+  {
+    "id": "4",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.3",
+    "learningObjective": "TA-1.3.3",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A medical application has an interface for a health card reader. As a test analyst, you require a simulator for the health card reader to replace the hardware devices in the system test environment. You state the following requirements for the simulator:\n\n- The simulator shall implement the exact interface specification to the medical information system as the real devices.\n\n- Testers with access to the system test environment shall be able to edit and manage the virtual health cards.\n\n- The simulator shall be available during system test implementation and execution of all increments.\n\nWhich of the following information is missing and should be added?",
+      "vi": "Một ứng dụng y tế có giao diện cho một người đọc thẻ sức khỏe. Là một chuyên viên phân tích kiểm thử, bạn cần một máy mô phỏng cho bộ đọc thẻ sức khỏe để thay thế các thiết bị phần cứng trong môi trường kiểm thử hệ thống. Bạn nêu các yêu cầu sau đây cho máy mô phỏng:\n\n- Máy mô phỏng phải thực hiện các thông số giao diện chính xác cho hệ thống thông tin y tế như các thiết bị thực.\n\n- Các kiểm thử viên có quyền truy cập vào môi trường kiểm tra hệ thống phải có thể chỉnh sửa và quản lý các thẻ sức khỏe ảo.\n\n- Máy mô phỏng phải có sẵn trong quá trình thực hiện và thực hiện các bước thử hệ thống.\n\n\nCòn thiếu thông tin nào cần bổ sung?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "A copy of the health card reader interface specification",
+        "vi": "Một bản sao của thông số kỹ thuật giao diện đọc thẻ sức khỏe"
+      },
+      {
+        "id": "b",
+        "en": "The specific period of time during which the simulator is needed",
+        "vi": "Thời gian cụ thể trong đó mô phỏng được cần thiết"
+      },
+      {
+        "id": "c",
+        "en": "A specific backup and restore procedure for the virtual health cards",
+        "vi": "Một quy trình sao lưu và khôi phục cụ thể cho thẻ sức khỏe ảo"
+      },
+      {
+        "id": "d",
+        "en": "The organizational unit which shall provide and maintain the simulator",
+        "vi": "Đơn vị tổ chức cung cấp và duy trì máy mô phỏng"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. A reference to the existing interface specification is sufficient and already included in the first requirement item.\n\nb) Is not correct. The third requirement item already indicates that the simulator is needed during test implementation and execution. The specific time periods can be derived from the test schedule.\n\nc) Is not correct. Backup and restore procedures are overarching needs of the test environment. Individual components like the health card simulator do not need specific backup and restore procedures.\n\nd) Is correct. The responsibility for making the simulator available is one of the needed information items listed in the syllabus.",
+      "vi": "Ngoài đặc tả giao diện, quyền và thời gian sẵn sàng, cần chỉ rõ đơn vị cung cấp và bảo trì trình mô phỏng.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Một tham chiếu đến đặc điểm giao diện hiện có là đủ và đã được đưa vào mục yêu cầu đầu tiên.\n\nb) Không đúng. Điểm yêu cầu thứ ba đã chỉ ra rằng máy mô phỏng là cần thiết trong quá trình thực hiện và thực hiện kiểm thử. Các khoảng thời gian cụ thể có thể được rút ra từ lịch trình kiểm thử.\n\nc) Không đúng. Các quy trình sao lưu và khôi phục là nhu cầu chung của môi trường kiểm thử. Các thành phần cá nhân như máy mô phỏng thẻ sức khỏe không cần các thủ tục sao lưu và khôi phục cụ thể.\n\nd) Đúng. Trách nhiệm để cung cấp máy mô phỏng là một trong những thông tin cần thiết được liệt kê trong chương trình học."
+    },
+    "questionPage": 10,
+    "answerPage": 11
+  },
+  {
+    "id": "5",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.3",
+    "learningObjective": "TA-1.3.4",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A mobile network operator’s existing rating and billing system will be replaced by new software. As rating and billing rules are very complex, the project test strategy plans to test the functional correctness with several days of live network traffic.\n\nAs a test analyst, you want to solve the test oracle problem of generating the details of expected bills for a large amount of traffic with a pseudo-oracle. Which of the following solutions can serve as a pseudo-oracle?",
+      "vi": "Hệ thống xếp hạng và thanh toán hiện có của một nhà khai thác mạng di động sẽ được thay thế bằng phần mềm mới. Vì các quy tắc xếp hạng và hóa đơn rất phức tạp, chiến lược kiểm thử dự án dự định kiểm tra tính chính xác chức năng với nhiều ngày lưu lượng mạng trực tiếp.\n\n\nĐể tạo chi tiết hóa đơn mong đợi cho lưu lượng lớn, bạn muốn dùng một hệ thống đối chứng (pseudo-oracle). Giải pháp nào có thể đảm nhận vai trò đó?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Run the existing in-house rating and billing system in the test environment to generate the expected results",
+        "vi": "Thực hiện hệ thống xếp hạng và hóa đơn nội bộ hiện có trong môi trường kiểm thử để tạo ra kết quả mong đợi"
+      },
+      {
+        "id": "b",
+        "en": "Use test scripts to generate expected results in simple test cases and accept all other actual results",
+        "vi": "Sử dụng các kịch bản kiểm thử để tạo ra kết quả mong đợi trong các ca kiểm thử đơn giản và chấp nhận tất cả các kết quả thực tế khác"
+      },
+      {
+        "id": "c",
+        "en": "Run automated scripts to verify the phone call counts, durations, and types on the bills based on the traffic data",
+        "vi": "Thực hiện các kịch bản tự động để xác minh số lượng cuộc gọi điện thoại, thời gian và loại trên hóa đơn dựa trên dữ liệu giao thông"
+      },
+      {
+        "id": "d",
+        "en": "Selectively change the call durations in the live network traffic and verify that the bills change accordingly",
+        "vi": "Thay đổi thời gian gọi trong lưu lượng mạng trực tiếp và xác minh rằng các hóa đơn thay đổi tương ứng"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. The legacy system was developed independently to fulfill the same specifications, so it can serve as a ready-made pseudo-oracle.\n\nb) Is not correct. Restricting the test oracle to simple data and letting everything else pass is not an appropriate approach to testing for functional correctness. Complex test cases often induce high risk.\n\nc) Is not correct. This is property-based testing because it only verifies the consistency of inputs and outputs, not the complete correctness of the test results.\n\nd) Is not correct. This is metamorphic testing.",
+      "vi": "Hệ thống tính cước cũ có thể chạy độc lập trên cùng lưu lượng để tạo kết quả đối chứng (pseudo-oracle).\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Hệ thống di sản được phát triển độc lập để đáp ứng các đặc điểm tương tự, vì vậy nó có thể phục vụ như một giả thuyết đã sẵn sàng.\n\nb) Không đúng. Việc giới hạn lời nói kiểm thử chỉ với dữ liệu đơn giản và để mọi thứ khác đi không phải là một cách tiếp cận thích hợp để kiểm tra tính chính xác chức năng. Các ca kiểm thử phức tạp thường gây ra nguy cơ cao.\n\nc) Không đúng. Đây là kiểm thử dựa trên tính chất vì nó chỉ xác minh sự nhất quán của các đầu vào và đầu ra, không phải sự chính xác hoàn toàn của kết quả kiểm thử.\n\nd) Không đúng. Đây là kiểm thử biến hình."
+    },
+    "questionPage": 11,
+    "answerPage": 11
+  },
+  {
+    "id": "6",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.3",
+    "learningObjective": "TA-1.3.5",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following statements about anonymized test data is MOST likely to be true?",
+      "vi": "Nhận định nào về dữ liệu kiểm thử đã ẩn danh có khả năng đúng nhất?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Test data may lack the variability required for thorough testing",
+        "vi": "Dữ liệu kiểm thử có thể không có sự biến đổi cần thiết cho các kiểm thử kỹ lưỡng"
+      },
+      {
+        "id": "b",
+        "en": "Test data will be restricted to input data only",
+        "vi": "Dữ liệu kiểm thử sẽ chỉ giới hạn trong dữ liệu nhập"
+      },
+      {
+        "id": "c",
+        "en": "Test data will be outdated as it is time-sensitive",
+        "vi": "Dữ liệu kiểm thử sẽ lỗi thời vì nó nhạy cảm với thời gian"
+      },
+      {
+        "id": "d",
+        "en": "Test data will primarily serve as keywords for keyword-driven testing",
+        "vi": "Dữ liệu kiểm thử sẽ chủ yếu phục vụ như là từ khóa cho các bài kiểm thử dựa trên từ khóa"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. Anonymized data comes from production data, which may lack the variability required for thorough testing of various scenarios, including negative testing.\n\nb) Is not correct. Anonymized data comes from production data, and production data is not limited to input data. It can also contain, for example, expected results and configuration data.\n\nc) Is not correct. There is no direct connection between anonymization and time sensitivity or data aging.\n\nd) Is not correct. Anonymized production data may be used as values for keyword parameters rather than keywords themselves. Keywords are usually defined based on business processes, not on anonymized production data.",
+      "vi": "Ẩn danh có thể làm giảm sự đa dạng của dữ liệu. Dữ liệu đã ẩn danh chưa chắc đủ đại diện cho mọi tình huống.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Dữ liệu ẩn danh đến từ dữ liệu sản xuất, có thể thiếu sự biến đổi cần thiết cho kiểm tra kỹ lưỡng các kịch bản khác nhau, bao gồm cả kiểm thử tiêu cực.\n\nb) Không đúng. Dữ liệu ẩn danh đến từ dữ liệu sản xuất, và dữ liệu sản xuất không giới hạn trong dữ liệu nhập. Nó cũng có thể chứa, ví dụ, kết quả dự kiến và dữ liệu cấu hình.\n\nc) Không đúng. Không có mối liên hệ trực tiếp giữa việc ẩn danh và độ nhạy cảm thời gian hoặc tuổi tác dữ liệu.\n\nd) Không đúng. Dữ liệu sản xuất ẩn danh có thể được sử dụng như các giá trị cho các tham số từ khóa thay vì chính từ khóa. Từ khóa thường được xác định dựa trên các quy trình kinh doanh, chứ không phải trên dữ liệu sản xuất ẩn danh."
+    },
+    "questionPage": 11,
+    "answerPage": 12
+  },
+  {
+    "id": "7",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.3",
+    "learningObjective": "TA-1.3.6",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are testing a queueing system using keyword-driven testing. The following keywords are available:\n\n- Start() – creates an empty queue\n\n- Enqueue(e) - inserts element e at the end of the queue\n\n- Dequeue() - removes an element from the beginning of the queue\n\n- CreateQueue(e1, e2, ..., en) – a composite keyword equivalent to the sequence of keywords: Enqueue(e1), Enqueue(e2), ..., Enqueue(en)\n\n- AssertFirstElement(e) - checks if there is an element e at the beginning of the queue; if not, the system returns an error message\n\n\n\n- AssertEmpty() - checks if the queue is empty; if not, the system returns an error message\n\nYou have designed the following test scripts:\n\ni) Start(); Enqueue(A); Enqueue(B); Dequeue();AssertFirstElement(A)\n\nii) Start(); Enqueue(A); Enqueue(B); Dequeue(); AssertNonempty()\n\niii) Start(); Enqueue(A); Dequeue(); Enqueue(B); AssertFirstElement(B)\n\niv) Start(); CreateQueue(A, B); Dequeue(); Dequeue(); AssertEmpty()\n\nv) Start(); CreateQueue(A, B); Dequeue(); AssertFirstElement(B)\n\nWhich of these test scripts verify the following acceptance criterion using the available keywords: \"If more elements were added to the queue than removed, the queue is not empty\"?",
+      "vi": "Bạn đang kiểm thử một hệ thống xếp hàng bằng cách sử dụng kiểm tra từ khóa. Các từ khóa sau đây có sẵn:\n\n- Start() – tạo hàng đợi rỗng\n\n- Enqueue(e) - thêm e vào cuối hàng đợi\n\n- Dequeue() - lấy phần tử đầu hàng đợi ra\n\n- CreateQueue(e1, e2, ..., en) – từ khóa tổng hợp tương đương chuỗi lệnh: Enqueue(e1), Enqueue(e2), ..., Enqueue(en)\n\n- AssertFirstElement(e) - kiểm tra e có ở đầu hàng đợi không; nếu không, hệ thống báo lỗi\n\n\n\n- AssertEmpty() - kiểm tra hàng đợi có rỗng không; nếu không, hệ thống báo lỗi\n\nBạn đã thiết kế các kịch bản kiểm thử sau:\n\ni) Start(); Enqueue(A); Enqueue(B); Dequeue();AssertFirstElement(A)\n\nii) Start(); Enqueue(A); Enqueue(B); Dequeue(); AssertNonempty()\n\niii) Start(); Enqueue(A); Dequeue(); Enqueue(B); AssertFirstElement(B)\n\niv) Start(); CreateQueue(A, B); Dequeue(); Dequeue(); AssertEmpty()\n\nv) Start(); CreateQueue(A, B); Dequeue(); AssertFirstElement(B)\n\n\nVới các từ khóa có sẵn, những kịch bản nào kiểm chứng tiêu chí chấp nhận: “Nếu số phần tử được thêm vào lớn hơn số bị lấy ra thì hàng đợi không rỗng”?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "i), ii) and iii)",
+        "vi": "i), ii) và iii)"
+      },
+      {
+        "id": "b",
+        "en": "ii), iv), and v)",
+        "vi": "ii), iv), và v)"
+      },
+      {
+        "id": "c",
+        "en": "iii) and v)",
+        "vi": "iii) và v)"
+      },
+      {
+        "id": "d",
+        "en": "ii) and iv)",
+        "vi": "ii) và iv)"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "i) Is not correct. The verification is wrong because the remaining element is B, not A. ii) Is not correct. The verification uses the keyword “AssertNonempty()” which is not available. It must be specified before using it. iii) Is correct. The test script inserts an element A, it removes it, and then inserts a second element B. So, the queue is not empty and contains element B, which is verified by the assertion iv) Is not correct. The verification is correct, but the test verifies that the queue is empty if the number of inserted elements equals the number of removed elements, which is not what the acceptance criterion says. v) Is correct. The test script inserts two elements, A and B, first. Then, it removes one, so after this removal, the queue is not empty and contains element B, which is verified by the assertion AssertFirstElement(B). This verifies the acceptance criterion.",
+      "vi": "Ở iii và v, số lần thêm lớn hơn số lần lấy ra và B phải ở đầu hàng đợi. Phải kiểm tra cả trạng thái cuối lẫn tính hợp lệ của từ khóa.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\ni) Không đúng. Việc xác minh là sai bởi vì phần còn lại là B, không phải A. Việc xác minh sử dụng từ khóa \"AssertNonempty()\" không có sẵn. Nó phải được xác định trước khi sử dụng. iii) Có đúng. Các kịch bản kiểm thử đưa vào một yếu tố A, nó loại bỏ nó, và sau đó nhập một yếu tố thứ hai B. Vì vậy, hàng không trống và chứa yếu tố B, được xác minh bằng tuyên bố iv) Không đúng. Việc xác minh là đúng, nhưng kiểm thử xác minh rằng hàng đợi trống nếu số lượng các yếu tố được đưa vào bằng với số lượng các yếu tố bị loại bỏ, đó không phải là điều mà tiêu chí chấp nhận nói. v) Có đúng. Các kịch bản kiểm thử đầu tiên đưa vào hai yếu tố, A và B. Sau đó, nó loại bỏ một, vì vậy sau khi loại bỏ này, hàng không trống và chứa yếu tố B, được xác minh bằng tuyên bố AssertFirstElement(B. Điều này xác minh tiêu chí chấp nhận."
+    },
+    "questionPage": 11,
+    "answerPage": 12
+  },
+  {
+    "id": "8",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 1,
+    "lesson": "1.3",
+    "learningObjective": "TA-1.3.7",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "As a test analyst in an incremental-iterative development process, how can you BEST support the management of testware in the test management tool?",
+      "vi": "Trong quy trình phát triển lặp và tăng dần, TA có thể hỗ trợ tốt nhất việc quản lý testware trong công cụ quản lý kiểm thử bằng cách nào?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Defining a standard severity classification for failures in test execution",
+        "vi": "Định nghĩa một loại hạng nặng tiêu chuẩn cho các lỗi trong việc thực hiện kiểm thử"
+      },
+      {
+        "id": "b",
+        "en": "Specifying the pseudonymization procedure for test data extracted from the live system",
+        "vi": "Định nghĩa quy trình đặt tên giả mạo cho dữ liệu kiểm thử được lấy từ hệ thống trực tiếp"
+      },
+      {
+        "id": "c",
+        "en": "Managing the configuration of the test environments",
+        "vi": "Quản lý cấu hình môi trường kiểm thử"
+      },
+      {
+        "id": "d",
+        "en": "Selecting the most suitable set of test cases for regression testing",
+        "vi": "Chọn bộ các ca kiểm thử phù hợp nhất cho kiểm thử hồi quy"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. A severity classification supports defect management rather than the test management tool. Setting up defect management is the responsibility of the test manager.\n\nb) Is not correct. A pseudonymization procedure supports test data management rather than the test management tool.\n\nc) Is not correct. Managing the configuration of the test environments supports configuration management rather than the test management tool.\n\nd) Is correct. Selecting the suitable set of test cases for regression testing (i.e., manual/automated test execution) is a typical task of the test analyst related to testware management in the test management tool. It involves selecting and organizing the right set of test cases for each release, which is crucial in incremental and iterative development models.",
+      "vi": "Việc chọn bộ ca phù hợp để chạy hồi quy gắn trực tiếp với quản lý testware trong công cụ quản lý kiểm thử.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Một phân loại độ nghiêm trọng hỗ trợ quản lý lỗi thay vì công cụ quản lý kiểm thử. Việc thiết lập quản lý lỗi là trách nhiệm của người quản lý kiểm thử.\n\nb) Không đúng. Một thủ tục đặt tên giả sử hỗ trợ quản lý dữ liệu kiểm thử thay vì công cụ quản lý kiểm thử.\n\nc) Không đúng. Quản lý cấu hình của môi trường kiểm thử hỗ trợ quản lý cấu hình thay vì công cụ quản lý kiểm thử.\n\nd) Đúng. Việc chọn một tập hợp các ca kiểm thử phù hợp cho việc kiểm thử hồi quy (ví dụ, thực hiện kiểm thử thủ công/động cơ) là một nhiệm vụ điển hình của chuyên viên phân tích kiểm thử liên quan đến quản lý tài sản kiểm thử trong công cụ quản lý kiểm thử. Nó liên quan đến việc chọn và tổ chức bộ các ca kiểm thử phù hợp cho mỗi bản phát hành, điều này rất quan trọng trong các mô hình phát triển tăng dần và lặp lại."
+    },
+    "questionPage": 12,
+    "answerPage": 13
+  },
+  {
+    "id": "9",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "multiple",
+    "chapter": 2,
+    "lesson": "2.1",
+    "learningObjective": "TA-2.1.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 2,
+    "question": {
+      "en": "Which of the following are examples of how a test analyst can contribute to product risk analysis?",
+      "vi": "Những ví dụ nào thể hiện đóng góp của TA vào việc phân tích rủi ro sản phẩm?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Interviewing business analysts about what can go wrong with the application",
+        "vi": "Ghiên cứu các nhà phân tích kinh doanh về những gì có thể sai với ứng dụng"
+      },
+      {
+        "id": "b",
+        "en": "Determining the scope of regression testing by performing an impact analysis",
+        "vi": "Xác định phạm vi kiểm thử hồi quy bằng cách thực hiện phân tích tác động"
+      },
+      {
+        "id": "c",
+        "en": "Identifying and assessing new product risks that occur during test execution",
+        "vi": "Xác định và đánh giá các rủi ro sản phẩm mới xảy ra trong quá trình thực hiện kiểm thử"
+      },
+      {
+        "id": "d",
+        "en": "Estimating the damage that each product risk may cause when it occurs",
+        "vi": "Đếm lượng thiệt hại mà mỗi rủi ro sản phẩm có thể gây ra khi nó xảy ra"
+      },
+      {
+        "id": "e",
+        "en": "Applying the most suitable test techniques for each product risk",
+        "vi": "Sử dụng các kỹ thuật kiểm thử phù hợp nhất cho từng rủi ro sản phẩm"
+      }
+    ],
+    "correctAnswers": [
+      "a",
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is correct. This is the contribution of the test analyst during risk identification, which is part of risk analysis.\n\nb) Is not correct. This is the contribution of the test analyst, but during risk control, not risk analysis.\n\nc) Is not correct. This task belongs to risk monitoring, not risk analysis.\n\nd) Is correct. This is the contribution of the test analyst during risk assessment, which is part of risk analysis.\n\ne) Is not correct. Applying test techniques is a risk mitigation activity that is not part of risk analysis.",
+      "vi": "Phỏng vấn chuyên viên nghiệp vụ để nhận diện rủi ro và ước lượng thiệt hại để đánh giá tác động đều thuộc phân tích rủi ro.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Đây là đóng góp của chuyên viên phân tích kiểm thử trong quá trình xác định rủi ro, đó là một phần của phân tích rủi ro.\n\nb) Không đúng. Đây là sự đóng góp của chuyên viên phân tích kiểm thử, nhưng trong quá trình kiểm soát rủi ro, không phải phân tích rủi ro.\n\nc) Không đúng. Nhiệm vụ này thuộc về giám sát rủi ro, không phải phân tích rủi ro.\n\nd) Đúng. Đây là sự đóng góp của chuyên viên phân tích kiểm thử trong quá trình đánh giá rủi ro, đó là một phần của phân tích rủi ro.\n\ne) Không đúng. Việc áp dụng các kỹ thuật kiểm thử là một hoạt động giảm rủi ro không phải là một phần của phân tích rủi ro."
+    },
+    "questionPage": 13,
+    "answerPage": 13
+  },
+  {
+    "id": "10",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 2,
+    "lesson": "2.2",
+    "learningObjective": "TA-2.2.1",
+    "kLevel": "K4",
+    "points": 3,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are given traceability information about the implemented functions (F1-F5), identified risks (R1-R5), and regression test cases (TC1-TC6) in the form of the following traceability matrices:\n\n| F\\R | R1 | R2 | R3 | R4 | R5 |\n| --- | --- | --- | --- | --- | --- |\n| F1 | X |  |  |  |  |\n| F2 | X | X |  |  |  |\n| F3 |  | X |  | X | X |\n| F4 | X |  | X | X |  |\n| F5 | X |  |  |  | X |\n\n| R\\TC | TC1 | TC2 | TC3 | TC4 | TC5 | TC6 |\n| --- | --- | --- | --- | --- | --- | --- |\n| R1 | X | X |  |  |  |  |\n| R2 | X |  | X |  |  |  |\n| R3 | X |  |  | X |  |  |\n| R4 |  |  | X |  | X |  |\n| R5 | X |  |  |  |  | X |\n\nYou also have the following information about the risk levels for all of the identified risks:\n\n| Risk | Risk level |\n| --- | --- |\n| R1 | $15,000 |\n| R2 | $10,000 |\n| R3 | $2,000 |\n| R4 | $5,000 |\n| R5 | $20,000 |\n\nAll six test cases were executed in the last test cycle. Then, you are informed that the implementation of\n\n\n\nF3 has changed. You follow risk-based testing and apply an impact analysis, which allows executing only the test cases affected by code changes since the last test execution.\n\nDuring the next regression test suite execution, which test case should be executed LAST?",
+      "vi": "Bạn được cung cấp thông tin về khả năng truy xuất về các chức năng được thực hiện (F1-F5), rủi ro xác định (R1-R5) và ca kiểm thử hồi quy (TC1-TC6) dưới dạng các matrices truy cập sau:\n\n| F\\R | R1 | R2 | R3 | R4 | R5 |\n| --- | --- | --- | --- | --- | --- |\n| F1 | X |   |   |   |   |\n| F2 | X | X |   |   |   |\n| F3 |   | X |   | X | X |\n| F4 | X |   | X | X |   |\n| F5 | X |   |   |   | X |\n\n| R\\TC | TC1 | TC2 | TC3 | TC4 | TC5 | TC6 |\n| --- | --- | --- | --- | --- | --- | --- |\n| R1 | X | X |   |   |   |   |\n| R2 | X |   | X |   |   |   |\n| R3 | X |   |   | X |   |   |\n| R4 |   |   | X |   | X |   |\n| R5 | X |   |   |   |   | X |\n\nBạn cũng có những thông tin sau về mức độ rủi ro cho tất cả các rủi ro được xác định:\n\n| Nguy cơ | Mức độ rủi ro |\n| --- | --- |\n| R1 | $15,000 |\n| R2 | $10,000 |\n| R3 | $2,000 |\n| R4 | $5,000 |\n| R5 | $20,000 |\n\nTất cả sáu ca kiểm thử đều được thực hiện trong chu kỳ kiểm thử cuối cùng. Sau đó, bạn được thông báo rằng việc thực hiện\n\n\n\nF3 đã thay đổi. Bạn thực hiện kiểm thử dựa trên rủi ro và áp dụng phân tích tác động, cho phép chỉ thực hiện các ca kiểm thử bị ảnh hưởng bởi thay đổi mã kể từ lần kiểm thử cuối cùng.\n\n\nTrong lần chạy bộ kiểm thử hồi quy tiếp theo, nên thực thi ca nào **cuối cùng**?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "TC4",
+        "vi": "TC4"
+      },
+      {
+        "id": "b",
+        "en": "TC5",
+        "vi": "TC5"
+      },
+      {
+        "id": "c",
+        "en": "TC1",
+        "vi": "TC1"
+      },
+      {
+        "id": "d",
+        "en": "TC3",
+        "vi": "TC3"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "First, an impact analysis is performed to determine which test cases are affected by the change in F3: F3 is traced back to R2, R4, and R5. These risks are traced to the following test cases:\n\n- R2 to TC1 and TC3\n\n- R4 to TC3 and TC5\n\n- R5 to TC1 and TC6 Therefore, the next regression test execution should involve only TC1, TC3, TC5 and TC6. Next, risk-based testing is applied to prioritize these test cases. From the risk level information, the order of risk mitigation should be R5, R2, and then R4. Hence, the priority is:\n\n- First, execute TC1 and TC6 to cover R5.\n\n- Next, execute TC3 to cover R2 (TC1 has already been executed).\n\n- At last, execute TC5 to cover R4 (TC3 has already been executed). So, the test case to be executed last is TC5, and the correct answer is b.",
+      "vi": "Truy vết đến R2, R4 và R5. Ưu tiên R5 bằng TC1 và TC6, tiếp đến R2 bằng TC3. TC5 là ca cuối cùng còn cần để bao phủ R4.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nĐầu tiên, một phân tích tác động được thực hiện để xác định các ca kiểm thử nào bị ảnh hưởng bởi sự thay đổi trong F3: F3 được truy xuất trở lại R2, R4 và R5. Những rủi ro này được theo dõi đến các ca kiểm thử sau:\n\n- R2 đến TC1 và TC3\n\n- R4 đến TC3 và TC5\n\n- R5 đến TC1 và TC6 Do đó, việc thực hiện kiểm thử hồi quy tiếp theo chỉ nên liên quan đến TC1, TC3, TC5 và TC6. Tiếp theo, kiểm thử dựa trên rủi ro được áp dụng để ưu tiên các ca kiểm thử này. Theo thông tin về mức độ rủi ro, thứ tự giảm thiểu rủi ro nên là R5, R2 và sau đó là R4. Do đó, ưu tiên là:\n\n- Đầu tiên, thực hiện TC1 và TC6 để bao phủ R5.\n\n- Tiếp theo, thực hiện TC3 để bao gồm R2 (TC1 đã được thực hiện).\n\n- Cuối cùng, thực hiện TC5 để bao gồm R4 (TC3 đã được thực hiện). Vì vậy, ca kiểm thử được thực hiện cuối cùng là TC5, và câu trả lời chính xác là b."
+    },
+    "questionPage": 13,
+    "answerPage": 14
+  },
+  {
+    "id": "11",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "multiple",
+    "chapter": 2,
+    "lesson": "2.2",
+    "learningObjective": "TA-2.2.1",
+    "kLevel": "K4",
+    "points": 3,
+    "requiredAnswers": 2,
+    "question": {
+      "en": "You are system-testing a mobile banking application. The development is divided between a backend team that designs the business logic on the servers and a frontend team that designs the graphical user interface (GUI) and the application on the mobile devices. The backend team is experienced and can debug and resolve defects quickly and reliably. The frontend team has undergone a lot of staff turnover.\n\nRecently, critical failures occurred in production and were resolved in the previous release:\n\n- Payments rejected by the destination banks due to invalid bank account numbers. The root cause was insufficient validation of bank accounts in the mobile devices.\n\n- Incorrectly displayed GUI elements on some screen sizes and resolutions that obstructed users when entering payments.\n\nThe next release will contain the following changes:\n\n- A new feature was added that allows users to make payments by taking a photo of an invoice with their mobile device.\n\n- A major defect in the calculation of the account balance was fixed.\n\n- The navigation bar in the GUI was redesigned to comply with accessibility standards.\n\nYou have a comprehensive regression test suite with tests categorized by the impact of potential failures. Due to limited testing resources, you cannot execute them all, so you chose the history-based regression testing strategy. Which of the following test objectives suits this scenario THE BEST?",
+      "vi": "Bạn đang kiểm thử hệ thống một ứng dụng ngân hàng di động. Việc phát triển được chia giữa một nhóm backend thiết kế logic kinh doanh trên máy chủ và một nhóm frontend thiết kế giao diện người dùng đồ họa (GUI) và ứng dụng trên các thiết bị di động. Nhóm hậu thuẫn có kinh nghiệm và có thể gỡ lỗi và giải quyết các lỗi nhanh chóng và đáng tin cậy. Nhóm đầu tiên đã trải qua rất nhiều chuyển đổi nhân viên.\n\nGần đây, các lỗi nghiêm trọng đã xảy ra trong sản xuất và đã được giải quyết trong bản phát hành trước đó:\n\n- Các khoản thanh toán bị các ngân hàng đích từ chối do số tài khoản ngân hàng không hợp lệ. Nguyên nhân gốc là việc xác thực tài khoản ngân hàng trong các thiết bị di động không đủ.\n\n- Ghiển thị không chính xác các yếu tố GUI trên một số kích thước màn hình và độ phân giải mà cản trở người dùng khi nhập thanh toán.\n\nBản phát hành tiếp theo sẽ chứa những thay đổi sau:\n\n- Một tính năng mới được thêm vào cho phép người dùng thanh toán bằng cách chụp ảnh hóa đơn với thiết bị di động của họ.\n\n- Một lỗi lớn trong việc tính toán số dư tài khoản đã được xác định.\n\n- Các thanh điều hướng trong GUI đã được thiết kế lại để phù hợp với các tiêu chuẩn truy cập.\n\n\nBộ kiểm thử hồi quy của bạn bao quát các chức năng và được phân loại theo tác động của sự cố tiềm ẩn. Do nguồn lực có hạn, bạn không thể chạy hết nên chọn chiến lược hồi quy dựa trên lịch sử. Mục tiêu kiểm thử nào phù hợp nhất?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Execute all regression tests for the bank account validation using both photo-based and manually entered invoice payments",
+        "vi": "Thực hiện tất cả các kiểm thử hồi quy cho việc xác thực tài khoản ngân hàng bằng cách sử dụng cả các khoản thanh toán hóa đơn dựa trên ảnh và nhập tay"
+      },
+      {
+        "id": "b",
+        "en": "Execute all regression tests for the settlement of payments and other features related to balance calculations",
+        "vi": "Thực hiện tất cả các kiểm thử hồi quy cho việc thanh toán các khoản thanh toán và các tính năng khác liên quan đến tính toán cân bằng"
+      },
+      {
+        "id": "c",
+        "en": "Execute all regression tests with a critical or major risk impact of potential failures",
+        "vi": "Thực hiện tất cả các kiểm thử hồi quy với tác động nguy cơ quan trọng hoặc lớn của các thất bại tiềm ẩn"
+      },
+      {
+        "id": "d",
+        "en": "Execute the regression tests of the GUI containing the navigation bar on mobile devices with various displays, prioritized by the device distribution statistics",
+        "vi": "Thực hiện các kiểm thử hồi quy của GUI chứa thanh điều hướng trên các thiết bị di động với nhiều màn hình khác nhau, được ưu tiên bởi số liệu phân phối thiết bị"
+      },
+      {
+        "id": "e",
+        "en": "Execute at least one regression test for each requirement, prioritizing the most frequently used scenarios",
+        "vi": "Thực hiện ít nhất một kiểm thử hồi quy cho mỗi yêu cầu, ưu tiên các kịch bản được sử dụng thường xuyên nhất"
+      }
+    ],
+    "correctAnswers": [
+      "a",
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is correct. Your historical data shows that bank account validation has a high likelihood of failure and a critical impact. Photographic recognition of bank accounts adds further risks.\n\nb) Is not correct. While the impact of a failure in the balance calculation is major, the backend team is reliable, so the likelihood of regression is very low. The overall risk does not justify executing all regression tests in this area.\n\nc) Is not correct. For features unrelated to the changes, the likelihood of failures is very low, so a major risk impact has a relatively low risk level. Due to the limited resources, regression testing should be limited to tests with critical risk impact not related to the changes, and tests with major risk impact can be omitted.\n\nd) Is correct. Historical data shows that the incorrect display of dialog elements on various mobile devices is highly likely to fail. The change of the navigation bar affects such dialog elements, so the risk level of regression in the graphical user interface is high.\n\ne) Is not correct. 100% coverage of the requirements would be coverage-based regression testing, not history-based regression testing.",
+      "vi": "Chiến lược dựa trên lịch sử ưu tiên hai vùng từng gây sự cố: xác thực tài khoản và hiển thị trên các thiết bị. Tính cả cách nhập bằng ảnh và thủ công.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Dữ liệu lịch sử của bạn cho thấy việc xác thực tài khoản ngân hàng có khả năng thất bại cao và tác động nghiêm trọng. Việc nhận dạng hình ảnh tài khoản ngân hàng thêm vào những rủi ro.\n\nb) Không đúng. Trong khi tác động của một thất bại trong tính toán cân bằng là lớn, nhóm backend là đáng tin cậy, do đó khả năng hồi phục rất thấp. Nguy cơ tổng thể không biện minh cho việc thực hiện tất cả các kiểm thử hồi quy trong lĩnh vực này.\n\nc) Không đúng. Đối với các tính năng không liên quan đến những thay đổi, khả năng thất bại rất thấp, vì vậy tác động rủi ro lớn có mức độ rủi ro tương đối thấp. Do nguồn lực hạn chế, kiểm thử hồi quy nên được giới hạn ở các kiểm thử có tác động nguy cơ quan trọng không liên quan đến những thay đổi, và các kiểm thử có tác động nguy cơ lớn có thể bị bỏ qua.\n\nd) Đúng. Dữ liệu lịch sử cho thấy rằng việc hiển thị không chính xác các yếu tố đối thoại trên các thiết bị di động khác nhau có nhiều khả năng sẽ thất bại. Thay đổi thanh điều hướng ảnh hưởng đến các yếu tố đối thoại như vậy, vì vậy mức độ rủi ro của sự lùi lại trong giao diện người dùng đồ họa là cao.\n\ne) Không đúng. 100% bảo hiểm của các yêu cầu sẽ là kiểm thử hồi quy dựa trên bảo hiểm, chứ không phải kiểm thử hồi quy dựa trên lịch sử."
+    },
+    "questionPage": 14,
+    "answerPage": 15
+  },
+  {
+    "id": "12",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.1",
+    "learningObjective": "TA-3.1.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A code complexity evaluation system takes two integers as input, representing the cyclomatic complexity (CC) and the number of variables in the code (VAR). The system checks whether the code is complex based on the following model:\n\n**IF** (CC ≥10) **AND** (VAR ≥8) **THEN RETURN** “the code is complex”\n\nThe domain determined by the intersection of the above two borders is a set of points in two-dimensional space with integer coordinates (CC, VAR).\n\nYou want to test the functional correctness of the implementation of this domain using domain testing.\n\nWhich set of test points could result from using the SIMPLIFIED domain coverage to test the correctness of this domain implementation?",
+      "vi": "Một hệ thống đánh giá độ phức tạp của mã lấy hai số nguyên tử như là đầu vào, đại diện cho độ phức tạp chu kỳ (CC) và số lượng biến trong mã (VAR). Hệ thống kiểm tra xem mã có phức tạp hay không dựa trên mô hình sau:\n\n**IF** (CC ≥10) **AND** (VAR ≥8) **THEN RETURN** “the code is complex”\n\nKhu vực được xác định bởi sự giao nhau của hai biên trên là một tập hợp các điểm trong không gian hai chiều với các phối hợp số nguyên (CC, VAR).\n\nBạn muốn kiểm tra tính chính xác chức năng của việc thực hiện domain này bằng cách sử dụng domain testing.\n\n\nTập điểm kiểm thử nào có thể được chọn để kiểm tra việc triển khai miền này theo tiêu chí **bao phủ miền đơn giản** (simplified domain coverage)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "(12, 7), (12, 8), (9, 10), (10, 10)",
+        "vi": "(12, 7), (12, 8), (9, 10), (10, 10)"
+      },
+      {
+        "id": "b",
+        "en": "(6, 5), (10, 8), (13, 10)",
+        "vi": "(6, 5), (10, 8), (13, 10)"
+      },
+      {
+        "id": "c",
+        "en": "(11, 8), (11, 9), (9, 11), (10, 11)",
+        "vi": "(11, 8), (11, 9), (9, 11), (10, 11)"
+      },
+      {
+        "id": "d",
+        "en": "(10, 10), (12, 8), (15, 11)",
+        "vi": "(10, 10), (12, 8), (15, 11)"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. In simplified domain coverage for inequality borders, each boundary must be tested using ON and OFF points. (12, 8) and (12, 7) are ON and OFF for the boundary VAR ≥8. (10, 10) and (9, 10) are ON and OFF points for the boundary CC ≥10. Hence, these four points form a set of test points according to the simplified domain coverage.\n\nb) Is not correct. (10, 8) is ON for both boundaries, but each ON point for a given boundary should be an IN point for all the other boundaries. Also, OFF points for both boundaries are missing. Moreover, (6, 5) is neither ON nor OFF for any of the borders.\n\nc) Is not correct. An OFF point for the boundary VAR ≥8 is missing. Also, (11, 9) is neither ON nor OFF for any of the borders.\n\nd) Is not correct. (15, 11) is neither ON nor OFF for any of the borders. Also, OFF points are missing for both borders.",
+      "vi": "Với VAR ≥ 8, cặp ON/OFF là (12, 8) và (12, 7). Với CC ≥ 10, cặp tương ứng là (10, 10) và (9, 10).\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Trong phạm vi bao phủ đơn giản hóa đối với ranh giới bất bình đẳng, mỗi ranh giới phải được kiểm tra bằng cách sử dụng các điểm ON và OFF. (12, 8) và (12, 7) là ON và OFF cho ranh giới VAR ≥8. (10, 10) và (9, 10) là các điểm ON và OFF cho ranh giới CC ≥10. Do đó, bốn điểm này tạo thành một tập hợp các điểm kiểm thử theo phạm vi phạm vi đơn giản hóa.\n\nb) Không đúng. (10, 8) là ON cho cả hai ranh giới, nhưng mỗi điểm ON cho một ranh giới nhất định nên là điểm IN cho tất cả các ranh giới khác. Ngoài ra, các điểm OFF cho cả hai ranh giới còn thiếu. Hơn nữa, (6, 5) không được ON hoặc OFF cho bất kỳ biên nào.\n\nc) Không đúng. Một điểm OFF cho giới hạn VAR ≥8 bị thiếu. Ngoài ra, (11, 9) không có ON hoặc OFF cho bất kỳ biên nào.\n\nd) Không đúng. (15, 11) không được ON hoặc OFF cho bất kỳ biên nào. Ngoài ra, các điểm OFF còn thiếu cho cả hai biên."
+    },
+    "questionPage": 15,
+    "answerPage": 16
+  },
+  {
+    "id": "13",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.1",
+    "learningObjective": "TA-3.1.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "The requirements for brewing espresso are:\n\n- The pressure shall be at least 9 bars for ideal extraction.\n\n- The temperature shall be at least 90°C and at most 96°C to prevent under-extracting or burning coffee.\n\nYou test the software controller that opens the hot water valve when pressure (P) and temperature (T) are in the right range (i.e., P≥9 AND T≥90 AND T≤96) and shuts it otherwise (i.e., P&lt;9 OR T&lt;90 OR T&gt;96). The barometer measures the pressure with a precision of 0.1 bar; the thermometer works with a precision of 0.5°C. Your test suite executes the controller with the following inputs (P, T) of pressure in bar and temperature in degrees Celsius:\n\nA = (9, 90) B = (9, 96) C = (8.9, 93) D = (10, 96.5) E = (10, 93) F = (8, 89) G = (10, 98)\n\nWhich of the following inputs is missing for 100% reliable domain coverage?",
+      "vi": "Các yêu cầu cho việc nấu espresso là:\n\n- Năng suất phải ít nhất là 9 bar để lấy ra lý tưởng.\n\n- Nhiệt độ phải ít nhất 90 °C và tối đa 96 °C để ngăn chặn việc khai thác hoặc đốt cà phê quá mức.\n\nBạn kiểm tra bộ điều khiển phần mềm mở van nước nóng khi áp suất (P) và nhiệt độ (T) nằm trong phạm vi phù hợp (tức là P≥9 AND T≥90 AND T≤96) và đóng nó theo cách khác (tức là, P<9 OR T<90 OR T>96). Máy đo khí áp suất bằng độ chính xác 0,1 bar; máy đo nhiệt độ hoạt động với độ chính xác 0,5°C. Bộ kiểm thử của bạn thực hiện bộ điều khiển với các đầu vào sau (P, T) của áp suất trong thanh và nhiệt độ trong độ C:\n\nA = (9, 90) B = (9, 96) C = (8.9, 93) D = (10, 96.5) E = (10, 93) F = (8, 89) G = (10, 98)\n\n\nCần bổ sung đầu vào nào để đạt 100% bao phủ miền tin cậy (reliable domain coverage)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "(8, 93)",
+        "vi": "(8, 93)"
+      },
+      {
+        "id": "b",
+        "en": "(9.7, 90.5)",
+        "vi": "(9.7, 90.5)"
+      },
+      {
+        "id": "c",
+        "en": "(10.9, 89.5)",
+        "vi": "(10.9, 89.5)"
+      },
+      {
+        "id": "d",
+        "en": "(10, 90)",
+        "vi": "(10, 90)"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "The equivalence partitions are defined by the expression with the two variables P (pressure) and T (temperature) for EP1: P≥9 AND T≥90 AND T≤96 and EP2: P&lt;9 OR T&lt;90 OR T&gt;96. EP1 has three closed borders, defined by the three atomic conditions. Reliable domain coverage requires one ON, one OFF, one IN, and one OUT point for each of them. EP2 has three open borders. The graph below visualizes the relation of the tested points A to G to the borders. The table below indicates which coverage items are covered by (at least) one of the points A - G and which are missing: EP1 Borders ON OFF IN OUT EP2 Borders ON OFF IN OUT P≥9 A C E F P&lt;9 C A F E T≥90 A - E F T&lt;90 - A F E T≤96 B D E G T&gt;96 D B G E Therefore, c) is correct. (10.9, 89.5) is an OFF point for T≥90 and, at the same time, an ON point for T&lt;90 since the temperature 89.5 is closest to the border by the given precision of 0.5°C.",
+      "vi": "(10.9, 89.5) là điểm OFF của T ≥ 90, đồng thời là điểm ON của T < 90 theo độ chính xác đã cho.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nCác phân vùng tương đương được xác định bằng cách biểu hiện với hai biến P (bức mạnh) và T (giảm nhiệt độ) cho EP1: P≥9 AND T≥90 AND T≤96 và EP2: P<9 OR T<90 OR T>96. EP1 có ba biên đóng, được xác định bởi ba điều kiện nguyên tử. Bao phủ miền đáng tin cậy đòi hỏi một điểm ON, một OFF, một IN và một OUT cho mỗi người trong số họ. EP2 có ba biên mở. Hình đồ dưới đây hình dung mối quan hệ của các điểm kiểm thử A đến G với biên. Bảng dưới đây chỉ ra các phần tử bao phủ được bao gồm bởi (ít nhất) một trong các điểm A - G và những gì bị thiếu: EP1 Biên TÀN TÀN TÀN EP2 Biên TÀN TÀN TÀN TÀN P≥9 A C E F P<9 C A F E T≥90 A - E F T<90 - A F E T≤96 B D E G T>96 D B G E Vì vậy, c) là đúng. (10.9, 89.5) là điểm OFF cho T≥90 và, đồng thời, một điểm ON cho T<90 vì nhiệt độ 89.5 gần nhất với biên bằng độ chính xác của 0,5°C."
+    },
+    "questionPage": 16,
+    "answerPage": 17
+  },
+  {
+    "id": "14",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.1",
+    "learningObjective": "TA-3.1.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are testing the functional correctness of a particular application on various environments, described by the following parameters and their possible values:\n\n- operating system (possible values: Windows, Linux, iOS)\n\n- RAM (possible values: 16GB, 32GB, 64GB)\n\n- whether there is a USB-C port (possible values: yes, no)\n\nBased on market research, the most common configuration is Windows OS with 16GB of memory and a USB-C port. You have already prepared the tests for the following configurations:\n\n- Windows, 16GB, USB-C\n\n- iOS, 16GB, USB-C\n\n\n\n- Windows, 32GB, USB-C\n\n- Windows, 64GB, USB-C\n\n- Linux, 16GB, no USB-C\n\nConsider the following new configurations that can be tested:\n\ni) Windows, 16GB, no USB-C\n\nii) Linux, 16GB, USB-C\n\niii) Linux, 64GB, no USB-C\n\niv) iOS, 32GB, no USB-C\n\nv) iOS, 64GB, USB-C\n\nWhich of them should be added to the existing set to fully achieve the BASE CHOICE coverage criterion?",
+      "vi": "Bạn đang kiểm tra tính chính xác chức năng của một ứng dụng cụ thể trên các môi trường khác nhau, được mô tả bởi các tham số sau đây và các giá trị có thể của chúng:\n\n- hệ điều hành (tín hiệu có thể: Windows, Linux, iOS)\n\n- RAM (possible values: 16GB, 32GB, 64GB)\n\n- Nếu có cổng USB-C (tín hiệu có thể: vâng, không)\n\nBased on market research, the most common configuration is Windows OS with 16GB of memory and a USB-C port. Bạn đã chuẩn bị các kiểm thử cho các cấu hình sau:\n\n- Windows, 16GB, USB-C\n\n- iOS, 16GB, USB-C\n\n\n\n- Windows, 32GB, USB-C\n\n- Windows, 64GB, USB-C\n\n- Linux, 16GB, no USB-C\n\nHãy xem xét các cấu hình mới sau đây có thể được kiểm thử:\n\ni) Windows, 16GB, no USB-C\n\nii) Linux, 16GB, USB-C\n\niii) Linux, 64GB, no USB-C\n\niv) iOS, 32GB, no USB-C\n\nv) iOS, 64GB, USB-C\n\n\nCần thêm những cấu hình nào vào tập hiện có để đạt đầy đủ tiêu chí bao phủ **Base Choice**?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "i) and ii)",
+        "vi": "(i) và (ii)"
+      },
+      {
+        "id": "b",
+        "en": "iii) and iv)",
+        "vi": "(iii) và (iv)"
+      },
+      {
+        "id": "c",
+        "en": "ii), iv), and v)",
+        "vi": "(ii), iv) và v)"
+      },
+      {
+        "id": "d",
+        "en": "i), iii), and v)",
+        "vi": "(i), (iii) và (v)"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "**Source discrepancy:** The supplied answer key scores C, but the two missing configurations in the rationale are i and ii (option A) in the supplied question paper.\n\n---\n\nJustification. Base Choice requires to test the base configuration and all configurations where only one element is replaced with all possible values. Therefore, we need six following test cases to achieve Base Choice coverage: 1. Win, 16, USB-C (base configuration) 2. Linux, 16, USB-C (OS replaced with Linux) 3. iOS, 16, USB-C (OS replaced with iOS) 4. Win, 32, USB-C (memory replaced with 32GB) 5. Win, 64, USB-C (memory replaced with 64GB) 6. Win, 16, no USB-C (USB-C port replaced with no USB-C port) Confirurations 1, 3, 4, and 5 are already in the existing set of configurations. Hence, we need to add 2 (Linux, 16, USB-C) and 6 (Windows, 16GB, no USB-C), so the correct answer is c.",
+      "vi": "**Lưu ý về đề gốc:** Khóa chấm trang 9 và lời giải ghi C. Tuy nhiên, theo Base Choice, chỉ thay một tham số của cấu hình cơ sở. Hai cấu hình còn thiếu là Linux/16GB/USB-C và Windows/16GB/không USB-C, tức ii và i ở trang 17 đề, tương ứng A. Ứng dụng chấm C để khớp khóa gốc. Khi ôn, hãy dùng phép suy luận trên.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\n- Định lý. Base Choice yêu cầu kiểm tra cấu hình cơ sở và tất cả các cấu hình khi chỉ một yếu tố được thay thế bằng tất cả các giá trị có thể. Do đó, chúng ta cần sáu ca kiểm thử sau đây để đạt được bảo hiểm lựa chọn cơ sở: 1. Win, 16, USB-C (tích chuẩn cơ bản) 2. Linux, 16, USB-C (OS thay thế với Linux) 3. iOS, 16, USB-C (OS thay thế với iOS) 4. Win, 32, USB-C (memory replaced with 32GB) 5. Win, 64, USB-C (memory replaced with 64GB) 6. Win, 16, không có cổng USB-C (cổng USB-C được thay thế bằng cổng USB-C) Các xác nhận 1, 3, 4 và 5 đã được đặt trong bộ cấu hình hiện tại. Hence, we need to add 2 (Linux, 16, USB-C) and 6 (Windows, 16GB, no USB-C), so the correct answer is c."
+    },
+    "questionPage": 16,
+    "answerPage": 18
+  },
+  {
+    "id": "15",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.1",
+    "learningObjective": "TA-3.1.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A company offering house insurance policies has several policy options. They depend on the following factors:\n\n- Building type: house, semi-detached, apartment building, cottage\n\n- Material: wood, concrete, brick, mixed\n\n- Location: city, suburb, countryside\n\nUsing pairwise testing, how many test cases are required to achieve 100% pairwise coverage?",
+      "vi": "Một công ty cung cấp bảo hiểm nhà có nhiều lựa chọn bảo hiểm. Chúng phụ thuộc vào các yếu tố sau:\n\n- Loại tòa nhà: nhà, bán căn hộ, tòa nhà chung cư, biệt thự\n\n- Thiết bị: gỗ, bê tông, gạch, hỗn hợp\n\n- Địa điểm: thành phố, ngoại ô, nông thôn\n\n\nCần bao nhiêu ca kiểm thử để đạt 100% bao phủ từng cặp (pairwise)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "16",
+        "vi": "16"
+      },
+      {
+        "id": "b",
+        "en": "12",
+        "vi": "12"
+      },
+      {
+        "id": "c",
+        "en": "64",
+        "vi": "64"
+      },
+      {
+        "id": "d",
+        "en": "4",
+        "vi": "4"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "You need 4x4 for the combination of all pairs for building type and material. All combinations of building type and location, as well as all combinations of material and location, can be defined within these 16 test cases, for example: TC Building type Material Location 1 house wood city 2 house concrete suburb 3 house brick countryside 4 house mixed city 5 semi-detached wood suburb 6 semi-detached concrete countryside 7 semi-detached brick city 8 semi-detached mixed suburb 9 apartment wood countryside 10 apartment concrete city 11 apartment brick suburb 12 apartment mixed countryside 13 cottage wood city 14 cottage concrete suburb 15 cottage brick countryside 16 cottage mixed city Hence, a) is correct.",
+      "vi": "Có 4 loại nhà và 4 vật liệu, cần ít nhất 16 cặp. Có thể bố trí 3 địa điểm trong 16 ca đó sao cho hai nhóm cặp còn lại đều được bao phủ.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nBạn cần 4x4 để kết hợp tất cả các cặp cho loại xây dựng và vật liệu. Tất cả các kết hợp của loại và vị trí tòa nhà, cũng như tất cả các kết hợp vật liệu và vị trí, có thể được xác định trong 16 ca kiểm thử này, ví dụ: TC Building Type Material Location 1 house wood city 2 house concrete suburb 3 house brick countryside 4 house mixed city 5 house semi-detached wood suburb 6 semi-detached concrete countryside 7 semi-detached brick city 8 semi-detached mixed suburb 9 wood apartment countryside 10 apartment concrete city 11 apartment brick suburb 12 apartment mixed countryside 13 cottage wood city 14 cottage concrete suburb 15 cottage brick rural 16 cottage mixed city Vì vậy, a) là đúng."
+    },
+    "questionPage": 17,
+    "answerPage": 19
+  },
+  {
+    "id": "16",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.1",
+    "learningObjective": "TA-3.1.3",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which difficulty of random testing can be addressed by using GUIDED random testing?",
+      "vi": "Kiểm thử ngẫu nhiên có định hướng có thể khắc phục khó khăn nào của kiểm thử ngẫu nhiên?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Lack of well-defined coverage criteria",
+        "vi": "Thiếu các tiêu chí bao phủ được xác định rõ ràng"
+      },
+      {
+        "id": "b",
+        "en": "Dependence on an automated test oracle",
+        "vi": "Tùy thuộc vào một bộ phận kiểm tra tự động"
+      },
+      {
+        "id": "c",
+        "en": "Redundancy of selected test data",
+        "vi": "Sự giảm bớt của dữ liệu kiểm thử được chọn"
+      },
+      {
+        "id": "d",
+        "en": "Neglecting data semantics",
+        "vi": "Phớt lờ thông tin ngữ nghĩa"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. A lack of well-defined coverage criteria makes it difficult to conduct random testing regardless of the type of random testing that is used.\n\nb) Is not correct. If a tester does not have an automated test oracle, guided random testing will be as ineffective as unguided random testing.\n\nc) Is correct. Redundancy of selected test data can be avoided by modifying the probability distribution to draw an element each time from among those not yet drawn. In this way, no two drawn elements will repeat.\n\nd) Is not correct. Data semantics does not depend on whether guided or unguided testing is used.",
+      "vi": "Sinh ngẫu nhiên có định hướng giúp giảm lặp lại dữ liệu đã được chọn.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Thiếu các tiêu chí bao phủ được xác định rõ ràng làm cho việc tiến hành kiểm thử ngẫu nhiên trở nên khó khăn bất kể loại kiểm thử ngẫu nhiên nào được sử dụng.\n\nb) Không đúng. Nếu một người kiểm tra không có một bộ phận kiểm tra tự động, kiểm thử ngẫu nhiên được hướng dẫn sẽ không hiệu quả như kiểm thử ngẫu nhiên không được hướng dẫn.\n\nc) Đúng. Việc giảm bớt dữ liệu kiểm thử được chọn có thể được tránh bằng cách thay đổi phân bố xác suất để rút ra một yếu tố mỗi lần từ những dữ liệu chưa được rút ra. Bằng cách này, không có hai yếu tố được vẽ sẽ lặp lại.\n\nd) Không đúng. Tiểu ngữ dữ liệu không phụ thuộc vào việc sử dụng kiểm thử được hướng dẫn hay không hướng dẫn."
+    },
+    "questionPage": 18,
+    "answerPage": 20
+  },
+  {
+    "id": "17",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.2",
+    "learningObjective": "TA-3.2.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following is an example of CRUD testing?",
+      "vi": "Ví dụ nào sau đây là kiểm thử CRUD?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Verifying that a user, after creating an account and defining a password, can modify the account password",
+        "vi": "Kiểm tra rằng người dùng, sau khi tạo tài khoản và xác định mật khẩu, có thể thay đổi mật khẩu tài khoản"
+      },
+      {
+        "id": "b",
+        "en": "Verifying that a system accepts, as a password, any of 1,000 randomly generated strings of various lengths",
+        "vi": "Kiểm tra rằng một hệ thống chấp nhận, như mật khẩu, bất kỳ một trong 1.000 chuỗi được tạo ra ngẫu nhiên với chiều dài khác nhau"
+      },
+      {
+        "id": "c",
+        "en": "Verifying that the time from requesting a password change to verifying that change is less than 10 milliseconds",
+        "vi": "Kiểm tra rằng thời gian từ yêu cầu thay đổi mật khẩu đến xác minh thay đổi đó là ít hơn 10 millisecond"
+      },
+      {
+        "id": "d",
+        "en": "Checking whether a new user can use a password that another user has already used",
+        "vi": "Kiểm tra xem người dùng mới có thể sử dụng mật khẩu mà người dùng khác đã sử dụng không"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. One variant of CRUD testing verifies that all possible operations occur with a given entity. In this case, CRUD testing checks if the “U” operation (update) is possible for a given entity (password).\n\nb) Is not correct. This is an example of random testing and has nothing to do with operations for entities such as create, read, update, or delete.\n\nc) Is not correct. This is an example of performance testing.\n\nd) Is not correct. This test has nothing to do with operations for entities such as create, read, update, or delete.",
+      "vi": "Tạo tài khoản rồi đổi mật khẩu kết hợp thao tác tạo (Create) và cập nhật (Update).\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Một biến thể của kiểm thử CRUD xác minh rằng tất cả các hoạt động có thể xảy ra với một thực thể nhất định. Trong trường hợp này, kiểm tra CRUD kiểm tra xem liệu hoạt động \"U\" (sửa đổi) có thể được thực hiện cho một thực thể nhất định (tệp khẩu).\n\nb) Không đúng. Đây là một ví dụ về kiểm thử ngẫu nhiên và không liên quan gì đến các hoạt động cho các thực thể như tạo, đọc, cập nhật hoặc xóa.\n\nc) Không đúng. Đây là một ví dụ về kiểm tra hiệu suất.\n\nd) Không đúng. Kiểm thử này không liên quan gì đến các hoạt động cho các thực thể như tạo, đọc, cập nhật hoặc xóa."
+    },
+    "questionPage": 18,
+    "answerPage": 20
+  },
+  {
+    "id": "18",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.2",
+    "learningObjective": "TA-3.2.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are testing a system that implements a circuit breaker pattern. The system is modeled with the state transition diagram shown below.\n\n![questions • 19-fig0](assets/questions/19-fig0.png)\n\nAll potential round trips are feasible. You have already designed the test case exercising the following sequence of states:\n\nClosed, Open, HalfOpen, Closed, Open, HalfOpen, Open, End\n\nWhat is the round trip coverage achieved by this test case?",
+      "vi": "Bạn đang kiểm thử một hệ thống thực hiện một mô hình phá mạch. Hệ thống được mô hình hóa bằng sơ đồ chuyển trạng thái được hiển thị dưới đây.\n\n![questions • 19-fig0](assets/questions/19-fig0.png)\n\nTất cả những đường đi khứ hồi đều có thể thực hiện được. Bạn đã thiết kế ca kiểm thử thực hiện chuỗi trạng thái sau:\n\nClosed, Open, HalfOpen, Closed, Open, HalfOpen, Open, End\n\n\nCa kiểm thử này đạt độ bao phủ đường đi khứ hồi (round trip) bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "100%",
+        "vi": "100%"
+      },
+      {
+        "id": "b",
+        "en": "50%",
+        "vi": "50%"
+      },
+      {
+        "id": "c",
+        "en": "60%",
+        "vi": "60%"
+      },
+      {
+        "id": "d",
+        "en": "80%",
+        "vi": "80%"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "There are 5 round trips:\n\n- RT1: Closed, Open, HalfOpen, Closed\n\n- RT2: Open, HalfOpen, Closed, Open\n\n- RT3: HalfOpen, Closed, Open, HalfOpen\n\n- RT4: Open, HalfOpen, Open\n\n- RT5: HalfOpen, Open, HalfOpen The test case exercising the sequence of states ’Closed, Open, HalfOpen, Closed, Open, HalfOpen, Open, End’ covers RT1, RT2, RT3, and RT4. Therefore, it achieves 4/5 = 80% round trip coverage. Hence, answer d) is correct.",
+      "vi": "Có 5 đường khứ hồi khả thi. Ca đã cho đi qua 4 đường khác nhau nên độ bao phủ là 4/5 = 80%.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nCó 5 chuyến đi về và về:\n\n- RT1: Closed, Open, HalfOpen, Closed\n\n- RT2: Open, HalfOpen, Closed, Open\n\n- RT3: HalfOpen, Closed, Open, HalfOpen\n\n- RT4: Open, HalfOpen, Open\n\n- RT5: HalfOpen, Open, HalfOpen The test case exercising the sequence of states ’Closed, Open, HalfOpen, Closed, Open, HalfOpen, Open, End’ covers RT1, RT2, RT3, and RT4. Do đó, nó đạt được 4/5 = 80% bảo hiểm đi lại và đi lại. Do đó, câu trả lời d) là đúng."
+    },
+    "questionPage": 19,
+    "answerPage": 21
+  },
+  {
+    "id": "19",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.2",
+    "learningObjective": "TA-3.2.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are responsible for designing state-based tests for a system component that manages the lifecycle of claims for an insurance company. You have the following specification.\n\n\n\n![questions • 20-fig0](assets/questions/20-fig0.png)\n\nThe variable x contains the claim resolution type with values ’acc’ for accepted and ’act’ for active. How many different 1-switches must be exercised by the resulting test suite in order to achieve 100% 1-switch coverage?",
+      "vi": "Bạn chịu trách nhiệm thiết kế các kiểm thử dựa trên trạng thái cho một thành phần hệ thống quản lý chu kỳ đời của các khoản đòi bảo hiểm cho công ty bảo hiểm. Bạn có thông số kỹ thuật sau đây.\n\n\n\n![questions • 20-fig0](assets/questions/20-fig0.png)\n\n\nBiến x biểu thị cách giải quyết yêu cầu bồi thường: ‘acc’ là đã chấp nhận và ‘act’ là đang hoạt động. Bộ kiểm thử phải đi qua bao nhiêu 1-switch khác nhau để đạt 100% bao phủ 1-switch?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "16",
+        "vi": "16"
+      },
+      {
+        "id": "b",
+        "en": "14",
+        "vi": "14"
+      },
+      {
+        "id": "c",
+        "en": "8",
+        "vi": "8"
+      },
+      {
+        "id": "d",
+        "en": "15",
+        "vi": "15"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "There are 16 1-switches in general:\n\n- Applied &gt; Accepted &gt; Closed\n\n- Applied &gt; Accepted &gt; Activated\n\n- Accepted &gt; Activated &gt; Closed\n\n- Accepted &gt; Activated &gt; Accepted\n\n- Accepted &gt; Closed &gt; Activated\n\n- Accepted &gt; Closed &gt; Archived\n\n- Accepted &gt; Closed &gt; Accepted\n\n- Activated &gt; Accepted &gt; Closed\n\n- Activated &gt; Accepted &gt; Activated\n\n- Activated &gt; Closed &gt; Activated\n\n- Activated &gt; Closed &gt; Archived\n\n- Activated &gt; Closed &gt; Accepted\n\n- Closed &gt; Activated &gt; Accepted\n\n- Closed &gt; Activated &gt; Closed\n\n- Closed &gt; Accepted &gt; Closed\n\n- Closed &gt; Accepted &gt; Activated However, taking the guard conditions into account, two of them are infeasible: Accepted &gt; Closed &gt; Activated and Activated &gt; Closed &gt; Accepted. Hence, b) is correct.",
+      "vi": "Liệt kê được 16 cặp chuyển tiếp liên tiếp. Hai đường qua Closed không thỏa điều kiện gác, nên còn 14 cặp khả thi.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nCó 16 bộ chuyển động 1 nói chung:\n\n- Applied &gt; Accepted &gt; Closed\n\n- Applied &gt; Accepted &gt; Activated\n\n- Accepted &gt; Activated &gt; Closed\n\n- Accepted &gt; Activated &gt; Accepted\n\n- Accepted &gt; Closed &gt; Activated\n\n- Accepted &gt; Closed &gt; Archived\n\n- Accepted &gt; Closed &gt; Accepted\n\n- Activated &gt; Accepted &gt; Closed\n\n- Activated &gt; Accepted &gt; Activated\n\n- Activated &gt; Closed &gt; Activated\n\n- Activated &gt; Closed &gt; Archived\n\n- Activated &gt; Closed &gt; Accepted\n\n- Closed &gt; Activated &gt; Accepted\n\n- Closed &gt; Activated &gt; Closed\n\n- Closed &gt; Accepted &gt; Closed\n\n- Closed &gt; Accepted &gt; Activated However, taking the guard conditions into account, two of them are infeasible: Accepted &gt; Closed &gt; Activated and Activated &gt; Closed &gt; Accepted. Do đó, b) là đúng."
+    },
+    "questionPage": 19,
+    "answerPage": 22
+  },
+  {
+    "id": "20",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.2",
+    "learningObjective": "TA-3.2.3",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You test a food ordering scenario based on the following use case:\n\n1. The customer opens the application and logs in.\n\n2. The customer browses the menu and selects items to order.\n\n3. The customer adds selected items to the cart.\n\n4. The customer proceeds to the checkout.\n\n5. The application displays the order summary, including items, quantities, and total price.\n\n6. The customer confirms the order.\n\n7. The application asks if the saved payment method should be used.\n\n8. The customer confirms the saved payment method.\n\n\n\n9. The application processes the payment.\n\n10. The application sends a confirmation notification to the customer.\n\n11. The application forwards the order to the restaurant.\n\n12. The application updates the order status to \"Confirmed\".\n\nAlternative scenarios:\n\n4A. The customer goes back to browsing the menu. The scenario goes back to step 2. 6A. The customer goes back to browsing the menu. The scenario goes back to step 2. 7A. No payment method is saved. The system asks for the credit card details. The customer fills in the data. The scenario goes to step 9. 7B. More than one payment method is saved. The system asks the customer to select one of the payment methods. The scenario goes to step 9.\n\nExceptions:\n\n9A. The payment process fails. The system informs the customer about the error. The use case ends.\n\nThe adopted test strategy requires testing the main scenario and all of the alternatives and exceptions. The test strategy allows more than one alternative to be tested within a single test case. However, it is forbidden to create test cases in which both an alternative and an exception would occur (i.e., if an exception occurs in a test case, no alternative can occur in it).\n\nWhat is the MINIMUM number of test cases that will cover all the scenarios for this use case?",
+      "vi": "Bạn kiểm tra một kịch bản đặt hàng thực phẩm dựa trên trường hợp sử dụng sau:\n\n1. Khách hàng mở ứng dụng và đăng nhập.\n\n2. Khách hàng duyệt menu và chọn các mục để đặt hàng.\n\n3. Khách hàng thêm các mặt hàng được chọn vào giỏ.\n\n4. Khách hàng tiếp tục đến thanh toán.\n\n5. Ứng dụng hiển thị tổng kết đơn đặt hàng, bao gồm các mặt hàng, số lượng và tổng giá.\n\n6. Khách hàng xác nhận đơn đặt hàng.\n\n7. Ứng dụng hỏi liệu phương thức thanh toán được lưu lại có nên được sử dụng hay không.\n\n8. Khách hàng xác nhận phương thức thanh toán được lưu.\n\n\n\n9. Các đơn xin xử lý thanh toán.\n\n10. Ứng dụng gửi thông báo xác nhận cho khách hàng.\n\n11. Ứng dụng chuyển đơn đến nhà hàng.\n\n12. Ứng dụng cập nhật trạng thái đặt hàng thành \"Điều xác nhận\".\n\nCác kịch bản thay thế:\n\n4A. Khách hàng quay lại duyệt menu. Kịch bản quay lại bước 2. 6A. Khách hàng quay lại duyệt menu. Kịch bản quay lại bước 2. 7A. Không có phương thức thanh toán được lưu lại. Hệ thống này yêu cầu chi tiết thẻ tín dụng. Khách hàng điền vào dữ liệu. Kịch bản đi đến bước 9. 7B. Nhiều hơn một phương thức thanh toán được lưu lại. Hệ thống yêu cầu khách hàng chọn một trong các phương thức thanh toán. Kịch bản đi đến bước 9.\n\nNgoại lệ:\n\n9A. Quá trình thanh toán thất bại. Hệ thống thông báo cho khách hàng về lỗi. Việc sử dụng kết thúc.\n\nChiến lược kiểm thử được thông qua đòi hỏi phải kiểm tra kịch bản chính và tất cả các lựa chọn thay thế và ngoại lệ. Chiến lược kiểm thử cho phép nhiều hơn một lựa chọn thay thế được kiểm thử trong một ca kiểm thử. Tuy nhiên, việc tạo ra các ca kiểm thử mà cả một sự thay thế và một ngoại lệ sẽ xảy ra (ví dụ, nếu một sự ngoại lệ xảy ra trong một ca kiểm thử, không có sự thay thế nào có thể xảy ra trong đó).\n\n\nCần tối thiểu bao nhiêu ca kiểm thử để bao phủ mọi kịch bản của ca sử dụng này?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "2",
+        "vi": "2"
+      },
+      {
+        "id": "b",
+        "en": "3",
+        "vi": "3"
+      },
+      {
+        "id": "c",
+        "en": "4",
+        "vi": "4"
+      },
+      {
+        "id": "d",
+        "en": "5",
+        "vi": "5"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "One test case is required for the main scenario: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, one test case for exception 9A (no alternative scenarios are allowed to be combined with this one, due to the test strategy): 1, 2, 3, 4, 5, 6, 7, 8, 9A, and two test cases for the alternative scenarios: 1, 2, 3, 4A, 2, 3, 4, 5, 6, 7A, 9, 10, 11, 12 1, 2, 3, 4, 5, 6A, 2, 3, 4, 5, 6, 7B, 9, 10, 11, 12 Note that although it is generally allowed to combine alternatives, alternatives 7A and 7B cannot occur in the same test case. Hence, four test cases are required, and the correct answer is c.",
+      "vi": "Cần một ca cho luồng chính, một ca riêng cho ngoại lệ 9A và hai ca cho các nhánh thay thế vì 7A và 7B không thể đi cùng một lần chạy.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nMột ca kiểm thử được yêu cầu cho kịch bản chính: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, một ca kiểm thử cho ngoại lệ 9A (không có kịch bản thay thế nào được phép kết hợp với kịch bản này, do chiến lược kiểm thử): 1, 2, 3, 4, 5, 6, 7, 8, 9A, và hai ca kiểm thử cho các kịch bản thay thế: 1, 2, 3, 4 A, 2, 3, 5, 6, 7A, 9, 10, 11, 6, 6A, 2, 3, 4, 5, 6A, 2, 3, 4, 5, 6, 7B, 9, 10, 11, 12 Lưu ý rằng mặc dù việc kết hợp các giải pháp thay thế thường được phép, nhưng không thể xảy ra các giải pháp thay thế 7A và 7B trong cùng một ca kiểm thử. Do đó, cần có bốn ca kiểm thử và câu trả lời chính xác là c."
+    },
+    "questionPage": 20,
+    "answerPage": 23
+  },
+  {
+    "id": "21",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.2",
+    "learningObjective": "TA-3.2.3",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Consider the following activity diagram.\n\n\n\n![questions • 22-fig0](assets/questions/22-fig0.png)\n\nWhat is the MINIMUM number of test cases to exercise all scenarios defined by this diagram?",
+      "vi": "Hãy xem sơ đồ hoạt động sau đây.\n\n\n\n![questions • 22-fig0](assets/questions/22-fig0.png)\n\n\nCần tối thiểu bao nhiêu ca kiểm thử để chạy tất cả kịch bản trong sơ đồ này?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "2",
+        "vi": "2"
+      },
+      {
+        "id": "b",
+        "en": "3",
+        "vi": "3"
+      },
+      {
+        "id": "c",
+        "en": "6",
+        "vi": "6"
+      },
+      {
+        "id": "d",
+        "en": "4",
+        "vi": "4"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "There are two scenarios: one with the priority order and one with the regular order. In both cases the process of sending an invoice and receiving payment is done in parallel. Therefore, two test cases are enough. Hence, a) is correct.",
+      "vi": "Hai kịch bản là đơn ưu tiên và đơn thông thường. Gửi hóa đơn và nhận thanh toán diễn ra song song, không tạo thêm phương án loại trừ nhau.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nCó hai kịch bản: một với thứ tự ưu tiên và một với thứ tự thường xuyên. Trong cả hai trường hợp, quá trình gửi hóa đơn và nhận thanh toán được thực hiện song song. Do đó, hai ca kiểm thử là đủ. Do đó, a) là đúng."
+    },
+    "questionPage": 21,
+    "answerPage": 23
+  },
+  {
+    "id": "22",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.3",
+    "learningObjective": "TA-3.3.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are testing a payment system via an ATM. The payment can be made by debit card (D) or cash (C), and its acceptability depends on several factors, including the PIN, the amount requested, and the location of the ATM. The business rules are described in a decision table shown below:\n\n| ID | Conditions | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 | R9 | R10 | R11 | R12 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| C1 | Payment type | D | D | D | D | D | D | D | D | C | C | C | C |\n| C2 | PIN OK | Y | Y | Y | Y | N | N | N | N | n/a | n/a | n/a | n/a |\n| C3 | Requested amount OK | Y | Y | N | N | Y | Y | N | N | Y | Y | N | N |\n| C4 | Location OK | Y | N | Y | N | Y | N | Y | N | Y | N | Y | N |\n|  | Actions |  |  |  |  |  |  |  |  |  |  |  |  |\n| A1 | Process payment | X | X |  |  |  |  |  |  | X | X |  |  |\n| A2 | Inform bank |  | X |  | X |  |  |  |  |  |  |  |  |\n| A3 | Inform client |  | X | X | X | X | X | X | X |  |  | X | X |\n\nWhat is the MINIMUM number of columns this decision table can have after minimization?",
+      "vi": "Bạn đang kiểm thử một hệ thống thanh toán qua máy ATM. Việc thanh toán có thể được thực hiện bằng thẻ ghi nợ (D) hoặc tiền mặt (C), và sự chấp nhận của nó phụ thuộc vào một số yếu tố, bao gồm mã PIN, số tiền yêu cầu và vị trí ATM. Các quy tắc kinh doanh được mô tả trong bảng quyết định dưới đây:\n\n| ID | Điều kiện | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 | R9 | R10 | R11 | R12 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| C1 | Loại thanh toán | D | D | D | D | D | D | D | D | C | C | C | C |\n| C2 | PIN OK | Y | Y | Y | Y | N | N | N | N | n/a | n/a | n/a | n/a |\n| C3 | Số tiền yêu cầu OK | Y | Y | N | N | Y | Y | N | N | Y | Y | N | N |\n| C4 | Vị trí OK | Y | N | Y | N | Y | N | Y | N | Y | N | Y | N |\n|   | Các hành động |   |   |   |   |   |   |   |   |   |   |   |   |\n| A1 | Phí thanh toán quy trình | X | X |   |   |   |   |   |   | X | X |   |   |\n| A2 | Thông báo cho ngân hàng |   | X |   | X |   |   |   |   |   |   |   |   |\n| A3 | Thông báo cho khách hàng |   | X | X | X | X | X | X | X |   |   | X | X |\n\n\nSau khi rút gọn, bảng quyết định này có thể còn ít nhất bao nhiêu cột quy tắc?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "4",
+        "vi": "4"
+      },
+      {
+        "id": "b",
+        "en": "5",
+        "vi": "5"
+      },
+      {
+        "id": "c",
+        "en": "6",
+        "vi": "6"
+      },
+      {
+        "id": "d",
+        "en": "7",
+        "vi": "7"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "The minimized table is presented below. ID Conditions R1 R2 R3 R4 R5-8 R9-10 R11-12 C1 Payment type D D D D D C C C2 PIN OK Y Y Y Y N n/a n/a C3 Requested amount OK Y Y N N - Y N C4 Location OK Y N Y N - - - Actions A1 Process payment X X X A2 Inform bank X X A3 Inform client X X X X X The minimized table has 7 columns. Therefore, the correct answer is d.",
+      "vi": "Giữ R1–R4, gộp R5–R8, R9–R10 và R11–R12 thành ba cột. Tổng cộng 4 + 3 = 7.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nBảng tối thiểu được trình bày dưới đây. ID Điều kiện R1 R2 R3 R4 R5-8 R9-10 R11-12 C1 Thí hình thanh toán D D D D D D D C C C2 PIN OK Y Y Y N N / a C3 Số tiền yêu cầu OK Y Y N N - Y N C4 Địa điểm OK Y N Y N N - - - - Hành động A1 Quá trình thanh toán X X X A2 Thông báo ngân hàng X X A3 Thông báo khách hàng X X X X X X X Bảng tối thiểu có 7 cột. Do đó, câu trả lời chính xác là d."
+    },
+    "questionPage": 23,
+    "answerPage": 24
+  },
+  {
+    "id": "23",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.3",
+    "learningObjective": "TA-3.3.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Consider the following minimized decision table.\n\n| ID | Conditions | R1 | R2 | R3 | R4 | R5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| C1 | Registered customer | T | T | T | T | F |\n| C2 | Longterm customer | T | - | - | T | - |\n| C3 | Credit card expired | F | T | F | F | - |\n| C4 | Purchase amount &lt;= 500€ | T | T | T | F | - |\n|  | Actions |  |  |  |  |  |\n| A1 | Credit card option offered | X |  | X | X |  |\n| A2 | Instant transfer option offered | X | X | X |  | X |\n| A3 | Direct debit option offered | X | X |  |  |  |\n\nMatch the rules (1-4) with their characteristics (A-D).\n\n\n\n1. Rule R2\n\n2. Rule R3\n\n3. Rule R4\n\n4. Rule R5\n\nA. Its checksum is 1\n\nB. Its checksum is 2 and it is consistent with the other rules\n\nC. Its checksum is 8\n\nD. It is inconsistent with the rule R1",
+      "vi": "Hãy xem xét bảng quyết định tối thiểu sau đây.\n\n| ID | Điều kiện | R1 | R2 | R3 | R4 | R5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| C1 | Khách hàng đăng ký | T | T | T | T | F |\n| C2 | Khách hàng lâu dài | T | -  | -  | T | -  |\n| C3 | Thẻ tín dụng hết hạn | F | T | F | F | -  |\n| C4 | Số tiền mua <= 500€ | T | T | T | F | -  |\n|   | Các hành động |   |   |   |   |   |\n| A1 | Tùy chọn thẻ tín dụng được cung cấp | X |   | X | X |   |\n| A2 | Tùy chọn chuyển nhượng ngay lập tức được cung cấp | X | X | X |   | X |\n| A3 | Tùy chọn thanh toán trực tiếp được cung cấp | X | X |   |   |   |\n\nKết hợp các quy tắc (1-4) với đặc điểm của chúng (A-D).\n\n\n\n1. Quy tắc R2\n\n2. Quy tắc R3\n\n3. Quy tắc R4\n\n4. Quy tắc R5\n\nA. Số lượng kiểm tra của nó là 1\n\nB. Số lượng kiểm tra của nó là 2 và nó phù hợp với các quy tắc khác\n\nC. Số lượng kiểm tra là 8\n\n\nD. Quy tắc này mâu thuẫn với R1."
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "1D, 2A, 3C, 4B",
+        "vi": "1D, 2A, 3C, 4B"
+      },
+      {
+        "id": "b",
+        "en": "1B, 2D, 3A, 4C",
+        "vi": "1B, 2D, 3A, 4C"
+      },
+      {
+        "id": "c",
+        "en": "1B, 2C, 3A, 4D",
+        "vi": "1B, 2C, 3A, 4D"
+      },
+      {
+        "id": "d",
+        "en": "1D, 2B, 3C, 4A",
+        "vi": "1D, 2B, 3C, 4A"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "R2 has one &quot;-&quot; value, so it represents 2 possible combinations of conditions: TTTT and TFTT, so its checksum is 2. None of these combinations overlap with other rules, so it is consistent with the other rules (hence, 1B). R3 matches the combination TTFT, which is also represented by R1, but these two columns are not action-equivalent, so R3 is inconsistent with R1 (hence, 2D). R4 has no &quot;-&quot; values, so it represents only one combination of conditions, so its checksum is 1 (hence, 3A). R5 has three &quot;-&quot; values so it represents 222 = 8 possible combinations of conditions (hence, 4C). Therefore:\n\na) Is not correct.\n\nb) Is correct.\n\nc) Is not correct.\n\nd) Is not correct.",
+      "vi": "R2 có tổng kiểm tra 2 và nhất quán; R3 mâu thuẫn với R1; R4 có tổng 1; R5 có tổng 8.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nR2 có một giá trị \"-\", vì vậy nó đại diện cho 2 kết hợp các điều kiện có thể: TTTT và TFTT, vì vậy tổng kiểm tra của nó là 2. Không có kết hợp nào trong số này chồng chéo với các quy tắc khác, vì vậy nó phù hợp với các quy tắc khác (do đó, 1B). R3 phù hợp với sự kết hợp TTFT, cũng được đại diện bởi R1, nhưng hai cột này không tương đương hành động, vì vậy R3 không phù hợp với R1 (do đó, 2D). R4 không có giá trị \"-\", vì vậy nó chỉ đại diện cho một sự kết hợp các điều kiện, do đó tổng kiểm tra của nó là 1 (do đó, 3A). R5 có ba giá trị \"-\" vì vậy nó đại diện cho 222 = 8 kết hợp các điều kiện có thể (do đó, 4C). Do đó:\n\na) Không đúng.\n\nb) Đúng.\n\nc) Không đúng.\n\nd) Không đúng."
+    },
+    "questionPage": 23,
+    "answerPage": 24
+  },
+  {
+    "id": "24",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.3",
+    "learningObjective": "TA-3.3.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are testing a function that searches for hotels according to a given criteria. In the input, the user selects the search area (A), and the minimum (Min) and maximum (Max) allowed price per night. The function returns a list (L) of hotels meeting the criteria.\n\nLet A1, Min1, and Max1 be the input, and L1 be the expected output of the source test case. Let A2, Min2, and Max2 be the input, and L2 be the expected output of the follow-up test case.\n\nWhich of the following describes a correct metamorphic relation between the source test case and the follow-up test case for the search function?",
+      "vi": "Bạn đang kiểm thử một chức năng tìm kiếm khách sạn theo một tiêu chí nhất định. Trong đầu vào, người dùng chọn khu vực tìm kiếm (A), và giá tối thiểu (Min) và tối đa (Max) được phép mỗi đêm. Chức năng này trả lại danh sách (L) các khách sạn đáp ứng các tiêu chí.\n\nĐể A1, Min1 và Max1 là đầu vào, và L1 là đầu ra dự kiến của trường hợp thử nguồn. Để A2, Min2 và Max2 là đầu vào, và L2 là đầu ra dự kiến của ca kiểm thử tiếp theo.\n\n\nPhương án nào mô tả đúng quan hệ biến hình giữa ca gốc và ca tiếp theo cho chức năng tìm kiếm?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "If A1 = A2 and Max1 - Min1 &gt; Max2 - Min2, then L2 contains all hotels from L1",
+        "vi": "Nếu A1 = A2 và Max1 - Min1 > Max2 - Min2, thì L2 chứa tất cả các khách sạn từ L1"
+      },
+      {
+        "id": "b",
+        "en": "If Min2 &lt; Min1 and Max2 &gt; Max1, then L2 has at least as many elements as L1",
+        "vi": "Nếu Min2 < Min1 và Max2 > Max1, thì L2 có ít nhất nhiều yếu tố như L1"
+      },
+      {
+        "id": "c",
+        "en": "If A1 and A2 are disjoint, then L1 and L2 are disjoint",
+        "vi": "Nếu A1 và A2 không giao nhau, thì L1 và L2 không giao nhau"
+      },
+      {
+        "id": "d",
+        "en": "If A2 is contained in A1, then L1 contains all hotels from L2",
+        "vi": "Nếu A2 được chứa trong A1, thì L1 chứa tất cả các khách sạn từ L2"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. For the same area, the price ranges can fulfill the relation Max1 - Min1 &gt; Max2 – Min2, but they may form two disjoint intervals. For example, if Min1 = 0, Max1 = 100, Min2 = 200, and Max2 = 201, the relation holds, but the lists L1 and L2 must be disjoint because they contain hotels with disjoint intervals of prices.\n\nb) Is not correct. Making the price range Min1...Max1 to a subset of Min2...Max2 does not guarantee that L1 is a subset of L2 since the areas A1 and A2 might differ.\n\nc) Is correct. No hotel can exist in two different locations. Therefore, if A1 and A2 are disjoint, the search results for these two disjoint areas must also be disjoint.\n\nd) Is not correct. The relation between L1 and L2 depends not only on the areas A1 and A2 but also on the price ranges. For example, if Min1 = 0, Max1 = 99, Min2 = 100 and Max2 = 200, then any hotel in A2 with prices between 100 and 200 will be in L2 but not in L1.",
+      "vi": "Nếu hai vùng tìm kiếm không giao nhau thì hai tập khách sạn trả về cũng không giao nhau. Chỉ so sánh độ rộng khoảng giá không đủ để suy ra quan hệ tập con.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Đối với cùng một khu vực, các phạm vi giá có thể đáp ứng quan hệ Max1 - Min1 > Max2 \" Min2, nhưng chúng có thể tạo thành hai khoảng cách không giao nhau. Ví dụ, nếu Min1 = 0, Max1 = 100, Min2 = 200, và Max2 = 201, mối quan hệ này vẫn còn duy trì, nhưng danh sách L1 và L2 phải không giao nhau vì chúng chứa khách sạn với khoảng thời gian giá không giao nhau.\n\nb) Không đúng. Việc đưa phạm vi giá Min1...Max1 thành một bộ phận của Min2...Max2 không đảm bảo rằng L1 là một bộ phận của L2, vì khu vực A1 và A2 có thể khác nhau.\n\nc) Đúng. Không có khách sạn nào tồn tại ở hai địa điểm khác nhau. Do đó, nếu A1 và A2 không giao nhau, kết quả tìm kiếm cho hai khu vực không giao nhau này cũng phải không giao nhau.\n\nd) Không đúng. Mối quan hệ giữa L1 và L2 phụ thuộc không chỉ vào khu vực A1 và A2, mà còn vào các phạm vi giá cả. Ví dụ, nếu Min1 = 0, Max1 = 99, Min2 = 100 và Max2 = 200, thì bất kỳ khách sạn nào ở A2 với giá từ 100 đến 200 sẽ là trong L2 nhưng không phải trong L1."
+    },
+    "questionPage": 24,
+    "answerPage": 25
+  },
+  {
+    "id": "25",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.3",
+    "learningObjective": "TA-3.3.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A route planning system calculates the optimal route for a car trip. You test the system, using an API function that has three input parameters: starting point coordinates X, destination point coordinates Y, and optimization criterion O. Criterion O can take one of two values: S (search for the shortest route) or T (search for the route with the fastest travel time). The function returns the length of the optimal route in kilometers. You test the correctness of the system using metamorphic testing with the following metamorphic relations:\n\n- MR1: If the criterion changes from S to T, and X and Y remain unchanged, the calculated distance cannot decrease.\n\n- MR2: For the criterion S, the sum of the lengths of routes from X to Y and from Y to Z cannot be lower than the length of the route from X to Z.\n\nSuppose Rome, Pisa, and Milan are the coordinates of three points on the map. The two source test cases are as follows:\n\n- TC1. Input: X = Rome, Y = Pisa, O = S. Output: 335 km.\n\n- TC2. Input: X = Pisa, Y = Milan, O = S. Output: 282 km.\n\nWhich of the following follow-up test cases causes a failure by violating at least one of the metamorphic relations MR1 or MR2?",
+      "vi": "Một hệ thống lập kế hoạch đường đi tính toán đường đi tối ưu cho một chuyến đi bằng xe hơi. Bạn kiểm tra hệ thống, sử dụng một chức năng API có ba tham số đầu vào: các điều phối điểm khởi điểm X, các điều phối điểm đích Y và tiêu chí tối ưu hóa O. Nguyên tắc O có thể lấy một trong hai giá trị: S (hướng dẫn đường ngắn nhất) hoặc T (hướng dẫn đường với thời gian đi nhanh nhất). Chức năng trả lại chiều dài đường tối ưu bằng km. Bạn kiểm tra sự chính xác của hệ thống bằng cách sử dụng kiểm thử metamorphic với các mối quan hệ metamorphic sau:\n\n- MR1: Nếu tiêu chí thay đổi từ S sang T, và X và Y không thay đổi, khoảng cách được tính toán không thể giảm.\n\n- MR2: Đối với tiêu chí S, tổng số đường dài từ X đến Y và từ Y đến Z không thể thấp hơn chiều dài đường từ X đến Z.\n\nGiả sử Rome, Pisa và Milan là các điều phối của ba điểm trên bản đồ. Hai ca kiểm thử nguồn là như sau:\n\n- TC1. Nhập: X = Rome, Y = Pisa, O = S. Tạo ra: 335 km.\n\n- TC2. Nhập: X = Pisa, Y = Milan, O = S. Tạo ra: 282 km.\n\n\nCa kiểm thử tiếp theo nào cho thấy sự cố do vi phạm ít nhất một trong hai quan hệ biến hình MR1 hoặc MR2?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Input: X = Rome, Y = Rome, O = S. Output: 335 km",
+        "vi": "Nhập: X = Rome, Y = Rome, O = S. Tạo ra: 335 km"
+      },
+      {
+        "id": "b",
+        "en": "Input: X = Pisa, Y = Milan, O = T. Output: 282 km",
+        "vi": "Nhập: X = Pisa, Y = Milan, O = T. Tạo ra: 282 km"
+      },
+      {
+        "id": "c",
+        "en": "Input: X = Milan, Y = Pisa, O = S. Output: 283 km",
+        "vi": "Nhập: X = Milan, Y = Pisa, O = S. Tạo ra: 283 km"
+      },
+      {
+        "id": "d",
+        "en": "Input: X = Rome, Y = Milan, O = S. Output: 630 km",
+        "vi": "Nhập: X = Rome, Y = Milan, O = S. Tạo ra: 630 km"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "**Source discrepancy:** The final sentence of the supplied rationale says T. MR2 and option D both use S.\n\n---\n\na) Is not correct. Although this test case may indicate a failure (the route from a point to itself should be 0 km), this test case, when paired with TC1, TC2, or both of them, does not fulfill the assumptions of either MR1 or MR2, so neither MR1 nor MR2 can be violated.\n\nb) Is not correct. When paired with both TC1 and TC2, this test case does not fulfill the assumptions of MR2. When paired with TC1, it does not fulfill the assumptions of MR1, so it cannot violate MR1. When paired with TC2, it fulfills the assumptions of MR1, but in this case, the relation MR2 holds since 282 km &gt;= 282 km.\n\nc) Is not correct. When paired with TC1 or TC2, this test case does not fulfill the assumptions of MR1, so MR1 cannot be violated. When paired with TC1 and TC2, the assumptions for MR2 are not fulfilled, so MR2 also cannot be violated.\n\nd) Is correct. This test case, when paired with both TC1 and TC2, fulfills the assumptions of MR2, but MR2 is not fulfilled because, according to MR2, the actual result for X = Rome, Y = Milan, O = T should be less than or equal 335 km + 282 km = 617 km, but it equals 630 km.",
+      "vi": "Với tiêu chí đường ngắn nhất S, đoạn trực tiếp không được dài hơn đường qua Pisa: 335 + 282 = 617 km. Kết quả 630 km vi phạm MR2. **Lưu ý:** câu cuối lời giải gốc ghi T, trong khi MR2 và lựa chọn D đều dùng S.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Mặc dù ca kiểm thử này có thể chỉ ra sự thất bại (con đường từ một điểm đến chính nó nên là 0 km), nhưng ca kiểm thử này, khi được kết hợp với TC1, TC2 hoặc cả hai, không đáp ứng các giả định của MR1 hoặc MR2, vì vậy cả MR1 và MR2 đều không thể vi phạm.\n\nb) Không đúng. Khi kết hợp với cả TC1 và TC2, ca kiểm thử này không đáp ứng các giả định của MR2. Khi được ghép với TC1, nó không đáp ứng các giả định của MR1, vì vậy nó không thể vi phạm MR1. Khi kết hợp với TC2, nó đáp ứng các giả định của MR1, nhưng trong trường hợp này, mối quan hệ MR2 vẫn giữ được kể từ 282 km >= 282 km.\n\nc) Không đúng. Khi kết hợp với TC1 hoặc TC2, ca kiểm thử này không đáp ứng các giả định của MR1, vì vậy MR1 không thể bị vi phạm. Khi được kết hợp với TC1 và TC2, các giả định cho MR2 không được đáp ứng, vì vậy MR2 cũng không thể bị vi phạm.\n\nd) Đúng. Ca kiểm thử này, khi được kết hợp với cả TC1 và TC2, đáp ứng các giả định của MR2, nhưng MR2 không được đáp ứng bởi vì, theo MR2, kết quả thực tế cho X = Rome, Y = Milan, O = T nên ít hơn hoặc bằng 335 km + 282 km = 617 km, nhưng nó bằng 630 km."
+    },
+    "questionPage": 25,
+    "answerPage": 26
+  },
+  {
+    "id": "26",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.4",
+    "learningObjective": "TA-3.4.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are the test analyst for a company developing a new e-commerce platform. The platform aims to revolutionize online shopping by integrating augmented reality features that allow users to try on clothing and accessories virtually. The discussion between the development team and product owners revealed several important factors that should be taken into account when testing the platform in the upcoming iteration:\n\n- The user interface must be intuitive and responsive across various web browsers. Particular attention should be paid to the augmented reality features and their integration with the overall user experience.\n\n- The platform must be compatible with the most popular headsets on the market.\n\n- The core functionalities of the e-shopping platform (e.g., browsing products, shopping cart features,\n\n\n\nordering process, and payment) will be implemented using the existing mechanisms from the previous platform created by the company.\n\nYou are tasked with preparing test charters for exploratory testing on this platform during the current iteration. Exploratory testers are experienced users of e-shopping platforms who knowhave a thorough understanding of the product being developed.\n\nWhich of the following test charters for an exploratory test session BEST addresses the issues from the scenario above?",
+      "vi": "Bạn là chuyên viên phân tích kiểm thử cho một công ty phát triển một nền tảng thương mại điện tử mới. Nền tảng này nhằm mục đích cách mạng hóa mua sắm trực tuyến bằng cách tích hợp các tính năng thực tế tăng cường cho phép người dùng thử quần áo và phụ kiện ảo. Cuộc thảo luận giữa nhóm phát triển và chủ sở hữu sản phẩm đã tiết lộ một số yếu tố quan trọng cần được tính đến khi kiểm thử nền tảng trong phiên bản lặp lại sắp tới:\n\n- Giao diện người dùng phải trực quan và đáp ứng trên các trình duyệt web khác nhau. Cần chú ý đặc biệt đến các tính năng thực tế tăng cường và sự tích hợp của chúng với trải nghiệm người dùng tổng thể.\n\n- Nền tảng phải tương thích với các bộ nghe nhạc phổ biến nhất trên thị trường.\n\n- Các chức năng cốt lõi của nền tảng mua sắm điện tử (ví dụ: sản phẩm duyệt web, tính năng giỏ hàng,\n\n\n\n(b) sẽ được thực hiện bằng cách sử dụng các cơ chế hiện có từ nền tảng trước đó được tạo ra bởi công ty.\n\nBạn được giao nhiệm vụ chuẩn bị các bản định hướng kiểm thử cho các kiểm thử khám phá trên nền tảng này trong lần lặp lại hiện tại. Các kiểm thử viên khám phá là những người sử dụng kinh nghiệm các nền tảng mua sắm điện tử, họ biết rằng họ có một sự hiểu biết sâu sắc về sản phẩm đang được phát triển.\n\n\nBản định hướng (test charter) nào cho phiên kiểm thử khám phá giải quyết tốt nhất các vấn đề trong tình huống trên?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Test charter 1: **Explore** the checkout process **With** various payment methods **To Discover** security vulnerabilities",
+        "vi": "Test charter 1: Khám phá quy trình thanh toán với các phương thức thanh toán khác nhau Để phát hiện các lỗ hổng bảo mật"
+      },
+      {
+        "id": "b",
+        "en": "Test charter 2: **Explore** the augmented reality “Product Visualization” feature **With** Firefox web browser **To Discover** user experience problems",
+        "vi": "Test charter 2: Khám phá thực tế tăng cường tính năng \"Tình ảnh sản phẩm\" Với trình duyệt web Firefox Để phát hiện các vấn đề trải nghiệm người dùng"
+      },
+      {
+        "id": "c",
+        "en": "Test charter 3: **Explore** the payment process **With** various devices and screen sizes **To Discover** compatibility problems regarding various headset types",
+        "vi": "Chương trình kiểm tra 3: Khám phá quy trình thanh toán Với các thiết bị và kích thước màn hình khác nhau Để phát hiện các vấn đề tương thích liên quan đến các loại tai nghe khác nhau"
+      },
+      {
+        "id": "d",
+        "en": "Test charter 4: **Explore** the augmented reality “Fitting Room” feature **With** various web browsers **To** **Discover** usability problems",
+        "vi": "Test charter 4: Khám phá thực tế tăng cường tính năng Phòng phù hợp với các trình duyệt web khác nhau Để phát hiện các vấn đề khả năng sử dụng"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. First, the security vulnerabilities do not have the highest priority in the scenario. Second, the payment process will be implemented by reusing the mechanisms from the previous project, so it is unlikely that there will be any serious security issues. This test charter fails to address the proper test objectives.\n\nb) Is not correct. This test charter focuses only on a particular browser, but the scenario suggests that adaptability to various browser types is key here. Therefore, the test charter should reflect that. The scope of this test charter is too narrow.\n\nc) Is not correct. First, the payment process should work fine, as it will be implemented by reusing the proven software. Second, it is unlikely that the payment process will require an augmented reality headset. This test charter fails to address the proper test objectives.\n\nd) Is correct. This test charter addresses the proper test objective, focusing on augmented reality features tested in various environments to find user experience problems related to augmented reality features.",
+      "vi": "Test charter cần bám đúng tính năng phòng thử đồ thực tế tăng cường, nhiều trình duyệt và mục tiêu về tính dễ sử dụng.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Thứ nhất, các lỗ hổng an ninh không có ưu tiên cao nhất trong kịch bản. Thứ hai, quy trình thanh toán sẽ được thực hiện bằng cách tái sử dụng các cơ chế từ dự án trước đó, vì vậy không có khả năng sẽ có bất kỳ vấn đề an ninh nghiêm trọng nào. Bản định hướng kiểm thử này không đáp ứng các mục tiêu kiểm thử đúng.\n\nb) Không đúng. Bản định hướng kiểm thử này chỉ tập trung vào một trình duyệt cụ thể, nhưng kịch bản cho thấy khả năng thích nghi với các loại trình duyệt khác nhau là chìa khóa ở đây. Do đó, bản định hướng kiểm thử nên phản ánh điều đó. Mức độ của bản định hướng kiểm thử này quá hạn chế.\n\nc) Không đúng. Đầu tiên, quy trình thanh toán nên hoạt động tốt, vì nó sẽ được thực hiện bằng cách tái sử dụng phần mềm đã được chứng minh. Thứ hai, quá trình thanh toán không có khả năng đòi hỏi phải có một chiếc tai nghe thực tế tăng cường. Bản định hướng kiểm thử này không đáp ứng các mục tiêu kiểm thử đúng.\n\nd) Đúng. Bản điều lệ kiểm thử này giải quyết mục tiêu kiểm thử thích hợp, tập trung vào các tính năng thực tế gia tăng được kiểm thử trong nhiều môi trường khác nhau để tìm ra các vấn đề trải nghiệm người dùng liên quan đến các tính năng thực tế gia tăng."
+    },
+    "questionPage": 25,
+    "answerPage": 27
+  },
+  {
+    "id": "27",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.4",
+    "learningObjective": "TA-3.4.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "The e-commerce company is about to launch its new web application, and its success depends heavily on the flawless operation of its payment system. Your task is to verify that the payment system has the required level of functional correctness and usability.\n\nThe development team recently completed the payment system’s core features and deployed them to a staging environment, which is a replica of the production environment but isolated for testing purposes.\n\nThe payment system is designed to handle a variety of payment methods, including credit card payments, simplified mobile payments, and direct bank transfers. The development team has already implemented a comprehensive set of synthetic test data, including dummy credit card numbers, bank accounts, and various transactions.\n\nWhich of the following is the MOST appropriate test charter for verifying the functional correctness and usability of the payment system?",
+      "vi": "Công ty thương mại điện tử này sắp ra mắt ứng dụng web mới của mình, và thành công của nó phụ thuộc rất nhiều vào hoạt động hoàn hảo của hệ thống thanh toán của nó. Nhiệm vụ của bạn là xác minh rằng hệ thống thanh toán có mức độ đúng tính chức năng và khả năng sử dụng cần thiết.\n\nNhóm phát triển gần đây đã hoàn thành các tính năng cốt lõi của hệ thống thanh toán và triển khai chúng vào một môi trường giai đoạn, đó là một bản sao của môi trường sản xuất nhưng bị cô lập cho mục đích kiểm thử.\n\nHệ thống thanh toán được thiết kế để xử lý nhiều phương thức thanh toán khác nhau, bao gồm thanh toán bằng thẻ tín dụng, thanh toán di động đơn giản và chuyển khoản ngân hàng trực tiếp. Nhóm phát triển đã thực hiện một bộ dữ liệu kiểm thử tổng hợp toàn diện, bao gồm số thẻ tín dụng giả, tài khoản ngân hàng và các giao dịch khác nhau.\n\n\nTest charter nào phù hợp nhất để xác minh tính đúng đắn chức năng và tính dễ sử dụng của hệ thống thanh toán?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Explore the payment system on an external network with penetration testing by simulating attacks to discover if it has any potential system vulnerabilities",
+        "vi": "Khám phá hệ thống thanh toán trên một mạng bên ngoài với kiểm thử xâm nhập bằng cách mô phỏng các cuộc tấn công để phát hiện xem nó có bất kỳ lỗ hổng hệ thống tiềm ẩn nào không"
+      },
+      {
+        "id": "b",
+        "en": "Explore the e-commerce web application on the production server with various personas and usage scenarios to discover system-wide functional and performance issues",
+        "vi": "Khám phá ứng dụng web thương mại điện tử trên máy chủ sản xuất với nhiều tính năng và kịch bản sử dụng khác nhau để khám phá các vấn đề chức năng và hiệu suất toàn hệ thống"
+      },
+      {
+        "id": "c",
+        "en": "Explore the payment system on the staging server with synthetic test data to evaluate the usability of the payment procedure, the accuracy of results, and to detect areas for improvement",
+        "vi": "Khám phá hệ thống thanh toán trên máy chủ giai đoạn với dữ liệu kiểm thử tổng hợp để đánh giá khả năng sử dụng của thủ tục thanh toán, độ chính xác của kết quả và phát hiện các lĩnh vực cần cải thiện"
+      },
+      {
+        "id": "d",
+        "en": "Explore the graphical user interface of the payment system with user experience design guidelines to discover the intuitiveness and aesthetics of the user interface",
+        "vi": "Khám phá giao diện người dùng đồ họa của hệ thống thanh toán với các hướng dẫn thiết kế trải nghiệm người dùng để khám phá tính trực quan và thẩm mỹ của giao diện người dùng"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. It focuses on the security aspect of the payment system, which does not align with the given test objectives.\n\nb) Is not correct. The scope of exploration is set too broadly, covering the entire e-commerce web application. Also, using the production server is not appropriate for the test environment.\n\nc) Is correct. This test charter is the most suitable for the given situation. It clearly specifies the payment system as the target of exploration. It states the relevant resources (i.e., test data and the staging server) and the information to be discovered (i.e., accuracy, usability, potential defects, and areas for improvement in the payment process).\n\nd) Is not correct. It focuses solely on the user interface, excluding the core functional testing of the payment process.",
+      "vi": "Máy chủ staging cùng dữ liệu tổng hợp cho phép khám phá cả độ chính xác và trải nghiệm thanh toán mà không tác động giao dịch thật.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Nó tập trung vào khía cạnh an ninh của hệ thống thanh toán, không phù hợp với các mục tiêu kiểm thử được đưa ra.\n\nb) Không đúng. phạm vi của việc khám phá được đặt quá rộng, bao gồm toàn bộ ứng dụng web thương mại điện tử. Ngoài ra, việc sử dụng máy chủ sản xuất không phù hợp với môi trường kiểm thử.\n\nc) Đúng. Bản định hướng kiểm thử này phù hợp nhất với tình huống này. Nó xác định rõ ràng hệ thống thanh toán là mục tiêu của việc khám phá. Nó nêu ra các nguồn lực liên quan (ví dụ, dữ liệu kiểm thử và máy chủ giai đoạn) và thông tin cần được phát hiện (ví dụ, độ chính xác, khả năng sử dụng, các lỗi tiềm ẩn và các lĩnh vực có thể cải thiện trong quá trình thanh toán).\n\nd) Không đúng. Nó chỉ tập trung vào giao diện người dùng, trừ việc kiểm tra chức năng cốt lõi của quy trình thanh toán."
+    },
+    "questionPage": 27,
+    "answerPage": 28
+  },
+  {
+    "id": "28",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.4",
+    "learningObjective": "TA-3.4.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Your organization is developing an astronomy quiz app. The specification indicates that 24 astronomy questions are randomly selected from a pool and presented one by one to the player. Each question has four possible answers. One of them is correct; the others are not. When the player selects an answer, the quiz indicates whether the selection is correct or incorrect. Subsequently, the player can proceed to the next question. The quiz displays the score when the player has completed all 24 questions.\n\nAs the test analyst, you designed a checklist to guide experience-based functional system testing.\n\nWhich of the following checklist items is MOST appropriate for verifying the correct flow of user interactions?",
+      "vi": "Tổ chức của ông đang phát triển một ứng dụng câu hỏi thiên văn học. Các quy định chỉ ra rằng 24 câu hỏi thiên văn học được chọn ngẫu nhiên từ một hồ bơi và trình bày một một cho người chơi. Mỗi câu hỏi có bốn câu trả lời. Một trong số đó đúng; những người khác không. Khi người chơi chọn câu trả lời, bài kiểm thử chỉ ra liệu sự lựa chọn là đúng hay không. Sau đó, người chơi có thể chuyển sang câu hỏi tiếp theo. Câu hỏi hiển thị điểm khi người chơi đã hoàn thành tất cả 24 câu hỏi.\n\nLà chuyên viên phân tích kiểm thử, ông đã thiết kế một danh sách kiểm tra để hướng dẫn các kiểm thử hệ thống chức năng dựa trên kinh nghiệm.\n\n\nMục nào trong checklist phù hợp nhất để kiểm tra luồng tương tác của người dùng có đúng không?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "When the application displays a question, are four different answers displayed and selectable?",
+        "vi": "Khi ứng dụng hiển thị một câu hỏi, có bốn câu trả lời khác nhau được hiển thị và có thể chọn?"
+      },
+      {
+        "id": "b",
+        "en": "For each question, does the application indicate which answer is correct and which answers are incorrect?",
+        "vi": "Đối với mỗi câu hỏi, đơn xin có chỉ ra câu trả lời nào là đúng và những câu trả lời nào không đúng không?"
+      },
+      {
+        "id": "c",
+        "en": "When the player selects an incorrect answer to a question, does the application mark the incorrect answer red and the correct answer (not selected) green?",
+        "vi": "Khi người chơi chọn một câu trả lời không chính xác cho một câu hỏi, ứng dụng đánh dấu câu trả lời không chính xác màu đỏ và câu trả lời đúng (không được chọn) màu xanh lá cây?"
+      },
+      {
+        "id": "d",
+        "en": "How long does an astronomy amateur require, on average, to answer the 24 questions?",
+        "vi": "Một người thích thiên văn học cần trung bình bao lâu để trả lời 24 câu hỏi?"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. This checklist item fulfills all the criteria listed in the syllabus (i.e., specific, unambiguous, consistent, relevant, maintainable, actionable, measurable, and can be answered with ’yes’ or ’no’).\n\nb) Is not correct. This checklist item is ambiguous, because the application should only indicate the correct and incorrect answers when the user has selected one.\n\nc) Is not correct. This checklist item is inconsistent with the specification, which does not indicate that correctness should be indicated by colors.\n\nd) Is not correct. This checklist item cannot be answered with ’yes’ or ’no’.",
+      "vi": "Kiểm tra bốn đáp án có hiển thị và chọn được khi xuất hiện câu hỏi là một bước quan sát được trong luồng tương tác.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Điểm kiểm tra này đáp ứng tất cả các tiêu chí được liệt kê trong chương trình học (ví dụ: cụ thể, không rõ ràng, nhất quán, có liên quan, có thể duy trì, có thể thực hiện, có thể đo lường và có thể trả lời bằng \"y\" hoặc \"no\").\n\nb) Không đúng. Điểm danh sách kiểm tra này là không rõ ràng, vì ứng dụng chỉ nên chỉ ra các câu trả lời đúng và sai khi người dùng đã chọn một câu trả lời.\n\nc) Không đúng. Điểm kiểm tra này không phù hợp với chi tiết, điều này không cho thấy sự chính xác phải được chỉ ra bằng màu sắc.\n\nd) Không đúng. Các mục trong danh sách kiểm tra này không thể trả lời bằng \"yếu\" hoặc \"không\"."
+    },
+    "questionPage": 28,
+    "answerPage": 28
+  },
+  {
+    "id": "29",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "multiple",
+    "chapter": 3,
+    "lesson": "3.4",
+    "learningObjective": "TA-3.4.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 2,
+    "question": {
+      "en": "You are responsible for the system testing of a web-based single-player computer game. You have performed experience-based testing for previous versions of the game using a checklist. Among others, you have tested interrupting the game with the following checklist items:\n\n| ID | Description |\n| --- | --- |\n| INTERRUPT-01 | Can the player interrupt the game at any time? |\n| INTERRUPT-02 | Are the user actions that interrupt the game consistent across all web pages? |\n| INTERRUPT-03 | Does the application show the same warning with the two buttons to confirm the interruption or continue the game every time it is interrupted? |\n\nThe next increment focuses on the accessibility of the computer game for players with various disabilities, without changing the functionality. Which of the following checklist items should you add to your checklist to address the new features?",
+      "vi": "Bạn chịu trách nhiệm kiểm tra hệ thống của một trò chơi máy tính dựa trên web cho người chơi đơn. Bạn đã thực hiện kiểm thử dựa trên kinh nghiệm cho các phiên bản trước của trò chơi bằng cách sử dụng danh sách kiểm tra. Trong số những điều khác, bạn đã kiểm thử việc gián đoạn trò chơi với các mục danh sách kiểm tra sau:\n\n| ID | Mô tả |\n| --- | --- |\n| INTERRUPT-01 | Người chơi có thể gián đoạn trò chơi bất cứ lúc nào? |\n| INTERRUPT-02 | Các hành động của người dùng làm gián đoạn trò chơi có phù hợp trên tất cả các trang web không? |\n| INTERRUPT-03 | Ứng dụng có hiển thị cùng một cảnh báo với hai nút để xác nhận sự gián đoạn hoặc tiếp tục trò chơi mỗi khi nó bị gián đoạn? |\n\n\nPhần tăng thêm tiếp theo tập trung vào khả năng tiếp cận trò chơi của người chơi có các dạng khuyết tật khác nhau, không thay đổi chức năng. Nên bổ sung những mục nào vào checklist để kiểm tra các đặc điểm mới?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Given the interrupt warning, if the player clicks the ’Continue game’ button, does the application resume the game where it was left?",
+        "vi": "Với cảnh báo gián đoạn, nếu người chơi nhấp vào nút \"Continue game\", ứng dụng có tiếp tục trò chơi ở nơi nó đã bị bỏ lại không?"
+      },
+      {
+        "id": "b",
+        "en": "Is the game vulnerable to security attacks when players with disabilities interrupt it on purpose or unintentionally?",
+        "vi": "Trò chơi có dễ bị tấn công bởi các nhà bảo mật khi người chơi lỗi cố tình hoặc vô tình gián đoạn nó không?"
+      },
+      {
+        "id": "c",
+        "en": "Is the readability of the interrupt warning text and the captions of the buttons at a maximum of 5th-grade school English?",
+        "vi": "Sự dễ đọc của văn bản cảnh báo gián đoạn và các tiêu đề của các nút ở tối đa lớp 5 tiếng Anh trường học?"
+      },
+      {
+        "id": "d",
+        "en": "Are the colors of the buttons on the interrupt warning clearly distinguishable for players with red-green color deficiency?",
+        "vi": "Màu sắc của các nút trên cảnh báo gián đoạn có thể phân biệt rõ ràng cho người chơi thiếu màu đỏ-màu xanh?"
+      },
+      {
+        "id": "e",
+        "en": "Which is the highest grade of color blindness with which players can still differentiate the colors of the buttons of the interrupt warning?",
+        "vi": "Đâu là mức độ mù màu cao nhất mà người chơi vẫn có thể phân biệt màu sắc của các nút cảnh báo gián đoạn?"
+      }
+    ],
+    "correctAnswers": [
+      "c",
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. This is an additional checklist item verifying functional correctness rather than accessibility. Since functionality is unchanged, this checklist item does not address the changes.\n\nb) Is not correct. This is an additional checklist item verifying security rather than accessibility. There is no reason to believe that disabled players’ behavior will impact the game’s vulnerability.\n\nc) Is correct. This verifies the accessibility of the game interrupt situation for players with reading difficulties.\n\nd) Is correct. This verifies the accessibility of the game interrupt situation for players with visual disabilities.\n\ne) Is not correct. This is not a valid checklist item because the answer cannot be given as yes/no/not applicable.",
+      "vi": "Độ dễ đọc của câu chữ và khả năng phân biệt màu của người bị suy giảm thị giác màu liên quan trực tiếp đến khả năng tiếp cận.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Đây là một mục kiểm tra danh sách bổ sung xác minh tính chính xác chức năng thay vì khả năng tiếp cận. Vì chức năng không thay đổi, mục danh sách kiểm tra này không giải quyết những thay đổi.\n\nb) Không đúng. Đây là một mục kiểm tra danh sách bổ sung xác minh an ninh hơn là khả năng tiếp cận. Không có lý do để tin rằng hành vi của người chơi lỗi sẽ ảnh hưởng đến sự dễ bị tổn thương của trò chơi.\n\nc) Đúng. Điều này xác minh khả năng truy cập của tình huống gián đoạn trò chơi cho người chơi có khó đọc.\n\nd) Đúng. Điều này xác minh khả năng truy cập của tình huống gián đoạn trò chơi cho người chơi có khuyết tật thị giác.\n\ne) Không đúng. Đây không phải là một mục danh sách kiểm tra hợp lệ vì câu trả lời không thể được đưa ra như có/không/không áp dụng."
+    },
+    "questionPage": 29,
+    "answerPage": 29
+  },
+  {
+    "id": "30",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.4",
+    "learningObjective": "TA-3.4.3",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following BEST utilizes the advantages of crowd testing?",
+      "vi": "Phương án nào tận dụng tốt nhất ưu điểm của kiểm thử cộng đồng?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Designing test cases with a test analyst",
+        "vi": "Thiết kế các ca kiểm thử với một chuyên viên phân tích kiểm thử"
+      },
+      {
+        "id": "b",
+        "en": "Performing beta testing with diverse users",
+        "vi": "Thực hiện kiểm thử beta với nhiều người dùng khác nhau"
+      },
+      {
+        "id": "c",
+        "en": "Executing the same test scripts repeatedly",
+        "vi": "Thực hiện các kịch bản kiểm thử tương tự nhiều lần"
+      },
+      {
+        "id": "d",
+        "en": "Reviewing the GUI design with many reviewers",
+        "vi": "Xem lại thiết kế GUI với nhiều nhà đánh giá"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. Crowd testing is a type of dynamic testing. It is not about test case design.\n\nb) Is correct. Crowd testing distributes tests among a group of internal or external testers with diverse backgrounds and locations, making it a good option for performing beta testing.\n\nc) Is not correct. Executing test scripts repeatedly does not utilize the main advantage of crowd testing which provides variability and real user perspective.\n\nd) Is not correct. Crowd testing is a type of dynamic testing, not static testing.",
+      "vi": "Beta test với nhiều nhóm người dùng khai thác sự đa dạng của cộng đồng.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Phân tích đám đông là một loại kiểm thử năng động. Không phải về thiết kế ca kiểm thử.\n\nb) Đúng. Kiểm thử cộng đồng phân phối các kiểm thử giữa một nhóm các kiểm thử viên nội bộ hoặc bên ngoài với nền tảng và địa điểm khác nhau, làm cho nó trở thành một lựa chọn tốt để thực hiện kiểm thử beta.\n\nc) Không đúng. Thực hiện các kịch bản kiểm thử nhiều lần không sử dụng lợi thế chính của kiểm thử cộng đồng cung cấp sự biến đổi và quan điểm thực tế của người dùng.\n\nd) Không đúng. Phân tích đám đông là một loại kiểm thử động, không phải kiểm thử tĩnh."
+    },
+    "questionPage": 29,
+    "answerPage": 29
+  },
+  {
+    "id": "31",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "multiple",
+    "chapter": 3,
+    "lesson": "3.5",
+    "learningObjective": "TA-3.5.1",
+    "kLevel": "K4",
+    "points": 3,
+    "requiredAnswers": 2,
+    "question": {
+      "en": "You are a test analyst on a project for a route-finding application for drivers. The project is conducted using Scrum, which combines elements from both iterative development models and incremental development models. In the current iteration of the project, three features were developed and are currently under test:\n\n- an interactive map interface that allows users to visualize routes\n\n- a turn-by-turn navigation instruction for guiding users along their chosen route with real-time updates on upcoming turns, exits, and maneuvers\n\n- voice guidance providing hands-free instruction to drivers, enhancing safety and convenience during the journey\n\nThe application is being developed for smartphones and is expected to work on both iOS and Android systems. Test analysts in each iteration are responsible for system testing on the fully integrated app.\n\nThe test analysis has revealed that it may be difficult or even impossible to assess whether the route found by the algorithm is optimal. The risk analysis identified the following very high-level risk: “The application fails to work correctly on all potential configurations of mobile devices, including items such as network settings, phone type, operating system, display settings, and time and date settings.”\n\nConsidering only the information described in the above scenario, which of the following test techniques will be most useful in designing test cases for the system under test?",
+      "vi": "Bạn là một chuyên viên phân tích kiểm thử trong một dự án cho một ứng dụng tìm đường cho tài xế. Dự án được thực hiện bằng cách sử dụng Scrum, kết hợp các yếu tố từ cả hai mô hình phát triển lặp đi lặp lại và mô hình phát triển tăng lên. Trong phiên bản lặp lại hiện tại của dự án, ba tính năng đã được phát triển và hiện đang được kiểm thử:\n\n- một giao diện bản đồ tương tác cho phép người dùng xem đường đi\n\n- hướng dẫn điều hướng vòng theo lượt để hướng dẫn người dùng dọc theo tuyến đường họ chọn với cập nhật thời gian thực về các lượt, lối ra và thủ công sắp tới\n\n- hướng dẫn bằng giọng nói cung cấp hướng dẫn miễn phí cho tài xế, tăng cường an toàn và tiện lợi trong chuyến đi\n\nỨng dụng này đang được phát triển cho điện thoại thông minh và dự kiến sẽ hoạt động trên cả hệ thống iOS và Android. Các chuyên viên phân tích kiểm thử trong mỗi lần lặp lại chịu trách nhiệm kiểm tra hệ thống trên ứng dụng tích hợp đầy đủ.\n\nPhân tích kiểm thử đã cho thấy có thể khó hoặc thậm chí không thể đánh giá liệu đường được tìm thấy bởi thuật toán là tối ưu hay không. Phân tích rủi ro xác định các nguy cơ rất cao sau đây: \" \" \" \" Ứng dụng không hoạt động đúng trên tất cả các cấu hình thiết bị di động tiềm năng, bao gồm các mục như cài đặt mạng, loại điện thoại, hệ điều hành, cài đặt màn hình, và cài đặt thời gian và ngày.\"\n\n\nChỉ dựa trên thông tin của tình huống trên, kỹ thuật nào hữu ích nhất để thiết kế ca kiểm thử cho hệ thống?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Domain analysis",
+        "vi": "Phân tích miền"
+      },
+      {
+        "id": "b",
+        "en": "Metamorphic testing",
+        "vi": "Kiểm tra chuyển hóa"
+      },
+      {
+        "id": "c",
+        "en": "CRUD testing",
+        "vi": "Kiểm tra CRUD"
+      },
+      {
+        "id": "d",
+        "en": "Decision table testing",
+        "vi": "Kiểm tra bảng quyết định"
+      },
+      {
+        "id": "e",
+        "en": "Pairwise testing",
+        "vi": "Kiểm tra đôi"
+      }
+    ],
+    "correctAnswers": [
+      "b",
+      "e"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. Domain analysis is not suitable because the scenario does not provide any information suggesting a high defect risk in domain implementation.\n\nb) Is correct. Metamorphic testing is appropriate because the scenario clearly implies that there will be no test oracle. In such cases, metamorphic testing is a good solution that can address the test oracle problem.\n\nc) Is not correct. CRUD testing is not suitable because the scenario does not suggest any need to verify the lifecycle of entities processed by the test object.\n\nd) Is not correct. Decision table testing is not suitable because the scenario does not describe any rule-related issues.\n\ne) Is correct. Pairwise testing is appropriate because the risk that the application will not work for some configurations can be addressed by applying pairwise testing.",
+      "vi": "Quan hệ biến hình giúp kiểm tra khi khó biết trước kết quả. Pairwise giảm số tổ hợp cần chạy mà vẫn xét các cặp giá trị.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Phân tích miền không phù hợp vì kịch bản không cung cấp bất kỳ thông tin nào cho thấy nguy cơ lỗi cao trong việc triển khai miền.\n\nb) Đúng. Việc kiểm thử biến đổi là thích hợp bởi vì kịch bản rõ ràng cho thấy sẽ không có nguồn kết quả mong đợi. Trong trường hợp như vậy, kiểm thử biến hình là một giải pháp tốt có thể giải quyết vấn đề Oracle kiểm thử.\n\nc) Không đúng. Việc kiểm thử CRUD không phù hợp vì kịch bản không cho thấy cần thiết xác minh chu kỳ sống của các thực thể được xử lý bởi đối tượng kiểm thử.\n\nd) Không đúng. Việc kiểm tra bảng quyết định không phù hợp vì kịch bản không mô tả bất kỳ vấn đề nào liên quan đến quy tắc.\n\ne) Đúng. Kiểm tra đôi là thích hợp vì nguy cơ ứng dụng sẽ không hoạt động cho một số cấu hình có thể được giải quyết bằng cách áp dụng kiểm tra đôi."
+    },
+    "questionPage": 30,
+    "answerPage": 30
+  },
+  {
+    "id": "32",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "multiple",
+    "chapter": 3,
+    "lesson": "3.5",
+    "learningObjective": "TA-3.5.1",
+    "kLevel": "K4",
+    "points": 3,
+    "requiredAnswers": 2,
+    "question": {
+      "en": "A new AI-based system is being developed. The management claims that it improves the accuracy of predictions of thunderstorms by an order of magnitude. One challenge you identified quickly is that the number of input parameters and their values is potentially very high. In addition, the AI-based system was not sufficiently specified, i.e. the test basis is incomplete and ambiguous. However, there is a proper set of test cases created by a subject matter expert who unfortunately left the project. There is pressure from management to deliver the system soon.\n\nWhich of the following test techniques should be applied in this context?",
+      "vi": "Một hệ thống dựa trên AI mới đang được phát triển. Quản lý tuyên bố rằng nó cải thiện độ chính xác của dự đoán về cơn bão bằng một thứ tự lớn. Một thách thức mà bạn đã xác định nhanh chóng là số lượng các tham số đầu vào và giá trị của chúng có khả năng rất cao. Ngoài ra, hệ thống dựa trên AI không được xác định đầy đủ, tức là cơ sở kiểm thử không đầy đủ và mơ hồ. Tuy nhiên, có một loạt các ca kiểm thử được tạo ra bởi một chuyên gia về chủ đề mà không may đã rời khỏi dự án. Có áp lực từ quản lý để đưa ra hệ thống sớm.\n\n\nNên áp dụng những kỹ thuật kiểm thử nào trong bối cảnh này?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "State-based testing",
+        "vi": "Kiểm tra dựa trên trạng thái"
+      },
+      {
+        "id": "b",
+        "en": "Metamorphic testing",
+        "vi": "Kiểm tra chuyển hóa"
+      },
+      {
+        "id": "c",
+        "en": "Scenario-based testing",
+        "vi": "Kiểm tra dựa trên kịch bản"
+      },
+      {
+        "id": "d",
+        "en": "Combinatorial testing",
+        "vi": "Kiểm tra kết hợp"
+      },
+      {
+        "id": "e",
+        "en": "CRUD testing",
+        "vi": "Kiểm tra CRUD"
+      }
+    ],
+    "correctAnswers": [
+      "b",
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. There is no indication in the description that the test object may assume any states that could be checked.\n\nb) Is correct. A set of test cases is already available, but the former subject matter expert left the project. Determining metamorphic relations for the source test cases is applicable and a good choice because the test basis is weak and may probably not be used as a test oracle.\n\nc) Is not correct. There is no hint that scenarios are available.\n\nd) Is correct. Combinatorial testing is a viable solution because it requires little time and a large number of parameters and parameter values.\n\ne) Is not correct. There is no indication in the description that CRUD lifecycle functionality is relevant.",
+      "vi": "Dùng quan hệ biến hình để so sánh các lần chạy và kiểm thử tổ hợp để bao phủ tương tác giữa tham số.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Không có dấu hiệu nào trong mô tả rằng đối tượng kiểm thử có thể giả định bất kỳ trạng thái nào có thể được kiểm tra.\n\nb) Đúng. Một loạt các ca kiểm thử đã có sẵn, nhưng cựu chuyên gia chủ đề đã rời khỏi dự án. Việc xác định các mối quan hệ biến hình cho các ca kiểm thử nguồn là một lựa chọn tốt vì cơ sở kiểm thử yếu và có thể không được sử dụng như một lời nói kiểm thử.\n\nc) Không đúng. Không có dấu hiệu cho thấy có kịch bản nào.\n\nd) Đúng. Các kiểm thử tổ hợp là một giải pháp khả thi vì nó đòi hỏi ít thời gian và một số lượng lớn các tham số và giá trị tham số.\n\ne) Không đúng. Không có dấu hiệu nào trong mô tả rằng chức năng vòng đời CRUD là có liên quan."
+    },
+    "questionPage": 31,
+    "answerPage": 30
+  },
+  {
+    "id": "33",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 3,
+    "lesson": "3.5",
+    "learningObjective": "TA-3.5.2",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following is a benefit of test design automation and why?",
+      "vi": "Đâu là lợi ích của tự động hóa thiết kế kiểm thử và vì sao?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Improved defect prevention due to early modeling of test conditions",
+        "vi": "Việc phòng ngừa lỗi được cải thiện do mô hình hóa sớm các điều kiện kiểm thử"
+      },
+      {
+        "id": "b",
+        "en": "Effective defect detection due to repeatable, automated test scripts",
+        "vi": "Khám phá lỗi hiệu quả do các kịch bản kiểm thử tự động lặp lại"
+      },
+      {
+        "id": "c",
+        "en": "Efficient maintenance of test scripts due to configuration management",
+        "vi": "Bảo trì hiệu quả của các kịch bản kiểm thử do quản lý cấu hình"
+      },
+      {
+        "id": "d",
+        "en": "Faster analysis of anomalies due to automated failure recognition",
+        "vi": "Phân tích nhanh hơn về các bất thường do việc xác định lỗi tự động"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. Early modeling of test conditions from the testing perspective is effective quality control of the test basis, which prevents defect occurrence in the work products produced in the subsequent phases of the software development lifecycle.\n\nb) Is not correct. Repeatable, automated test scripts are beneficial for test execution automation, not test design automation.\n\nc) Is not correct. Configuration management has many benefits, but configuration management is not part of test design automation.\n\nd) Is not correct. Automated failure recognition has nothing in common with test design automation.",
+      "vi": "Việc mô hình hóa điều kiện kiểm thử từ sớm có thể làm lộ mâu thuẫn và giúp phòng ngừa lỗi trước khi triển khai.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Mô hình hóa sớm các điều kiện kiểm thử từ góc độ kiểm thử là kiểm soát chất lượng cơ sở kiểm thử hiệu quả, ngăn ngừa sự cố trong các sản phẩm công việc được sản xuất trong các giai đoạn sau của chu kỳ phát triển phần mềm.\n\nb) Không đúng. Các kịch bản kiểm thử tự động được lặp lại có lợi cho việc tự động hóa thực hiện kiểm thử, chứ không phải tự động hóa thiết kế kiểm thử.\n\nc) Không đúng. Quản lý cấu hình có nhiều lợi ích, nhưng quản lý cấu hình không phải là một phần của tự động hóa thiết kế kiểm thử.\n\nd) Không đúng. Việc xác định lỗi tự động không có gì chung với việc tự động hóa thiết kế kiểm thử."
+    },
+    "questionPage": 31,
+    "answerPage": 31
+  },
+  {
+    "id": "34",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 4,
+    "lesson": "4.1",
+    "learningObjective": "TA-4.1.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are testing the following user story for an e-shop app:\n\n**As a** registered customer **I want to** filter for a specific category of items **So that** I don’t have to browse through the entire assortment of the store\n\nWhich of the following is an example of functional correctness testing for this user story?",
+      "vi": "Bạn đang kiểm thử câu chuyện người dùng sau đây cho ứng dụng e-shop:\n\nLà một khách hàng đã đăng ký tôi muốn lọc cho một loại cụ thể của các mặt hàng để tôi không phải duyệt qua toàn bộ sự lựa chọn của cửa hàng\n\n\nVí dụ nào kiểm tra tính đúng đắn về chức năng (functional correctness) của user story này?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Verifying that the filtering mechanism lists those categories for which the shop offers items",
+        "vi": "Kiểm tra rằng cơ chế lọc liệt kê các loại mà cửa hàng cung cấp các mặt hàng"
+      },
+      {
+        "id": "b",
+        "en": "Verifying that filtering by a particular category shows items belonging to this and only this category",
+        "vi": "Kiểm tra rằng lọc theo một loại cụ thể cho thấy các mục thuộc loại này và chỉ là loại này"
+      },
+      {
+        "id": "c",
+        "en": "Verifying that the category tree is loaded correctly from a customer relations management system",
+        "vi": "Kiểm tra rằng cây loại được tải đúng từ hệ thống quản lý mối quan hệ khách hàng"
+      },
+      {
+        "id": "d",
+        "en": "Verifying that the filtering function is easy to learn and its GUI is simple and aesthetically pleasing",
+        "vi": "Kiểm tra rằng chức năng lọc dễ dàng để học và GUI của nó đơn giản và thẩm mỹ thích thú"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. This is an example of functional appropriateness testing because it tests whether the categories listed are helpful for the users.\n\nb) Is correct. This is an example of functional correctness testing because it verifies the functional correctness of a feature, namely, the correctness of the filtering mechanism.\n\nc) Is not correct. This is an example of interoperability testing because it focuses on the interaction between two systems.\n\nd) Is not correct. This is an example of usability testing, as it verifies the ease of learning and aesthetics of the interface rather than functional correctness.",
+      "vi": "Lọc theo danh mục phải trả về đúng các mục thuộc danh mục đó và không có mục ngoài danh mục.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Đây là một ví dụ về kiểm tra thích hợp chức năng vì nó kiểm tra xem các loại được liệt kê có hữu ích cho người dùng hay không.\n\nb) Đúng. Đây là một ví dụ về kiểm tra tính chính xác chức năng vì nó xác minh tính chính xác chức năng của một tính năng, cụ thể là tính chính xác của cơ chế lọc.\n\nc) Không đúng. Đây là một ví dụ về kiểm thử tương tác vì nó tập trung vào sự tương tác giữa hai hệ thống.\n\nd) Không đúng. Đây là một ví dụ về kiểm tra khả năng sử dụng, vì nó xác minh sự dễ dàng học hỏi và thẩm mỹ của giao diện thay vì tính chính xác chức năng."
+    },
+    "questionPage": 32,
+    "answerPage": 31
+  },
+  {
+    "id": "35",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 4,
+    "lesson": "4.2",
+    "learningObjective": "TA-4.2.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "An organization is developing a new in-house application designed to support all staff. The product owner engaged external user experience consultants to perform usability test sessions. Which of the following is the BEST contribution the organization’s test analyst can make?",
+      "vi": "Một tổ chức phát triển ứng dụng nội bộ mới cho toàn bộ nhân viên. Product Owner thuê chuyên gia trải nghiệm người dùng bên ngoài thực hiện các phiên kiểm thử tính dễ sử dụng. TA của tổ chức có thể đóng góp hiệu quả nhất bằng cách nào?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Selecting the participants from the user group with the most experience with the business process",
+        "vi": "Chọn những người tham gia từ nhóm người dùng có kinh nghiệm nhất với quy trình kinh doanh"
+      },
+      {
+        "id": "b",
+        "en": "Participating in the usability test sessions to evaluate the efficiency of working with the application",
+        "vi": "Tham gia các phiên kiểm thử khả năng sử dụng để đánh giá hiệu quả của việc làm việc với ứng dụng"
+      },
+      {
+        "id": "c",
+        "en": "Helping the participants during the test sessions to enter the right data and find the right buttons",
+        "vi": "Giúp người tham gia trong các phiên kiểm thử nhập dữ liệu đúng và tìm các nút đúng"
+      },
+      {
+        "id": "d",
+        "en": "Describing the most likely patterns of use of the application by various personas within the organization",
+        "vi": "Mô tả các mô hình sử dụng ứng dụng có khả năng nhất của các cá nhân khác nhau trong tổ chức"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. Selecting the most experienced users does not take into account the characteristics of the target user groups that should be involved.\n\nb) Is not correct. The participants at usability test sessions must be users in the organization rather than test analysts.\n\nc) Is not correct. The participants should not be corrected or guided in using the application but observed. Helping them will not provide a correct evaluation of the effectiveness and efficiency of the system’s use in real life.\n\nd) Is correct. Test analysts can use their knowledge of operational profiles, i.e., patterns of use, and personas to create scenarios that reflect real-life uses of the system.",
+      "vi": "TA hiểu nghiệp vụ nên có thể mô tả cách các nhóm người dùng đại diện thực hiện công việc thực tế cho chuyên gia UX.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Việc lựa chọn người dùng có kinh nghiệm nhất không tính đến đặc điểm của các nhóm người dùng mục tiêu nên tham gia.\n\nb) Không đúng. Những người tham gia vào các phiên kiểm thử khả năng sử dụng phải là người dùng trong tổ chức chứ không phải là chuyên viên phân tích kiểm thử.\n\nc) Không đúng. Những người tham gia không nên được sửa chữa hoặc hướng dẫn trong việc sử dụng ứng dụng nhưng phải quan sát. Việc giúp đỡ họ sẽ không cung cấp một đánh giá chính xác về hiệu quả và hiệu quả của việc sử dụng hệ thống trong cuộc sống thực.\n\nd) Đúng. Các chuyên viên phân tích kiểm thử có thể sử dụng kiến thức của họ về hồ sơ hoạt động, tức là các mô hình sử dụng và nhân vật để tạo ra kịch bản phản ánh việc sử dụng thực tế của hệ thống."
+    },
+    "questionPage": 32,
+    "answerPage": 32
+  },
+  {
+    "id": "36",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 4,
+    "lesson": "4.3",
+    "learningObjective": "TA-4.3.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following activities can a test analyst use to best contribute to the adaptability testing of a cloud-based web application?",
+      "vi": "Hoạt động nào giúp TA đóng góp hiệu quả nhất vào việc kiểm thử khả năng thích nghi của ứng dụng web trên nền tảng đám mây?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Evaluating the extent to which users with disabilities can adapt to the application’s usage scenarios",
+        "vi": "Đánh giá mức độ người dùng lỗi có thể thích nghi với các kịch bản sử dụng ứng dụng"
+      },
+      {
+        "id": "b",
+        "en": "Designing tests covering the data exchange between the web client and the cloud server components",
+        "vi": "Thiết kế các kiểm thử bao gồm việc trao đổi dữ liệu giữa các phần tử máy chủ đám mây và khách hàng web"
+      },
+      {
+        "id": "c",
+        "en": "Analyzing operational profiles and describing the expected number of concurrent users of the application",
+        "vi": "Phân tích hồ sơ hoạt động và mô tả số lượng người dùng đồng thời của ứng dụng dự kiến"
+      },
+      {
+        "id": "d",
+        "en": "Designing tests that evaluate whether the server components can be transferred to various cloud service platforms",
+        "vi": "Thiết kế các kiểm thử đánh giá liệu các thành phần máy chủ có thể được chuyển đến các nền tảng dịch vụ đám mây khác nhau hay không"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. This activity supports accessibility testing rather than adaptability testing. Adaptability is about adapting the system to its environments, not about users adapting to the system.\n\nb) Is not correct. This supports interoperability testing rather than adaptability testing.\n\nc) Is not correct. This supports load testing and scalability testing rather than adaptability testing.\n\nd) Is correct. Adaptability testing includes adaptation to various cloud service platforms. As stated in Section 4.3.1, the test analyst supports adaptability testing by identifying the intended target environments and designing tests that cover combinations of these environments.",
+      "vi": "Chuyển thành phần máy chủ giữa các nền tảng đám mây là thay đổi môi trường vận hành, phù hợp để đánh giá khả năng thích nghi.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Hoạt động này hỗ trợ kiểm tra khả năng tiếp cận hơn là kiểm tra khả năng thích nghi. Sự thích nghi là về việc thích ứng hệ thống với môi trường của nó, không phải về người dùng thích ứng với hệ thống.\n\nb) Không đúng. Điều này hỗ trợ kiểm tra tương thích hơn là kiểm tra khả năng thích nghi.\n\nc) Không đúng. Điều này hỗ trợ kiểm tra tải trọng và kiểm tra khả năng mở rộng thay vì kiểm tra khả năng thích nghi.\n\nd) Đúng. Kiểm tra khả năng thích nghi bao gồm việc thích nghi với các nền tảng dịch vụ đám mây khác nhau. Như đã nêu ở mục 4.3.1, chuyên viên phân tích kiểm thử hỗ trợ kiểm tra khả năng thích nghi bằng cách xác định môi trường mục tiêu dự kiến và thiết kế các kiểm thử bao gồm sự kết hợp của môi trường này."
+    },
+    "questionPage": 32,
+    "answerPage": 32
+  },
+  {
+    "id": "37",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 4,
+    "lesson": "4.4",
+    "learningObjective": "TA-4.4.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following is the best example of a test analyst’s contribution to interoperability testing of an online store?",
+      "vi": "Ví dụ nào thể hiện rõ nhất đóng góp của TA cho kiểm thử khả năng liên tác của cửa hàng trực tuyến?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "To verify that the user can access and use the online store seamlessly on various devices and web browsers",
+        "vi": "Để xác minh rằng người dùng có thể truy cập và sử dụng cửa hàng trực tuyến một cách liền mạch trên các thiết bị và trình duyệt web khác nhau"
+      },
+      {
+        "id": "b",
+        "en": "To verify that the online store can integrate with third-party payment gateways and exchange payment data correctly",
+        "vi": "Để xác minh rằng cửa hàng trực tuyến có thể tích hợp với các cổng thanh toán của bên thứ ba và trao đổi dữ liệu thanh toán một cách chính xác"
+      },
+      {
+        "id": "c",
+        "en": "To validate that users with diverse cultural backgrounds can use the online store effectively and efficiently",
+        "vi": "Để xác minh rằng người dùng có nền văn hóa đa dạng có thể sử dụng cửa hàng trực tuyến hiệu quả và hiệu quả"
+      },
+      {
+        "id": "d",
+        "en": "To verify that the discount system strictly follows the specified rules and returns accurate results",
+        "vi": "Để xác minh rằng hệ thống giảm giá tuân thủ nghiêm ngặt các quy tắc được chỉ định và đưa ra kết quả chính xác"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. This is an example of adaptability testing. See Section 4.3.1 in the Syllabus and the Glossary definition of adaptability testing.\n\nb) Is correct. Interoperability is the degree to which two or more components or systems can exchange information and use the information that has been exchanged.\n\nc) Is not correct. This is an example of usability testing. See Section 4.2.1 in the Syllabus.\n\nd) Is not correct. This is an example of functional correctness testing with a focus on accuracy. See Section 4.1.1 in the Syllabus.",
+      "vi": "Cửa hàng phải tích hợp với cổng thanh toán bên thứ ba và trao đổi dữ liệu đúng. Đó là khả năng liên tác.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Đây là một ví dụ về kiểm thử khả năng thích nghi. Xem phần 4.3.1 trong chương trình và định nghĩa của bảng chữ cái về kiểm tra khả năng thích nghi.\n\nb) Đúng. Sự tương tác là mức độ mà hai hoặc nhiều thành phần hoặc hệ thống có thể trao đổi thông tin và sử dụng thông tin đã được trao đổi.\n\nc) Không đúng. Đây là một ví dụ về kiểm thử khả năng sử dụng. Xem phần 4.2.1 trong chương trình học.\n\nd) Không đúng. Đây là một ví dụ về kiểm tra độ chính xác chức năng với trọng tâm vào độ chính xác. Xem phần 4.1.1 trong chương trình học."
+    },
+    "questionPage": 33,
+    "answerPage": 33
+  },
+  {
+    "id": "38",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.1",
+    "learningObjective": "TA-5.1.1",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Which of the following activities is LEAST effective in defect prevention?",
+      "vi": "Hoạt động nào **ít hiệu quả nhất** trong việc phòng ngừa lỗi?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Dynamic testing",
+        "vi": "Kiểm tra động lực"
+      },
+      {
+        "id": "b",
+        "en": "Risk analysis",
+        "vi": "Phân tích rủi ro"
+      },
+      {
+        "id": "c",
+        "en": "Reviewing an architectural design",
+        "vi": "Xem xét một thiết kế kiến trúc"
+      },
+      {
+        "id": "d",
+        "en": "Root cause analysis",
+        "vi": "Phân tích nguyên nhân gốc rễ"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. Dynamic testing is the least effective approach for defect prevention because it is primarily used to detect defects that already exist in the test object rather than prevent them from occurring.\n\nb) Is not correct. Risk analysis is effective in defect prevention as it helps testers identify potential issues early and select appropriate approaches to mitigate risks throughout the software development lifecycle.\n\nc) Is not correct. Reviewing an architecture design is an effective defect-prevention activity. It allows testers to identify and address potential issues early in the development process, preventing defects from propagating to later phases of the software development lifecycle.\n\nd) Is not correct. Root cause analysis is an effective defect prevention technique. It identifies the underlying causes of defects, allowing teams to address these causes and prevent similar defects from occurring in the future.",
+      "vi": "Kiểm thử động tìm lỗi khi đã có phần mềm để chạy. Trong các phương án, nó ít trực tiếp ngăn lỗi được tạo ra nhất.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Kiểm tra động là cách tiếp cận ít hiệu quả nhất để ngăn ngừa lỗi vì nó chủ yếu được sử dụng để phát hiện các lỗi đã tồn tại trong đối tượng kiểm thử thay vì ngăn chặn chúng xảy ra.\n\nb) Không đúng. Phân tích rủi ro là hiệu quả trong việc phòng ngừa lỗi vì nó giúp các nhà kiểm thử xác định sớm các vấn đề tiềm ẩn và chọn các cách tiếp cận thích hợp để giảm thiểu rủi ro trong suốt chu kỳ phát triển phần mềm.\n\nc) Không đúng. Việc xem xét thiết kế kiến trúc là một hoạt động phòng ngừa lỗi hiệu quả. Nó cho phép các nhà kiểm thử xác định và giải quyết các vấn đề tiềm năng sớm trong quá trình phát triển, ngăn ngừa các lỗi lây lan đến các giai đoạn sau của vòng đời phát triển phần mềm.\n\nd) Không đúng. Phân tích nguyên nhân gốc rễ là một kỹ thuật phòng ngừa lỗi hiệu quả. Nó xác định các nguyên nhân cơ bản của các lỗi, cho phép các nhóm giải quyết những nguyên nhân này và ngăn chặn các lỗi tương tự xảy ra trong tương lai."
+    },
+    "questionPage": 33,
+    "answerPage": 33
+  },
+  {
+    "id": "39",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.2",
+    "learningObjective": "TA-5.2.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "For a system that allocates discounts on purchases, the following two business rules apply:\n\n- Customers with a loyalty card or whose last purchase was at least $1,000 will receive a 10% discount. Otherwise, they will receive a 5% discount if they subscribe to the newsletter.\n\n- If a customer has not signed up for the newsletter, they will receive no discount.\n\nThe requirements are modeled using the following decision table:\n\n| Conditions | Rule 1 | Rule 2 | Rule 3 | Rule 4 |\n| --- | --- | --- | --- | --- |\n| Has a loyalty card? | YES | - | NO | - |\n| Last purchase &gt;= $1000? | - | YES | NO | - |\n| Subscribed to the newsletter? | - | - | YES | NO |\n| Action |  |  |  |  |\n| Discount | 10% | 10% | 5% | 0% |\n\nWhat problem (if any) with the requirements can you discover by analyzing this decision table?",
+      "vi": "Đối với một hệ thống phân bổ giảm giá trên mua hàng, hai quy tắc kinh doanh sau đây áp dụng:\n\n- Khách hàng có thẻ trung thành hoặc mua hàng cuối cùng của họ là ít nhất 1.000 đô la sẽ nhận được giảm giá 10%. Nếu không, họ sẽ nhận được giảm 5% nếu đăng ký thư tin tức.\n\n- Nếu khách hàng không đăng ký để tin tức, họ sẽ không nhận được giảm giá.\n\nCác yêu cầu được mô hình hóa bằng cách sử dụng bảng quyết định sau:\n\n| Điều kiện | Quy tắc 1 | Quy tắc 2 | Quy tắc 3 | Quy tắc 4 |\n| --- | --- | --- | --- | --- |\n| Có thẻ trung thành không? | Đúng vậy | -  | NO | -  |\n| Mua cuối cùng >= 1000 đô la? | -  | Đúng vậy | NO | -  |\n| Đăng ký đăng ký báo cáo? | -  | -  | Đúng vậy | NO |\n| Hành động |   |   |   |   |\n| Giảm giá | 10% | 10% | 5% | 0% |\n\n\nKhi phân tích bảng quyết định này, bạn phát hiện vấn đề nào trong yêu cầu, nếu có?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Inconsistency – there is at least one feasible combination of conditions for which the specification describes two contradicting actions",
+        "vi": "Không phù hợp \" có ít nhất một sự kết hợp hợp hợp lý của các điều kiện mà đặc điểm mô tả hai hành động mâu thuẫn"
+      },
+      {
+        "id": "b",
+        "en": "Incompleteness – there is at least one feasible combination of conditions for which the specification predicts no behavior at all",
+        "vi": "Không hoàn chỉnh \" có ít nhất một sự kết hợp khả thi của các điều kiện mà đặc điểm dự đoán không có hành vi nào cả"
+      },
+      {
+        "id": "c",
+        "en": "Overlapping rules – there are at least two action-equivalent columns that match the same combination of conditions",
+        "vi": "Quy tắc chồng chéo \" có ít nhất hai cột tương đương hành động phù hợp với cùng một sự kết hợp của các điều kiện"
+      },
+      {
+        "id": "d",
+        "en": "There is no problem – the decision table models the requirements correctly, and there are no anomalies in the requirements",
+        "vi": "Không có vấn đề \" bảng quyết định mô hình các yêu cầu đúng, và không có bất thường trong các yêu cầu"
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "a) Is correct. The combination (YES, YES, NO) of the three conditions (i.e., has a loyalty card, last purchase &gt;= $1000, and not subscribed to the newsletter) fits Rule 1 and Rule 4, but these rules have different discounts. This is a contradiction.\n\nb) Is not correct. The rules of the decision table cover each combination of conditions.\n\nc) Is not correct. There is no redundancy. Rule 1 and Rule 2 have the same discount, but these two rules model one business rule.\n\nd) Is not correct. There is a contradiction – see the correct answer.",
+      "vi": "Ít nhất một tổ hợp điều kiện khả thi dẫn đến hai hành động mâu thuẫn. Đây là sự không nhất quán, không đơn thuần là thiếu quy tắc.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Đúng. Sự kết hợp (Có, Có, Không) của ba điều kiện (ví dụ: có thẻ trung thành, mua hàng cuối cùng >= $1000, và không đăng ký thư tin) phù hợp với Quy tắc 1 và Quy tắc 4, nhưng các quy tắc này có giảm giá khác nhau. Đây là một mâu thuẫn.\n\nb) Không đúng. Các quy tắc trong bảng quyết định bao gồm mỗi sự kết hợp các điều kiện.\n\nc) Không đúng. Không có việc thả. Quy tắc 1 và quy tắc 2 có cùng mức giảm giá, nhưng hai quy tắc này mô hình một quy tắc kinh doanh.\n\nd) Không đúng. Có một mâu thuẫn \" xem câu trả lời chính xác."
+    },
+    "questionPage": 34,
+    "answerPage": 34
+  },
+  {
+    "id": "40",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.2",
+    "learningObjective": "TA-5.2.1",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You are reviewing the requirements specification of a beverage vending machine. You are focusing on the coin controller that collects, validates, and counts the inserted coins. You notice the following requirements related to the behavior of the coin controller:\n\n- Req201: For each ordering transaction, the coin controller distinguishes the situations among modes empty, partially inserted, and sufficient to identify whether the user has paid enough to start the beverage delivery\n\n- Req215: If the user has paid enough, the controller shall immediately return any further inserted coins.\n\n- Req235: The coin controller shall validate the inserted coins and immediately return invalid coins with an appropriate error message.\n\n\n\n- Req236: The coin controller changes its mode to sufficient as soon as the user inserts enough coins.\n\n- Req237: The user shall be able to cancel the transaction before beverage delivery and get the inserted coins returned. The coin controller will be empty after cancel is selected.\n\n- Req243: The coin controller shall display an appropriate message when the user has inserted enough coins for payment and sum up any further coins inserted.\n\n- Req253: When the user inserts a coin with which the required amount is not reached, the coin controller shall remain in the partially inserted mode and add the value of the inserted coin to the intermediate value paid.\n\n- Req267: If the coin controller is in sufficient mode and the user triggers the delivery, it shall deliver the beverage to the user.\n\nYou decided to model the behavior of the coin controller with a state machine diagram. Which of the following anomalies will be MOST LIKELY detected by the modeling?",
+      "vi": "Bạn đang xem lại các yêu cầu của một máy bán đồ uống. Bạn đang tập trung vào bộ kiểm soát tiền xu thu thập, xác nhận và đếm các đồng xu được đưa vào. Bạn nhận thấy các yêu cầu sau liên quan đến hành vi của bộ điều khiển tiền xu:\n\n- Req201: Đối với mỗi giao dịch đặt hàng, bộ điều khiển tiền xu phân biệt các tình huống giữa các chế độ trống, được đưa vào một phần và đủ để xác định liệu người dùng đã trả đủ để bắt đầu giao đồ uống hay không\n\n- Req215: Nếu người dùng đã trả đủ tiền, người quản lý phải ngay lập tức trả lại bất kỳ đồng xu nào thêm được chèn.\n\n- Req235: Người kiểm soát tiền xu phải xác nhận các đồng xu được đưa vào và ngay lập tức trả lại các đồng xu không hợp lệ với thông báo lỗi thích hợp.\n\n\n\n- Req236: Máy điều khiển đồng xu thay đổi chế độ của nó thành đủ ngay khi người dùng chèn đủ đồng tiền.\n\n- Req237: Người dùng phải có thể hủy giao dịch trước khi giao đồ uống và nhận được tiền xu nhập trở lại. Bộ điều khiển đồng tiền sẽ trống sau khi hủy bỏ được chọn.\n\n- Req243: Người kiểm soát tiền xu phải hiển thị thông báo thích hợp khi người dùng đã chèn đủ tiền xu để thanh toán và tổng hợp các đồng xu thêm nào được chèn.\n\n- Req253: Khi người dùng chèn một đồng xu mà không đạt được số tiền yêu cầu, bộ điều khiển đồng xu phải ở trong chế độ chèn một phần và thêm giá trị của đồng xu chèn vào giá trị trung gian thanh toán.\n\n- Req267: Nếu bộ điều khiển đồng xu đang ở chế độ đủ và người dùng kích hoạt giao hàng, người dùng phải giao đồ uống cho người dùng.\n\n\nBạn quyết định mô hình hóa hành vi của bộ điều khiển tiền xu bằng sơ đồ máy trạng thái. Việc mô hình hóa có khả năng phát hiện bất thường nào nhất?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "It is not clear which event will trigger the coin controller to switch from the partially inserted mode to the sufficient mode",
+        "vi": "Không rõ sự kiện nào sẽ kích hoạt bộ điều khiển đồng xu chuyển từ chế độ nhập một phần sang chế độ đủ"
+      },
+      {
+        "id": "b",
+        "en": "The specification is ambiguous when the coin controller is in the partially inserted mode. The same event triggers returning the coins and delivering the beverage",
+        "vi": "Các đặc điểm không rõ ràng khi bộ điều khiển đồng xu đang trong chế độ nhập một phần. Sự kiện tương tự kích hoạt việc trả lại tiền xu và giao đồ uống"
+      },
+      {
+        "id": "c",
+        "en": "The specification is incomplete because there is no event defined for returning an invalid coin",
+        "vi": "Các thông số kỹ thuật không đầy đủ vì không có sự kiện được xác định để trả lại một đồng xu không hợp lệ"
+      },
+      {
+        "id": "d",
+        "en": "The specification is ambiguous in the sufficient mode. The same event is supposed to trigger two competing outcomes, i.e., summing up the coins and immediately returning the coins",
+        "vi": "Các đặc điểm không rõ ràng trong chế độ đủ. Sự kiện tương tự được cho là kích hoạt hai kết quả cạnh tranh, tức là tổng hợp các đồng xu và ngay lập tức trả lại các đồng tiền"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. Requirement 236 specifies the event (i.e., the user inserts enough coins). Although the expression ’enough coins’ is ambiguous, this ambiguity is not noticeable in a state transition model.\n\nb) Is not correct. See requirement 267 for delivering the beverage and requirement 237 for returning the coins. These requirements will result in different events.\n\nc) Is not correct. See requirement 235. Returning an invalid coin is not an event in itself but an expected result that can be used in testing.\n\nd) Is correct. See requirement 215 and requirement 243. Both requirements describe the same event (i.e., insertion of a coin) for the same precondition or point in the lifecycle (i.e., being in sufficient mode). This combination reflects an ambiguity that would lead to nondeterministic behavior. When modeling such a behavior by means of a state machine, this anomaly can be easily detected.",
+      "vi": "Trong trạng thái đã đủ tiền, cùng một sự kiện dẫn đến hai cách xử lý cạnh tranh. Sơ đồ trạng thái giúp phát hiện điểm mơ hồ này.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Yêu cầu 236 chỉ ra sự kiện (ví dụ, người dùng chèn đủ tiền xu). Mặc dù thuật ngữ \" đủ tiền xu\" là mơ hồ, nhưng sự mơ hồ này không thể nhận thấy trong mô hình chuyển trạng thái.\n\nb) Không đúng. Xem yêu cầu 267 cho việc giao đồ uống và yêu cầu 237 cho việc trả lại đồng xu. Những yêu cầu này sẽ dẫn đến các sự kiện khác nhau.\n\nc) Không đúng. Xem yêu cầu 235. Việc trả lại một đồng xu không hợp lệ không phải là một sự kiện mà là một kết quả mong đợi có thể được sử dụng trong kiểm thử.\n\nd) Đúng. Xem yêu cầu 215 và yêu cầu 243. Cả hai yêu cầu mô tả cùng một sự kiện (ví dụ, việc chèn đồng xu) cho cùng một điều kiện tiên quyết hoặc điểm trong chu kỳ cuộc sống (ví dụ, ở chế độ đủ). Sự kết hợp này phản ánh sự mơ hồ sẽ dẫn đến hành vi không xác định. Khi mô hình hành vi như vậy bằng một máy trạng thái, sự bất thường này có thể dễ dàng được phát hiện."
+    },
+    "questionPage": 34,
+    "answerPage": 34
+  },
+  {
+    "id": "41",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.2",
+    "learningObjective": "TA-5.2.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A company has developed an online shopping website. This year, to better serve new customers, the company decided to develop a new feature to guide new customers using the website. The requirements engineering team developed the following requirements for this new feature:\n\n**Use case**: Familiarize the customer with the online shopping website and purchasing\n\n\n\n| Customer | System |\n| --- | --- |\n| 1. The user visits the website. | 2. The system shows a promotion banner prompting customers to access the new customer guide. |\n| 3. The user clicks on the prompt. | 4. The system opens the guide. |\n| 5. The user navigates through the guide’s introductory section, learning about the website’s features and layout. |  |\n| 6. The user follows the guide’s instructions to make a successful purchase. | 7. The system shows the successful completion of the purchase. |\n| 8. The user closes the prompt. | 9. The system closes the guide. |\n\nYou are the test analyst for this product, and you review the above use case using a scenario-based reviewing technique.\n\nWhich of the following defects submitted during your review is a false-positive result?",
+      "vi": "Một công ty đã phát triển một trang web mua sắm trực tuyến. Năm nay, để phục vụ khách hàng mới tốt hơn, công ty đã quyết định phát triển một tính năng mới để hướng dẫn khách hàng mới sử dụng trang web. Nhóm kỹ thuật yêu cầu đã phát triển các yêu cầu sau đây cho tính năng mới này:\n\nTrường hợp sử dụng: Làm quen với khách hàng với trang web mua sắm trực tuyến và mua hàng\n\n\n\n| Khách hàng | Hệ thống |\n| --- | --- |\n| 1. Người dùng truy cập trang web. | 2. Hệ thống hiển thị một biểu ngữ quảng cáo thúc đẩy khách hàng truy cập hướng dẫn khách hàng mới. |\n| 3. Người dùng nhấp vào lời nhắc. | 4. Hệ thống mở hướng dẫn. |\n| 5. Người dùng đi qua phần giới thiệu của hướng dẫn, tìm hiểu về các tính năng và bố cục của trang web. |   |\n| 6. Người dùng tuân theo hướng dẫn để thực hiện một mua hàng thành công. | 7. Hệ thống cho thấy việc mua hàng đã hoàn thành thành công. |\n| 8. Người dùng đóng lệnh. | 9. Hệ thống đóng cửa hướng dẫn. |\n\nBạn là chuyên viên phân tích kiểm thử cho sản phẩm này, và bạn xem xét trường hợp sử dụng trên bằng cách sử dụng kỹ thuật xem xét dựa trên kịch bản.\n\n\nTrong các lỗi được báo cáo khi review, trường hợp nào là dương tính giả (false positive)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "The system should offer experienced users an option to dismiss the guide permanently",
+        "vi": "Hệ thống nên cung cấp cho người dùng có kinh nghiệm một tùy chọn để từ bỏ hướng dẫn vĩnh viễn"
+      },
+      {
+        "id": "b",
+        "en": "In step 4: Once the user has responded to the promotion, the system should hide the promotion banner",
+        "vi": "Bước 4: Khi người dùng đã trả lời quảng cáo, hệ thống nên ẩn biểu ngữ quảng cáo"
+      },
+      {
+        "id": "c",
+        "en": "The system should provide an option for the user to reopen the guide whenever they are interested",
+        "vi": "Hệ thống nên cung cấp một tùy chọn cho người dùng để mở lại hướng dẫn bất cứ khi nào họ quan tâm"
+      },
+      {
+        "id": "d",
+        "en": "After step 5, the system should automatically close the guide, assuming that it is no longer needed",
+        "vi": "Sau bước 5, hệ thống nên tự động đóng hướng dẫn, giả sử rằng nó không còn cần thiết nữa"
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. Experienced users already know about the website’s features and layout. Therefore, repeatedly seeing the guide can be annoying and intrusive.\n\nb) Is not correct. By automatically hiding the promotion banner after the user has responded, the system avoids being intrusive and allows the user to focus on the guide.\n\nc) Is not correct. Providing an option to reaccess the guide allows users flexibility and ensures that the information is always available if they need it.\n\nd) Is correct. Closing the guide without the users’ consent takes away their control and can be seen as intrusive or disrespectful of their learning preferences. Even if users don’t need the guide immediately after step 5, they may find it helpful in the future as they explore the website and its features.",
+      "vi": "Tự đóng hướng dẫn sau bước 5 chỉ là giả định về điều người dùng cần, không đủ căn cứ kết luận vi phạm yêu cầu.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. Người dùng có kinh nghiệm đã biết về các tính năng và bố cục của trang web. Do đó, việc thường xuyên nhìn thấy hướng dẫn viên có thể gây khó chịu và xâm nhập.\n\nb) Không đúng. Bằng cách tự động ẩn biểu ngữ quảng cáo sau khi người dùng đã trả lời, hệ thống tránh bị xâm nhập và cho phép người dùng tập trung vào hướng dẫn.\n\nc) Không đúng. Cung cấp một tùy chọn để tái sử dụng hướng dẫn cho phép người dùng linh hoạt và đảm bảo rằng thông tin luôn có sẵn khi họ cần nó.\n\nd) Đúng. Việc đóng hướng dẫn mà không có sự đồng ý của người dùng\" mất kiểm soát của họ và có thể được coi là xâm nhập hoặc thiếu tôn trọng sở thích học tập của họ. Ngay cả khi người dùng không cần hướng dẫn ngay sau bước 5, họ có thể thấy nó hữu ích trong tương lai khi họ khám phá trang web và các tính năng của nó."
+    },
+    "questionPage": 35,
+    "answerPage": 35
+  },
+  {
+    "id": "42",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.2",
+    "learningObjective": "TA-5.2.2",
+    "kLevel": "K3",
+    "points": 2,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "Match the review technique descriptions (1-4) with the correct technique names (A-D).\n\nDescriptions:\n\n1. Reviewers simulate processes using use cases or activity diagrams and may explore beyond documented scenarios.\n\n2. Reviewers use fictional personas (e.g., administrators or end users) to focus on specific user roles.\n\n3. Unstructured reviewing with no guidance, risking duplicate defect reports.\n\n4. Uses predefined checklists to guide reviewers but encourages exploration beyond listed items.\n\nTechniques:\n\nA. Ad hoc reviewing\n\nB. Checklist-based reviewing\n\nC. Scenario-based reviewing\n\nD. Role-based reviewing",
+      "vi": "Thích mô tả kỹ thuật xem xét (1-4) với tên kỹ thuật chính xác (A-D).\n\nMô tả:\n\n1. Các nhà phê bình mô phỏng các quy trình bằng cách sử dụng trường hợp sử dụng hoặc sơ đồ hoạt động và có thể khám phá vượt ra ngoài kịch bản được ghi chép.\n\n2. Các nhà phê bình sử dụng những người có tính giả (ví dụ, quản trị viên hoặc người dùng cuối) để tập trung vào vai trò của người dùng cụ thể.\n\n3. Việc xem xét không có cấu trúc mà không có hướng dẫn cụ thể, có nguy cơ báo cáo lỗi trùng lặp.\n\n4. Sử dụng danh sách kiểm tra được xác định trước để hướng dẫn các nhà đánh giá nhưng khuyến khích khám phá vượt ra ngoài các mục được liệt kê.\n\nKỹ thuật:\n\nA. Review không theo cấu trúc (ad hoc)\n\nB. Việc xem xét dựa trên danh sách kiểm tra\n\nC. Việc xem xét dựa trên kịch bản\n\n\nD. Review theo vai trò (role-based reviewing)"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "1-C, 2-D, 3-B, 4-A",
+        "vi": "1-C, 2-D, 3-B, 4-A"
+      },
+      {
+        "id": "b",
+        "en": "1-D, 2-C, 3-A, 4-B",
+        "vi": "1-D, 2-C, 3-A, 4-B"
+      },
+      {
+        "id": "c",
+        "en": "1-C, 2-D, 3-A, 4-B",
+        "vi": "1-C, 2-D, 3-A, 4-B"
+      },
+      {
+        "id": "d",
+        "en": "1-A, 2-B, 3-C, 4-D",
+        "vi": "1-A, 2-B, 3-C, 4-D"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "1-C: Scenario-based reviewing involves &quot;dry runs&quot; of processes (e.g., use cases). 2-D: Role-based reviewing uses personas to represent user roles (e.g., administrators). 3-A: Ad hoc reviewing is unstructured and risks duplicate reports. 4-B: Checklist-based reviewing uses predefined prompts but allows reviewers to explore beyond the checklist. So answer c is correct. For the other answers: a: Incorrectly pairs 3-B (Ad hoc̸ = Checklist). b: Swaps Scenario (C) and Role-based (D) for 1 and 2. d: Entirely mismatched (e.g., 1-A mislabels Scenario as Ad hoc).",
+      "vi": "Theo kịch bản → C; theo vai trò → D; không có hướng dẫn (ad hoc) → A; dùng danh sách kiểm tra → B.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\n1-C: Việc xem xét dựa trên kịch bản liên quan đến \"sự chạy khô\" của các quy trình (ví dụ, trường hợp sử dụng). 2-D: Đánh giá dựa trên vai trò sử dụng personas để đại diện cho vai trò của người dùng (ví dụ, quản trị viên). 3-A: Việc xem xét đặc biệt không có cấu trúc và có nguy cơ lặp lại các báo cáo. 4-B: Việc xem xét dựa trên danh sách kiểm tra sử dụng các lời nhắc được xác định trước nhưng cho phép các nhà xem xét khám phá vượt ra ngoài danh sách kiểm tra. Vậy câu trả lời c là đúng. Đối với các câu trả lời khác: a: Cặp không đúng 3-B (Ad hoc≠ Checklist). b: Scenario swaps (C) và dựa trên vai trò (D) cho 1 và 2. d: hoàn toàn không phù hợp (ví dụ, 1-A đánh dấu sai Scenario như Ad hoc)."
+    },
+    "questionPage": 37,
+    "answerPage": 35
+  },
+  {
+    "id": "43",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.3",
+    "learningObjective": "TA-5.3.1",
+    "kLevel": "K4",
+    "points": 3,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "You work as a test analyst in a project that follows an incremental development model. Each increment consists of four sequential phases: requirements, design, implementation, and testing. Each phase ends with an appropriate test activity, and each increment ends with a release to the customer. After the last increment, the client did not raise any defects during the operation. You collect data on the number of defects introduced and detected in different phases of the last increment. The results are presented in the table below.\n\nFor example, the requirements phase introduced 80 defects, and implementation detected 40 of them; static analysis and component testing detected 140 defects in total.\n\n\n\n![questions • 38-fig0](assets/questions/38-fig0.png)\n\nYour management wants to improve defect detection, but due to limited resources, they asked you to select only one phase for which you should carry out the improvement actions. You base your choice on calculating defect detection percentage as the test effectiveness measure for each phase.\n\nWhich phase and test activity should you select for the improvement actions?",
+      "vi": "Bạn làm việc như một chuyên viên phân tích kiểm thử trong một dự án theo mô hình phát triển tăng dần. Mỗi phần tăng thêm bao gồm bốn giai đoạn liên tục: yêu cầu, thiết kế, thực hiện và kiểm thử. Mỗi giai đoạn kết thúc với một hoạt động kiểm thử thích hợp, và mỗi phần tăng thêm kết thúc với việc phát hành cho khách hàng. Sau lần tăng cuối cùng, khách hàng không nêu ra bất kỳ lỗi nào trong quá trình hoạt động. Bạn thu thập dữ liệu về số lượng các lỗi được đưa vào và phát hiện trong các giai đoạn khác nhau của sự gia tăng cuối cùng. Kết quả được trình bày trong bảng dưới đây.\n\nVí dụ, giai đoạn yêu cầu đã đưa ra 80 lỗi, và thực hiện phát hiện 40 trong số đó; phân tích tĩnh và kiểm thử thành phần phát hiện 140 lỗi tổng cộng.\n\n\n\n![questions • 38-fig0](assets/questions/38-fig0.png)\n\nQuản lý của bạn muốn cải thiện việc phát hiện lỗi, nhưng do tài nguyên hạn chế, họ yêu cầu bạn chọn chỉ một giai đoạn mà bạn nên thực hiện các hành động cải tiến. Bạn dựa vào sự lựa chọn của bạn để tính toán tỷ lệ phát hiện lỗi như là thước đo hiệu quả của kiểm thử cho mỗi giai đoạn.\n\n\nNên chọn giai đoạn và hoạt động kiểm thử nào để thực hiện các biện pháp cải tiến?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Requirements – modeling and review",
+        "vi": "Yêu cầu \" mô hình hóa và xem xét"
+      },
+      {
+        "id": "b",
+        "en": "Design – modeling and review",
+        "vi": "Thiết kế \" mô hình hóa và xem xét"
+      },
+      {
+        "id": "c",
+        "en": "Implementation – static analysis and component testing",
+        "vi": "Thực hiện \" Phân tích tĩnh và kiểm tra thành phần"
+      },
+      {
+        "id": "d",
+        "en": "Testing – system testing and acceptance testing",
+        "vi": "Kiểm tra \" Kiểm tra hệ thống và kiểm tra chấp nhận"
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "Defect detection percentage (DDP) for a given phase is measured as D / (D + E), where D is the number of defects detected in this phase, and E is the number of defects that escaped from this phase (and were detected later). The calculation below shows the DDP for the given four phases: DDP (Requirements – modeling and review) = 10 / (10 + 10 + 40 + 20) = 12.5% DDP (Design – modeling and review) = (10 + 10) / (10 + 10 + 40 + 90 + 20 + 30) = 10% DDP (Implementation - static analysis and component testing) = (40 + 90 + 10) / (40 + 90 + 10 + 20 + 30 + 90) = 50% DDP (Testing – system testing and acceptance testing) = (20 + 30 + 90 + 0) / (20 + 30 + 90 + 0) = 100% The lowest DDP occurs in the design phase. It detects only 10% of the defects that could be detected in this phase. Therefore, the correct answer is b.",
+      "vi": "DDP của bốn giai đoạn lần lượt là 12,5%, 10%, 50% và 100%. Ưu tiên cải thiện mô hình hóa và review ở thiết kế vì 10% thấp nhất.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nTỷ lệ phát hiện lỗi (DDP) cho một giai đoạn nhất định được đo bằng D / (D + E), nơi D là số lượng các lỗi phát hiện trong giai đoạn này, và E là số lượng các lỗi thoát khỏi giai đoạn này (và được phát hiện sau đó). Các tính toán sau đây cho thấy DDP cho bốn giai đoạn được đưa ra: DDP (Cần \" mô hình hóa và xem xét) = 10 / (10 + 10 + 40 + 20) = 12,5% DDP (Phân tích \" mô hình hóa và xem xét) = (10 + 10) / (10 + 10 + 40 + 90 + 20 + 30) = 10% DDP (Việc thực hiện - phân tích tĩnh và kiểm tra thành phần) = (40 + 90 + 10) / (40 + 90 + 10 + 20 + 30 + 90) = 50% DDP (Phân tích \" kiểm tra hệ thống và kiểm tra chấp nhận) = (20 + 30 + 90 + 0) / (20 + 30 + 90 + 0) = 100% DDP thấp nhất xảy ra trong giai đoạn thiết kế. Nó chỉ phát hiện 10% các lỗi có thể được phát hiện trong giai đoạn này. Do đó, câu trả lời chính xác là b."
+    },
+    "questionPage": 37,
+    "answerPage": 36
+  },
+  {
+    "id": "44",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.3",
+    "learningObjective": "TA-5.3.1",
+    "kLevel": "K4",
+    "points": 3,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "A home security system architecture comprises four components: a control panel, a user interface, a cloud-based backend system, and an event processing engine.\n\nIn similar projects within your organization, a strong correlation was observed between the size of the components and the number of defects found in component testing. On average, one defect was found per 50 lines of code. You use this model to predict the number of defects in each component.\n\nThe test results for the individual system components, containing the actual number of defects, are as follows:\n\n| Component | Lines of code | Defects found |\n| --- | --- | --- |\n| Control panel | 600 | 14 |\n| User interface | 2000 | 45 |\n| Backend system | 400 | 17 |\n| Event processing engine | 500 | 8 |\n\nYou use defect cluster analysis to identify defect-prone areas. Which component, when tested more rigorously, will probably reveal more defects?",
+      "vi": "Một kiến trúc hệ thống bảo mật nhà bao gồm bốn thành phần: bảng điều khiển, giao diện người dùng, một hệ thống hậu kết dựa trên đám mây và một công cụ xử lý sự kiện.\n\nTrong các dự án tương tự trong tổ chức của bạn, có mối tương quan mạnh mẽ giữa kích thước các thành phần và số lượng lỗi được tìm thấy trong kiểm thử thành phần. Trung bình, mỗi 50 dòng mã có một lỗi được tìm thấy. Bạn sử dụng mô hình này để dự đoán số lượng lỗi trong mỗi thành phần.\n\nKết quả kiểm thử cho các thành phần hệ thống riêng lẻ, chứa số lượng lỗi thực tế là như sau:\n\n| Thành phần | Các dòng mã | Các lỗi được tìm thấy |\n| --- | --- | --- |\n| Phanele điều khiển | 600 | 14 |\n| User interface | 2000 | 45 |\n| Hệ thống hậu | 400 | 17 |\n| Máy xử lý sự kiện | 500 | 8 |\n\n\nBạn phân tích cụm lỗi để xác định khu vực dễ phát sinh lỗi. Nếu kiểm thử kỹ hơn, thành phần nào có khả năng bộc lộ nhiều lỗi hơn?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "Control panel",
+        "vi": "Phanele điều khiển"
+      },
+      {
+        "id": "b",
+        "en": "User interface",
+        "vi": "User interface"
+      },
+      {
+        "id": "c",
+        "en": "Backend system",
+        "vi": "Hệ thống hậu"
+      },
+      {
+        "id": "d",
+        "en": "Event processing engine",
+        "vi": "Máy xử lý sự kiện"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "According to the model, the predicted number of defects is lines of code (LOC) / 50. The table below shows the predicted versus actual number of defects for each component: Component Lines of code Predicted no. Actual no. of of defects defects control panel 600 12 14 user interface 2000 40 45 backend system 400 8 17 event processing engine 500 10 8 The actual number of defects is similar to the predicted values for the control panel, user interface, and event processing engine. However, for the backend system, the actual number of defects is more than twice as high as the predicted value. The defect clustering principle suggests this is a defect-prone component, which probably contains more defects. Therefore, focus on this component. Hence, c) is correct.",
+      "vi": "Backend có 400 dòng mã, dự báo 8 lỗi nhưng đã tìm thấy 17. Chênh lệch vượt gấp đôi khiến đây là vùng cần điều tra thêm.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\nTheo mô hình, số lượng lỗi dự đoán là các dòng mã (LOC) / 50. Bảng dưới đây cho thấy số lượng lỗi dự đoán so với số lỗi thực tế cho mỗi thành phần: Các dòng mã thành phần dự đoán không. Số lượng thực tế của các lỗi bảng điều khiển 600 12 14 giao diện người dùng 2000 40 45 hệ thống hậu kết 400 8 17 công cụ xử lý sự kiện 500 10 8 Số lượng thật sự của các lỗi tương tự như các giá trị dự đoán cho bảng điều khiển, giao diện người dùng và công cụ xử lý sự kiện. Tuy nhiên, đối với hệ thống backend, số lượng lỗi thực tế cao hơn gấp đôi giá trị dự đoán. Nguyên tắc nhóm lỗi cho thấy đây là một thành phần dễ bị lỗi, có lẽ chứa nhiều lỗi hơn. Vì vậy, hãy tập trung vào thành phần này. Do đó, c) là đúng."
+    },
+    "questionPage": 39,
+    "answerPage": 37
+  },
+  {
+    "id": "45",
+    "source": "ISTQB® CTAL-TA v4.0 GA · 2025/05/02",
+    "type": "single",
+    "chapter": 5,
+    "lesson": "5.3",
+    "learningObjective": "TA-5.3.2",
+    "kLevel": "K2",
+    "points": 1,
+    "requiredAnswers": 1,
+    "question": {
+      "en": "How does defect classification support root cause analysis (RCA)?",
+      "vi": "Phân loại lỗi hỗ trợ phân tích nguyên nhân gốc (RCA) như thế nào?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "en": "It allows RCA to be carried out early, before static testing and dynamic testing, because RCA may be based on abstract categories of defects rather than on specific individual defects",
+        "vi": "Nó cho phép RCA được thực hiện sớm, trước khi kiểm thử tĩnh và kiểm thử động, vì RCA có thể dựa trên các loại lỗi trừu tượng thay vì trên các lỗi cá nhân cụ thể"
+      },
+      {
+        "id": "b",
+        "en": "It allows RCA to be combined with test techniques because defect classification uses the same software development lifecycle models as test techniques",
+        "vi": "Nó cho phép kết hợp RCA với các kỹ thuật kiểm thử vì phân loại lỗi sử dụng các mô hình vòng đời phát triển phần mềm tương tự như các kỹ thuật kiểm thử"
+      },
+      {
+        "id": "c",
+        "en": "It makes RCA more efficient because the analysis focuses not on individual defects but on groups of defects with similar characteristics",
+        "vi": "Nó làm cho RCA hiệu quả hơn vì phân tích không tập trung vào các lỗi cá nhân mà trên các nhóm các lỗi có đặc điểm tương tự"
+      },
+      {
+        "id": "d",
+        "en": "It makes RCA more effective because defect classification allows for a deeper analysis of defects and the discovery of more root causes",
+        "vi": "Nó làm cho RCA hiệu quả hơn vì phân loại lỗi cho phép phân tích sâu sắc hơn về các lỗi và phát hiện ra nhiều nguyên nhân gốc rễ hơn"
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": {
+      "en": "a) Is not correct. RCA can only be applied if specific defects or failures are present and need to be analyzed. Therefore, some testing must be done prior to RCA.\n\nb) Is not correct. RCA has nothing in common with test techniques.\n\nc) Is correct. Usually, the number of defects to be analyzed is very large. Therefore, it is inefficient and time-consuming to plan preventive action for each one. One way to approach this problem is to classify defects into patterns and then do the RCA on those patterns.\n\nd) Is not correct. Defect classification takes the problem to a higher, more general level. Therefore, it is unlikely that such an approach would allow a test analyst to perform a more detailed analysis and discover more root causes.",
+      "vi": "Nhóm các lỗi tương đồng giúp RCA tập trung vào nguyên nhân chung thay vì lặp lại phân tích từng lỗi riêng lẻ.\n\n---\n\n**Chi tiết từ đáp án gốc · Dịch máy**\n\na) Không đúng. RCA chỉ có thể được áp dụng nếu có các lỗi hoặc lỗi cụ thể và cần phải được phân tích. Do đó, một số kiểm thử phải được thực hiện trước khi RCA.\n\nb) Không đúng. RCA không có gì chung với các kỹ thuật kiểm thử.\n\nc) Đúng. Thông thường, số lượng các lỗi cần được phân tích là rất lớn. Do đó, việc lập kế hoạch phòng ngừa cho mỗi người là không hiệu quả và tốn thời gian. Một cách để tiếp cận vấn đề này là phân loại các lỗi thành các mẫu và sau đó thực hiện RCA trên các mẫu đó.\n\nd) Không đúng. Việc phân loại lỗi đưa vấn đề lên một cấp độ cao hơn, chung hơn. Do đó, có thể là một cách tiếp cận như vậy sẽ cho phép một chuyên viên phân tích kiểm thử thực hiện một phân tích chi tiết hơn và phát hiện ra nhiều nguyên nhân gốc rễ hơn."
+    },
+    "questionPage": 39,
+    "answerPage": 38
+  }
+]

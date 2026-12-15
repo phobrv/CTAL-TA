@@ -1,0 +1,200 @@
+[
+  {
+    "id": "front",
+    "title": "Bìa, bản quyền và mục lục",
+    "page": 1,
+    "study": false
+  },
+  {
+    "id": "0",
+    "title": "Giới thiệu và mục tiêu chứng chỉ",
+    "page": 8,
+    "study": false
+  },
+  {
+    "id": "1",
+    "title": "Nhiệm vụ trong quy trình kiểm thử",
+    "page": 13,
+    "study": true
+  },
+  {
+    "id": "1.1",
+    "title": "Vòng đời phát triển phần mềm",
+    "page": 14,
+    "study": true
+  },
+  {
+    "id": "1.2",
+    "title": "Hoạt động của Test Analyst",
+    "page": 14,
+    "study": true
+  },
+  {
+    "id": "1.3",
+    "title": "Sản phẩm công việc và công cụ",
+    "page": 17,
+    "study": true
+  },
+  {
+    "id": "2",
+    "title": "Kiểm thử dựa trên rủi ro",
+    "page": 24,
+    "study": true
+  },
+  {
+    "id": "2.1",
+    "title": "Phân tích rủi ro",
+    "page": 25,
+    "study": true
+  },
+  {
+    "id": "2.2",
+    "title": "Kiểm soát rủi ro",
+    "page": 26,
+    "study": true
+  },
+  {
+    "id": "3",
+    "title": "Phân tích và thiết kế kiểm thử",
+    "page": 28,
+    "study": true
+  },
+  {
+    "id": "3.1",
+    "title": "Kỹ thuật dựa trên dữ liệu",
+    "page": 29,
+    "study": true
+  },
+  {
+    "id": "3.2",
+    "title": "Kỹ thuật dựa trên hành vi",
+    "page": 32,
+    "study": true
+  },
+  {
+    "id": "3.3",
+    "title": "Kỹ thuật dựa trên quy tắc",
+    "page": 34,
+    "study": true
+  },
+  {
+    "id": "3.4",
+    "title": "Kiểm thử dựa trên kinh nghiệm",
+    "page": 36,
+    "study": true
+  },
+  {
+    "id": "3.5",
+    "title": "Lựa chọn kỹ thuật phù hợp",
+    "page": 40,
+    "study": true
+  },
+  {
+    "id": "4",
+    "title": "Đặc tính chất lượng",
+    "page": 43,
+    "study": true
+  },
+  {
+    "id": "4.1",
+    "title": "Chức năng",
+    "page": 44,
+    "study": true
+  },
+  {
+    "id": "4.2",
+    "title": "Tính dễ sử dụng",
+    "page": 45,
+    "study": true
+  },
+  {
+    "id": "4.3",
+    "title": "Tính linh hoạt",
+    "page": 46,
+    "study": true
+  },
+  {
+    "id": "4.4",
+    "title": "Khả năng tương thích",
+    "page": 47,
+    "study": true
+  },
+  {
+    "id": "5",
+    "title": "Phòng ngừa lỗi phần mềm",
+    "page": 48,
+    "study": true
+  },
+  {
+    "id": "5.1",
+    "title": "Thực hành phòng ngừa lỗi",
+    "page": 49,
+    "study": true
+  },
+  {
+    "id": "5.2",
+    "title": "Phát hiện lỗi trong cùng giai đoạn",
+    "page": 50,
+    "study": true
+  },
+  {
+    "id": "5.3",
+    "title": "Giảm tái diễn lỗi",
+    "page": 52,
+    "study": true
+  },
+  {
+    "id": "6",
+    "title": "Tài liệu tham khảo",
+    "page": 55,
+    "study": false
+  },
+  {
+    "id": "7",
+    "title": "Mục tiêu và cấp độ nhận thức",
+    "page": 60,
+    "study": false
+  },
+  {
+    "id": "8",
+    "title": "Ma trận truy vết",
+    "page": 62,
+    "study": false
+  },
+  {
+    "id": "9",
+    "title": "Ghi chú phiên bản",
+    "page": 67,
+    "study": false
+  },
+  {
+    "id": "10",
+    "title": "Từ viết tắt",
+    "page": 70,
+    "study": false
+  },
+  {
+    "id": "11",
+    "title": "Thuật ngữ chuyên ngành",
+    "page": 71,
+    "study": false
+  },
+  {
+    "id": "12",
+    "title": "Mô hình chất lượng",
+    "page": 72,
+    "study": false
+  },
+  {
+    "id": "13",
+    "title": "Nhãn hiệu",
+    "page": 74,
+    "study": false
+  },
+  {
+    "id": "14",
+    "title": "Chỉ mục",
+    "page": 75,
+    "study": false
+  }
+]

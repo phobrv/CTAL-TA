@@ -1,0 +1,53 @@
+1 Mỗi phần tăng thêm đều có chức năng mới cần được kiểm thử. Điều đó không buộc quy trình phải tuần hoàn hay TA phải tham gia cùng một thời điểm trong mọi lần phát triển.
+2 Quyết định có ghi rõ số tiền giảm dự kiến hay không thuộc thiết kế. Xác định điều kiện là phân tích; lưu dữ liệu và viết kịch bản tự động là triển khai.
+3 Đây là bước chuẩn bị để có thể chạy ca kiểm thử (test implementation), khác với việc chạy và đối chiếu kết quả (test execution).
+4 Ngoài đặc tả giao diện, quyền và thời gian sẵn sàng, cần chỉ rõ đơn vị cung cấp và bảo trì trình mô phỏng.
+5 Hệ thống tính cước cũ có thể chạy độc lập trên cùng lưu lượng để tạo kết quả đối chứng (pseudo-oracle).
+6 Ẩn danh có thể làm giảm sự đa dạng của dữ liệu. Dữ liệu đã ẩn danh chưa chắc đủ đại diện cho mọi tình huống.
+7 Ở iii và v, số lần thêm lớn hơn số lần lấy ra và B phải ở đầu hàng đợi. Phải kiểm tra cả trạng thái cuối lẫn tính hợp lệ của từ khóa.
+8 Việc chọn bộ ca phù hợp để chạy hồi quy gắn trực tiếp với quản lý testware trong công cụ quản lý kiểm thử.
+9 Phỏng vấn chuyên viên nghiệp vụ để nhận diện rủi ro và ước lượng thiệt hại để đánh giá tác động đều thuộc phân tích rủi ro.
+10 Truy vết đến R2, R4 và R5. Ưu tiên R5 bằng TC1 và TC6, tiếp đến R2 bằng TC3. TC5 là ca cuối cùng còn cần để bao phủ R4.
+11 Chiến lược dựa trên lịch sử ưu tiên hai vùng từng gây sự cố: xác thực tài khoản và hiển thị trên các thiết bị. Tính cả cách nhập bằng ảnh và thủ công.
+12 Với VAR ≥ 8, cặp ON/OFF là (12, 8) và (12, 7). Với CC ≥ 10, cặp tương ứng là (10, 10) và (9, 10).
+13 (10.9, 89.5) là điểm OFF của T ≥ 90, đồng thời là điểm ON của T < 90 theo độ chính xác đã cho.
+14 **Lưu ý về đề gốc:** Khóa chấm trang 9 và lời giải ghi C. Tuy nhiên, theo Base Choice, chỉ thay một tham số của cấu hình cơ sở. Hai cấu hình còn thiếu là Linux/16GB/USB-C và Windows/16GB/không USB-C, tức ii và i ở trang 17 đề, tương ứng A. Ứng dụng chấm C để khớp khóa gốc. Khi ôn, hãy dùng phép suy luận trên.
+15 Có 4 loại nhà và 4 vật liệu, cần ít nhất 16 cặp. Có thể bố trí 3 địa điểm trong 16 ca đó sao cho hai nhóm cặp còn lại đều được bao phủ.
+16 Sinh ngẫu nhiên có định hướng giúp giảm lặp lại dữ liệu đã được chọn.
+17 Tạo tài khoản rồi đổi mật khẩu kết hợp thao tác tạo (Create) và cập nhật (Update).
+18 Có 5 đường khứ hồi khả thi. Ca đã cho đi qua 4 đường khác nhau nên độ bao phủ là 4/5 = 80%.
+19 Liệt kê được 16 cặp chuyển tiếp liên tiếp. Hai đường qua Closed không thỏa điều kiện gác, nên còn 14 cặp khả thi.
+20 Cần một ca cho luồng chính, một ca riêng cho ngoại lệ 9A và hai ca cho các nhánh thay thế vì 7A và 7B không thể đi cùng một lần chạy.
+21 Hai kịch bản là đơn ưu tiên và đơn thông thường. Gửi hóa đơn và nhận thanh toán diễn ra song song, không tạo thêm phương án loại trừ nhau.
+22 Giữ R1–R4, gộp R5–R8, R9–R10 và R11–R12 thành ba cột. Tổng cộng 4 + 3 = 7.
+23 R2 có tổng kiểm tra 2 và nhất quán; R3 mâu thuẫn với R1; R4 có tổng 1; R5 có tổng 8.
+24 Nếu hai vùng tìm kiếm không giao nhau thì hai tập khách sạn trả về cũng không giao nhau. Chỉ so sánh độ rộng khoảng giá không đủ để suy ra quan hệ tập con.
+25 Với tiêu chí đường ngắn nhất S, đoạn trực tiếp không được dài hơn đường qua Pisa: 335 + 282 = 617 km. Kết quả 630 km vi phạm MR2. **Lưu ý:** câu cuối lời giải gốc ghi T, trong khi MR2 và lựa chọn D đều dùng S.
+26 Test charter cần bám đúng tính năng phòng thử đồ thực tế tăng cường, nhiều trình duyệt và mục tiêu về tính dễ sử dụng.
+27 Máy chủ staging cùng dữ liệu tổng hợp cho phép khám phá cả độ chính xác và trải nghiệm thanh toán mà không tác động giao dịch thật.
+28 Kiểm tra bốn đáp án có hiển thị và chọn được khi xuất hiện câu hỏi là một bước quan sát được trong luồng tương tác.
+29 Độ dễ đọc của câu chữ và khả năng phân biệt màu của người bị suy giảm thị giác màu liên quan trực tiếp đến khả năng tiếp cận.
+30 Beta test với nhiều nhóm người dùng khai thác sự đa dạng của cộng đồng.
+31 Quan hệ biến hình giúp kiểm tra khi khó biết trước kết quả. Pairwise giảm số tổ hợp cần chạy mà vẫn xét các cặp giá trị.
+32 Dùng quan hệ biến hình để so sánh các lần chạy và kiểm thử tổ hợp để bao phủ tương tác giữa tham số.
+33 Việc mô hình hóa điều kiện kiểm thử từ sớm có thể làm lộ mâu thuẫn và giúp phòng ngừa lỗi trước khi triển khai.
+34 Lọc theo danh mục phải trả về đúng các mục thuộc danh mục đó và không có mục ngoài danh mục.
+35 TA hiểu nghiệp vụ nên có thể mô tả cách các nhóm người dùng đại diện thực hiện công việc thực tế cho chuyên gia UX.
+36 Chuyển thành phần máy chủ giữa các nền tảng đám mây là thay đổi môi trường vận hành, phù hợp để đánh giá khả năng thích nghi.
+37 Cửa hàng phải tích hợp với cổng thanh toán bên thứ ba và trao đổi dữ liệu đúng. Đó là khả năng liên tác.
+38 Kiểm thử động tìm lỗi khi đã có phần mềm để chạy. Trong các phương án, nó ít trực tiếp ngăn lỗi được tạo ra nhất.
+39 Ít nhất một tổ hợp điều kiện khả thi dẫn đến hai hành động mâu thuẫn. Đây là sự không nhất quán, không đơn thuần là thiếu quy tắc.
+40 Trong trạng thái đã đủ tiền, cùng một sự kiện dẫn đến hai cách xử lý cạnh tranh. Sơ đồ trạng thái giúp phát hiện điểm mơ hồ này.
+41 Tự đóng hướng dẫn sau bước 5 chỉ là giả định về điều người dùng cần, không đủ căn cứ kết luận vi phạm yêu cầu.
+42 Theo kịch bản → C; theo vai trò → D; không có hướng dẫn (ad hoc) → A; dùng danh sách kiểm tra → B.
+43 DDP của bốn giai đoạn lần lượt là 12,5%, 10%, 50% và 100%. Ưu tiên cải thiện mô hình hóa và review ở thiết kế vì 10% thấp nhất.
+44 Backend có 400 dòng mã, dự báo 8 lỗi nhưng đã tìm thấy 17. Chênh lệch vượt gấp đôi khiến đây là vùng cần điều tra thêm.
+45 Nhóm các lỗi tương đồng giúp RCA tập trung vào nguyên nhân chung thay vì lặp lại phân tích từng lỗi riêng lẻ.
+A1 D làm rõ mục tiêu, C xem tính kiểm thử được, A xác định điều kiện, B mới có thể mời bên liên quan review các điều kiện đó.
+A2 Chạy lại thủ công ca bị lỗi khi tự động hóa giúp xác minh và phân tích bất thường trước khi lập báo cáo lỗi.
+A3 Đây là ca mức cao vì chỉ nêu điều kiện đủ để được giảm giá, chưa cho dữ liệu cụ thể.
+A4 Dùng thuật ngữ nhất quán với bảng thuật ngữ của cơ sở kiểm thử giúp ca dễ hiểu và review được.
+A5 Từ khóa 1 chuẩn bị tiền điều kiện. 2 và 5 thuộc bước 1; 3 và 6 thuộc bước 2. Từ khóa 4 xác minh chi tiết ở cả hai bước.
+A6 X1 nằm trong miền. X2 vượt xa biên trọng lượng, X3 vừa vượt biên trọng lượng. X4 nằm trên cả hai biên. X5 vượt xa và X6 vừa vượt biên chiều dài.
+A7 Cần các điểm ngay sát biên và các điểm ở xa để bao phủ cả IN và OUT. Các giá trị 11 và 20 không bắt buộc nếu những điểm còn lại đã bao phủ đủ.
+A8 Chọn ON/OFF quanh mỗi biên. Điểm (80,23) dùng chung cho hai biên nên chỉ cần năm điểm khác nhau.

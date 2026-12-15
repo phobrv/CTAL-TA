@@ -1,0 +1,53 @@
+1 Vì sao Test Analyst thực hiện cùng các hoạt động ở mỗi phần tăng thêm của mô hình phát triển tăng dần?
+2 Khi phân tích kiểm thử, TA chọn kỹ thuật phân tích giá trị biên hai giá trị cho miền “tuổi” của khách hàng để xác định mức giảm giá. TA nên làm việc nào sau đây trong giai đoạn **thiết kế kiểm thử**?
+3 Thao tác này thuộc hoạt động kiểm thử nào?
+4 Còn thiếu thông tin nào cần bổ sung?
+5 Để tạo chi tiết hóa đơn mong đợi cho lưu lượng lớn, bạn muốn dùng một hệ thống đối chứng (pseudo-oracle). Giải pháp nào có thể đảm nhận vai trò đó?
+6 Nhận định nào về dữ liệu kiểm thử đã ẩn danh có khả năng đúng nhất?
+7 Với các từ khóa có sẵn, những kịch bản nào kiểm chứng tiêu chí chấp nhận: “Nếu số phần tử được thêm vào lớn hơn số bị lấy ra thì hàng đợi không rỗng”?
+8 Trong quy trình phát triển lặp và tăng dần, TA có thể hỗ trợ tốt nhất việc quản lý testware trong công cụ quản lý kiểm thử bằng cách nào?
+9 Những ví dụ nào thể hiện đóng góp của TA vào việc phân tích rủi ro sản phẩm?
+10 Trong lần chạy bộ kiểm thử hồi quy tiếp theo, nên thực thi ca nào **cuối cùng**?
+11 Bộ kiểm thử hồi quy của bạn bao quát các chức năng và được phân loại theo tác động của sự cố tiềm ẩn. Do nguồn lực có hạn, bạn không thể chạy hết nên chọn chiến lược hồi quy dựa trên lịch sử. Mục tiêu kiểm thử nào phù hợp nhất?
+12 Tập điểm kiểm thử nào có thể được chọn để kiểm tra việc triển khai miền này theo tiêu chí **bao phủ miền đơn giản** (simplified domain coverage)?
+13 Cần bổ sung đầu vào nào để đạt 100% bao phủ miền tin cậy (reliable domain coverage)?
+14 Cần thêm những cấu hình nào vào tập hiện có để đạt đầy đủ tiêu chí bao phủ **Base Choice**?
+15 Cần bao nhiêu ca kiểm thử để đạt 100% bao phủ từng cặp (pairwise)?
+16 Kiểm thử ngẫu nhiên có định hướng có thể khắc phục khó khăn nào của kiểm thử ngẫu nhiên?
+17 Ví dụ nào sau đây là kiểm thử CRUD?
+18 Ca kiểm thử này đạt độ bao phủ đường đi khứ hồi (round trip) bao nhiêu?
+19 Biến x biểu thị cách giải quyết yêu cầu bồi thường: ‘acc’ là đã chấp nhận và ‘act’ là đang hoạt động. Bộ kiểm thử phải đi qua bao nhiêu 1-switch khác nhau để đạt 100% bao phủ 1-switch?
+20 Cần tối thiểu bao nhiêu ca kiểm thử để bao phủ mọi kịch bản của ca sử dụng này?
+21 Cần tối thiểu bao nhiêu ca kiểm thử để chạy tất cả kịch bản trong sơ đồ này?
+22 Sau khi rút gọn, bảng quyết định này có thể còn ít nhất bao nhiêu cột quy tắc?
+23 D. Quy tắc này mâu thuẫn với R1.
+24 Phương án nào mô tả đúng quan hệ biến hình giữa ca gốc và ca tiếp theo cho chức năng tìm kiếm?
+25 Ca kiểm thử tiếp theo nào cho thấy sự cố do vi phạm ít nhất một trong hai quan hệ biến hình MR1 hoặc MR2?
+26 Bản định hướng (test charter) nào cho phiên kiểm thử khám phá giải quyết tốt nhất các vấn đề trong tình huống trên?
+27 Test charter nào phù hợp nhất để xác minh tính đúng đắn chức năng và tính dễ sử dụng của hệ thống thanh toán?
+28 Mục nào trong checklist phù hợp nhất để kiểm tra luồng tương tác của người dùng có đúng không?
+29 Phần tăng thêm tiếp theo tập trung vào khả năng tiếp cận trò chơi của người chơi có các dạng khuyết tật khác nhau, không thay đổi chức năng. Nên bổ sung những mục nào vào checklist để kiểm tra các đặc điểm mới?
+30 Phương án nào tận dụng tốt nhất ưu điểm của kiểm thử cộng đồng?
+31 Chỉ dựa trên thông tin của tình huống trên, kỹ thuật nào hữu ích nhất để thiết kế ca kiểm thử cho hệ thống?
+32 Nên áp dụng những kỹ thuật kiểm thử nào trong bối cảnh này?
+33 Đâu là lợi ích của tự động hóa thiết kế kiểm thử và vì sao?
+34 Ví dụ nào kiểm tra tính đúng đắn về chức năng (functional correctness) của user story này?
+35 Một tổ chức phát triển ứng dụng nội bộ mới cho toàn bộ nhân viên. Product Owner thuê chuyên gia trải nghiệm người dùng bên ngoài thực hiện các phiên kiểm thử tính dễ sử dụng. TA của tổ chức có thể đóng góp hiệu quả nhất bằng cách nào?
+36 Hoạt động nào giúp TA đóng góp hiệu quả nhất vào việc kiểm thử khả năng thích nghi của ứng dụng web trên nền tảng đám mây?
+37 Ví dụ nào thể hiện rõ nhất đóng góp của TA cho kiểm thử khả năng liên tác của cửa hàng trực tuyến?
+38 Hoạt động nào **ít hiệu quả nhất** trong việc phòng ngừa lỗi?
+39 Khi phân tích bảng quyết định này, bạn phát hiện vấn đề nào trong yêu cầu, nếu có?
+40 Bạn quyết định mô hình hóa hành vi của bộ điều khiển tiền xu bằng sơ đồ máy trạng thái. Việc mô hình hóa có khả năng phát hiện bất thường nào nhất?
+41 Trong các lỗi được báo cáo khi review, trường hợp nào là dương tính giả (false positive)?
+42 D. Review theo vai trò (role-based reviewing)
+43 Nên chọn giai đoạn và hoạt động kiểm thử nào để thực hiện các biện pháp cải tiến?
+44 Bạn phân tích cụm lỗi để xác định khu vực dễ phát sinh lỗi. Nếu kiểm thử kỹ hơn, thành phần nào có khả năng bộc lộ nhiều lỗi hơn?
+45 Phân loại lỗi hỗ trợ phân tích nguyên nhân gốc (RCA) như thế nào?
+A1 Hoạt động 1 → Hoạt động 2 → Hoạt động 3 → Hoạt động 4
+A2 TA thường chịu trách nhiệm nào khi thực thi bộ kiểm thử hồi quy tự động?
+A3 Xét theo mức độ trừu tượng, có thể phân loại ca kiểm thử này như thế nào?
+A4 Phương án nào nêu tiêu chí chất lượng hợp lệ cho ca kiểm thử và giải thích đúng lý do?
+A5 Gán mỗi từ khóa (1–6) cho đúng một nhóm (A–D). Không để trống nhóm nào.
+A6 Gán từng đầu vào X1–X6 cho đúng một loại phần tử bao phủ (1–6).
+A7 Tập dữ liệu đầu vào nào đạt 100% bao phủ miền tin cậy với số lượng ca kiểm thử tối thiểu?
+A8 Tập các cặp kích thước và trọng lượng (D,W) nhỏ nhất để đạt 100% bao phủ miền đơn giản là gì?
